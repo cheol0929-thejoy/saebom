@@ -1,6 +1,6 @@
 /* 새봄묵상 앱 — 재작업 2026-11-20 (worker-2). 이 파일의 화면 코드(render·색인·재생기·글자 크기)는 새봄묵상 페이지 index.html(ver 1795058595-16e9)의 스크립트를 그대로 옮기고,
    데이터만 app/data(묶음 B: index.json + 날짜별 json)에서 읽도록 몇 줄 바꿨다. 앱에만 있는 것: 설정 화면(밝게/어둡게·홈 화면에 추가·알림·앱 정보), 인터넷 없음 표시, 아이폰 보조 링크. */
-var VERSION="v1-b8c173e68d", APP_VER="2.5.0", BUILT="2026-11-28"; /* v2.0.3: VERSION = 빌드 판(해시), APP_VER = 사람이 읽는 판 - 원본은 manifest.webmanifest 의 version, stamp_app.py 가 sw.js 와 여기에 똑같이 넣는다 */
+var VERSION="v1-a8cd6757e4", APP_VER="2.5.1", BUILT="2026-11-29"; /* v2.0.3: VERSION = 빌드 판(해시), APP_VER = 사람이 읽는 판 - 원본은 manifest.webmanifest 의 version, stamp_app.py 가 sw.js 와 여기에 똑같이 넣는다 */
 var DATA_IDX=null, DAYS={};
 var ARTIFACT="https://cheol0929-thejoy.github.io/saebom/page/"; /* v2.2.2 (owner GO via CEO 11-21): 아이폰 「묵상 페이지에서 듣기」 = GitHub 페이지(#dYYYYMMDD), claude.ai 아티팩트로 가지 않음 */
 const IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
@@ -30,7 +30,7 @@ function todayKST(){
 }
 /* 앱: ENTRIES 대신 data/index.json (같은 05:00 규칙) */
 let VISIBLE=[];
-function computeVisible(){const t=todayKST();VISIBLE=(DATA_IDX?DATA_IDX.days:[]).filter(x=>!x.iso||x.iso<=t).sort((a,b)=>(b.iso||"").localeCompare(a.iso||"")).map(x=>Object.assign({},x,{audio:x.hasPastorAudio?1:"",audio_f:x.hasAiAudio?1:""}));}
+function computeVisible(){const t=todayKST();VISIBLE=(DATA_IDX?DATA_IDX.days:[]).filter(x=>!x.iso||x.iso<=t).sort((a,b)=>(b.iso||"").localeCompare(a.iso||"")).map(x=>Object.assign({},x,{audio:audioOn(x.iso)&&x.hasPastorAudio?1:"",audio_f:audioOn(x.iso)&&x.hasAiAudio?1:"",audio_m:""}));} /* 2.5.1: AUDIO_FROM 전 날은 목록에 「음성」·「AI」 표시 없음 */
 let RTOK=0;
 var PENDING=null,RGEN=0;
 function render(id){const tok=++RTOK,dir=NAVDIR;NAVDIR="";PENDING=id; /* r2 (Codex M1): 불러오는 중인 날짜 */ /* B r2 (Gemini M3): 늦게 온 이전 요청은 버린다 */
@@ -41,7 +41,8 @@ function render(id){const tok=++RTOK,dir=NAVDIR;NAVDIR="";PENDING=id; /* r2 (Cod
   if(tok!==RTOK)return;PENDING=null;if(SAVEPOS)SAVEPOS(); /* B r2: 다른 날로 가기 전에 들은 위치 저장 */
   const ab=e.audio_base||"";
   /* B: 자료 v2 voices[].src = 구간 요청(Range) 되는 음성 주소 우선, 실패하면 data-fb(voices[].fallback 또는 v1 주소) */
-  const one=(k,a,du,l,s)=>{const v=(e.voices||[]).find(x=>x.key===k)||null,v1=e[a]?ab+e[a]:"";return [k,(v&&v.src)||v1,e[du]||(v&&v.dur)||"",l,s,(v&&v.fallback)||v1];};
+  const AON=audioOn(e.iso); /* 2.5.1: AUDIO_FROM 전 날 = 음성 주소를 아예 안 만든다(재생기·미리 받기 없음) */
+  const one=(k,a,du,l,s)=>{if(!AON)return [k,"","",l,s,""];const v=(e.voices||[]).find(x=>x.key===k)||null,v1=e[a]?ab+e[a]:"";return [k,(v&&v.src)||v1,e[du]||(v&&v.dur)||"",l,s,(v&&v.fallback)||v1];};
   const ALL=[one("p","audio","dur","신철 목사 음성","담임목사"),one("m","audio_m","dur_m","남성 낭독","남성"),one("f","audio_f","dur_f","여성 낭독","여성")]; /* 오너 지시 21:10 (v2.0.1): 순서·이름 담임목사·남성·여성 */
   const SRC=["p","f","m"].map(k=>ALL.find(x=>x[0]===k)).filter(x=>x[1]); /* v2.0.1: 단추 순서만 바꿈 — 고른 목소리가 없는 날 기본 순서는 예전 그대로(목사→여성→남성) */
   const pick=(ALL[0][1]&&!VCLICK)?ALL[0]:(SRC.find(x=>x[0]===VOICE)||SRC[0]);
@@ -54,7 +55,7 @@ function render(id){const tok=++RTOK,dir=NAVDIR;NAVDIR="";PENDING=id; /* r2 (Cod
        <audio id="player" preload="${OFFLINE?"none":"metadata"}" src="${esc(cur.src)}" data-kind="${cur.kind}"${cur.fb&&cur.fb!==cur.src?` data-fb="${esc(cur.fb)}"`:""}></audio>
        ${cur.kind!=="p"?`<p class="aiNote">${cur.kind==="f"?"여성":"남성"} AI 음성으로 읽어 드립니다</p>`:""}
        ${IOS?'<p class="iosNote"><a href="'+esc(ARTIFACT+"#"+e.id)+'" target="_blank" rel="noopener">재생이 안 되면 묵상 페이지에서 듣기</a></p>':""}`
-    : `<p class="aiNote">오늘 묵상 음성은 준비 중입니다.</p>`;
+    : AON?`<p class="aiNote">오늘 묵상 음성은 준비 중입니다.</p>`:NO_AUDIO;
   document.getElementById("today").innerHTML=`
   <div class="wrap" style="padding:0" id="day" data-iso="${esc(e.iso)}">
     <div class="hero">
@@ -128,6 +129,9 @@ function route(){const h=location.hash.slice(1);const set=h==="settings"||h.inde
 window.addEventListener("hashchange",()=>{route();window.scrollTo(0,0);});
 /* 재생 속도·목소리: 이 기기에서만 기억 */
 var STRETCH={pastor:1.10,ai:1.15}; /* 2.5.0 (CEO 결정 2026-11-28 via master 298): 올린 음성 파일을 줄인 배수 — publish_day.py FACTOR 와 같아야 한다(목사님 1.10, AI 여성·남성 1.15). 올리는 배수가 바뀌면 여기 한 곳만 고친다 */
+var AUDIO_FROM="2026-11-28"; /* 2.5.1 (오너 2026-11-29 00:1x via CEO, master 298): 이 날짜 전(11-27까지) 묵상은 음성을 내지 않는다 — 재생기·목소리·속도 단추·목록 「음성」 표시 모두 없음, 회색 한 줄만. 음성 기능은 그대로, 11-28부터 열림 */
+function audioOn(iso){return typeof iso==="string"&&typeof AUDIO_FROM==="string"&&iso>=AUDIO_FROM;} /* 날짜가 없거나 판단 못 하면 닫는다 */
+var NO_AUDIO='<p class="aiNote">이 날의 음성은 제공하지 않습니다.</p>';
 var SLOW=1/STRETCH.pastor; /* 천천히 단추의 값(이 기기에 기억하는 표지). 실제 재생 속도는 rateOf: 천천히 = 1/STRETCH[목소리] = 녹음·낭독 원래 빠르기 */
 var RATES=[SLOW,1,1.2]; /* 2.5.0: 천천히(목소리별 원래 빠르기) · 보통 1.0 · 빠르게 1.2 (예전 0.8·1.5 는 없앰), 처음 = 보통 */
 var RATE=1;

@@ -312,9 +312,10 @@ function todayKST(){
 const VISIBLE=(()=>{const t=todayKST();const v=ENTRIES.filter(x=>!x.iso||x.iso<=t).sort((a,b)=>(b.iso||"").localeCompare(a.iso||""));return v;})();
 function renderNow(id){
   const e=FULL[id];
-  const ALL=[["p",e.audio,e.dur,"신철 목사 음성","담임목사"],["m",e.audio_m,e.dur_m,"남성 낭독","남성"],["f",e.audio_f,e.dur_f,"여성 낭독","여성"]];
+  const AON=audioOn(e.iso),G=v=>AON?v:""; /* 2.5.1: AUDIO_FROM 전 날 = 음성 주소를 아예 안 쓴다(재생기 없음) */
+  const ALL=[["p",G(e.audio),e.dur,"신철 목사 음성","담임목사"],["m",G(e.audio_m),e.dur_m,"남성 낭독","남성"],["f",G(e.audio_f),e.dur_f,"여성 낭독","여성"]];
   const SRC=["p","f","m"].map(k=>ALL.find(x=>x[0]===k)).filter(x=>x[1]); /* v2.0.1: 단추 순서만 바꿈 — 고른 목소리가 없는 날 기본 순서는 예전 그대로(목사→여성→남성) */
-  const pick=(e.audio&&!VCLICK)?ALL[0]:(SRC.find(x=>x[0]===VOICE)||SRC[0]);
+  const pick=(ALL[0][1]&&!VCLICK)?ALL[0]:(SRC.find(x=>x[0]===VOICE)||SRC[0]);
   const cur=pick?{src:pick[1],dur:pick[2]||"",kind:pick[0]}:null;
   const RL=[[SLOW,"천천히"],[1,"보통"],[1.2,"빠르게"]]; /* 2.5.0 오너 지시(CEO 2026-11-28 20:2x): 큰 단추 천천히·보통·빠르게, 처음 = 보통 */
   const audio=cur
@@ -323,7 +324,7 @@ function renderNow(id){
        <div class="spd" role="group" aria-label="읽는 속도">${RL.map(([r,l])=>`<button type="button" data-rate="${r}" class="${r===RATE?"on":""}" aria-pressed="${r===RATE}">${l}</button>`).join("")}</div>
        <audio id="player" preload="metadata" src="${esc(cur.src)}" data-kind="${cur.kind}" data-fb="${esc(FB[cur.src]||"")}"></audio>
        ${cur.kind!=="p"?`<p class="aiNote">${cur.kind==="f"?"여성":"남성"} AI 음성으로 읽어 드립니다</p>`:""}`
-    : `<p class="aiNote">오늘 묵상 음성은 준비 중입니다.</p>`;
+    : AON?`<p class="aiNote">오늘 묵상 음성은 준비 중입니다.</p>`:NO_AUDIO;
   document.getElementById("today").innerHTML=`
   <div class="wrap" style="padding:0">
     <div class="hero">
@@ -369,7 +370,7 @@ const bookOf=x=>x.book||BYLEN.find(b=>(x.ref||"").startsWith(b))||"";
 const chap=x=>{const m=(x.ref||"").match(/(\d+)장\s*(\d+)?/);return m?(+m[1])*1000+(+(m[2]||0)):0;};
 let CURRENT="", TAB="date";
 try{const t=localStorage.getItem("tab");if(["date","book","topic"].includes(t))TAB=t;}catch(err){}
-const item=x=>`<li><a href="#${x.id}" aria-current="${x.id===CURRENT}"><span class="d">${esc(x.short)}</span><span class="t">${esc(x.title)}${x.ref?`<span class="r">${esc(x.ref)}</span>`:""}<span class="cmn-li" data-cmn="${esc(x.id)}" hidden></span></span>${x.audio?'<span class="ear">🎧 음성</span>':(x.audio_f||x.audio_m)?'<span class="ear">🎧 AI</span>':""}</a></li>`; /* 2.4.0: 댓글 수 */
+const item=x=>`<li><a href="#${x.id}" aria-current="${x.id===CURRENT}"><span class="d">${esc(x.short)}</span><span class="t">${esc(x.title)}${x.ref?`<span class="r">${esc(x.ref)}</span>`:""}<span class="cmn-li" data-cmn="${esc(x.id)}" hidden></span></span>${!audioOn(x.iso)?"":x.audio?'<span class="ear">🎧 음성</span>':(x.audio_f||x.audio_m)?'<span class="ear">🎧 AI</span>':""}</a></li>`; /* 2.4.0: 댓글 수 */
 const fold=(label,list,open)=>`<details${open?" open":""}><summary><span>${esc(label)} <span class="n">(${list.length})</span></span></summary><ul>${list.map(item).join("")}</ul></details>`;
 function renderArchive(){
   document.querySelectorAll(".tabs button").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.tab===TAB)));
@@ -394,6 +395,9 @@ function route(){render(location.hash.slice(1));if(typeof applyRate==="function"
 window.addEventListener("hashchange",()=>{route();window.scrollTo(0,0);});
 /* 재생 속도·목소리: 이 기기에서만 기억 */
 var STRETCH={pastor:1.10,ai:1.15}; /* 2.5.0 (CEO 결정 2026-11-28 via master 298): 올린 음성 파일을 줄인 배수 — publish_day.py FACTOR 와 같아야 한다(목사님 1.10, AI 여성·남성 1.15). 올리는 배수가 바뀌면 여기 한 곳만 고친다 */
+var AUDIO_FROM="2026-11-28"; /* 2.5.1 (오너 2026-11-29 00:1x via CEO, master 298): 이 날짜 전(11-27까지) 묵상은 음성을 내지 않는다 — 재생기·목소리·속도 단추·목록 「음성」 표시 모두 없음, 회색 한 줄만. 음성 기능은 그대로, 11-28부터 열림 */
+function audioOn(iso){return typeof iso==="string"&&typeof AUDIO_FROM==="string"&&iso>=AUDIO_FROM;} /* 날짜가 없거나 판단 못 하면 닫는다 */
+var NO_AUDIO='<p class="aiNote">이 날의 음성은 제공하지 않습니다.</p>';
 var SLOW=1/STRETCH.pastor; /* 천천히 단추의 값(이 기기에 기억하는 표지). 실제 재생 속도는 rateOf: 천천히 = 1/STRETCH[목소리] = 녹음·낭독 원래 빠르기 */
 var RATES=[SLOW,1,1.2]; /* 2.5.0: 천천히(목소리별 원래 빠르기) · 보통 1.0 · 빠르게 1.2, 처음 = 보통 */
 var RATE=1;
