@@ -13,7 +13,7 @@
     "고난과 소망"
    ],
    "special": false,
-   "hasPastorAudio": false,
+   "hasPastorAudio": true,
    "hasAiAudio": true,
    "font": 1
   },
@@ -681,8 +681,8 @@
     "고난과 소망"
    ],
    "ref": "이사야 42장 1~25절 (10~16절)",
-   "audio": "",
-   "dur": "",
+   "audio": "audio/2026-11-30.mp3",
+   "dur": "10분 45초",
    "audio_f": "audio/2026-11-30-f.mp3",
    "dur_f": "7분 53초",
    "audio_m": "audio/2026-11-30-m.mp3",
@@ -754,10 +754,19 @@
    "audio_base": "https://390c2bfa-a026-419c-8ba4-610297f81a00.frame.claudeusercontent.com/_f/1795058595-16e9/",
    "listen": "https://claude.ai/artifact/83acT3uNMUC3NGidY5284F#d20261130",
    "share": "https://cheol0929-thejoy.github.io/saebom/kakao.html?d=1130",
-   "hasPastorAudio": false,
+   "hasPastorAudio": true,
    "hasAiAudio": true,
    "v": 2,
    "voices": [
+    {
+     "key": "p",
+     "label": "신철 목사 음성",
+     "short": "목사",
+     "src": "https://cheol0929-thejoy.github.io/saebom-audio/2026/2026-11-30_pastor.mp3",
+     "fallback": "https://raw.githubusercontent.com/cheol0929-thejoy/saebom-audio/main/2026/2026-11-30_pastor.mp3",
+     "path": "audio/2026-11-30.mp3",
+     "dur": "10분 45초"
+    },
     {
      "key": "f",
      "label": "여성 낭독",
@@ -777,7 +786,7 @@
      "dur": "8분 27초"
     }
    ],
-   "pastor_release_url": null,
+   "pastor_release_url": "https://cheol0929-thejoy.github.io/saebom-audio/2026/2026-11-30_pastor.mp3",
    "card": "https://cheol0929-thejoy.github.io/saebom/kakao.html?d=1130",
    "card_page": "https://cheol0929-thejoy.github.io/saebom/1130.html"
   },
