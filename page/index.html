@@ -165,6 +165,14 @@ footer{color:var(--muted);font-size:.75rem;text-align:center}
 .cmadm{margin:2px 0 0;font-size:.8rem;color:var(--gold)}
 .cmpriv{margin:2px 0 0;font-size:.78rem;color:var(--muted)}
 .cmn-li{display:block;margin-top:2px;font-size:.78rem;color:var(--leaf);white-space:nowrap}
+/* 2.6.0 수정·삭제: 손가락 크기 단추(48px 이상) · 고친 글 표시 · 그 자리 글상자 */
+.cmact button{min-height:48px;min-width:72px;font-size:1rem;padding:8px 18px}
+.cmact .cmsave{font-weight:700;background:var(--leaf);color:var(--bg);border-color:var(--leaf)}
+.cmedited{font-size:.8rem;color:var(--muted)}
+.cmediting{display:flex;flex-direction:column;gap:6px}
+.cmed{font:inherit;font-size:1rem;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;box-sizing:border-box;resize:vertical;min-height:5.2em}
+.cmed:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.cmold{margin:8px 0 0;font-size:.95rem;line-height:1.5;color:var(--muted)}
 /* SBC-CSS:END */
 </style>
 </head>
@@ -197,14 +205,19 @@ footer{color:var(--muted);font-size:.75rem;text-align:center}
 
 <script>
 /* SBC:BEGIN 새봄묵상 댓글 2.4.0 (CEO 지시 2026-11-26 · 오너 「새봄묵상 앱에 '댓글' 기능 추가하라」) — 우리 Cloudflare Worker saebom-comments(제3자 스크립트 아님).
+   2.6.0 (CEO 지시 2026-12-02 · 오너 「새봄묵상에서 '댓글에 수정과삭제 기능' 작업하라」): 쓴 기기에서 24시간 안 「수정」「삭제」(기기 표시는 머리글로만 · 주소에 안 넣음), 고친 글에 「(수정됨)」+시각, 목사님은 아무 댓글이나 삭제.
    로그인 없음 · 쿠키 없음. 저장 = 별명·내용·작성시각(서버). 이 기기 표시(무작위 값)는 「내가 쓴 댓글 24시간 안에 지우기」에만 쓰고 서버는 그 해시만 둔다.
    관리자(목사님) = 설정 「관리자」에 비밀값을 한 번 붙여 넣으면 이 기기에만 저장 → 숨기기·지우기, 쓴 댓글에 「목사님」 표시. 글을 먼저 보이고 댓글은 그 뒤에 불러온다(실패해도 글은 그대로) */
 var SBC=(function(){
   var API="https://saebom-comments.saebom-achim.workers.dev", NICK_MAX=12, TEXT_MAX=300, STEP=20, DAY24=864e5;
-  var K_DEV="saebom-cm-dev", K_NICK="saebom-cm-nick", K_ADM="saebom-cm-admin";
-  var DAY="", LIST=[], SHOWN=STEP, GEN=0, COUNTS=null, CBUSY=null, CAT=0;
+  var K_DEV="saebom-cm-dev", K_NICK="saebom-cm-nick", K_ADM="saebom-cm-admin", K_MINE="saebom-cm-mine", MSET={};
+  var DAY="", LIST=[], SHOWN=STEP, GEN=0, COUNTS=null, CBUSY=null, CAT=0, EDIT="", EDTXT="";
   function ls(k,v){try{if(v===undefined)return localStorage.getItem(k)||"";if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v);}catch(e){}return "";}
   function dev(){var d=ls(K_DEV);if(!/^[0-9a-f]{32}$/.test(d)){var b=new Uint8Array(16);crypto.getRandomValues(b);d=Array.prototype.map.call(b,function(x){return ("0"+x.toString(16)).slice(-2);}).join("");ls(K_DEV,d);}return d;}
+  /* 2.6.0: 이 기기에서 쓴 댓글 표(날/아이디만 · 글 내용 없음 · 서버에 안 보냄) — 서버는 24시간 뒤 주인을 잊으므로 「24시간이 지난 댓글…」 안내를 내 댓글에만 붙이려고 둔다 */
+  function mineGet(){try{var a=JSON.parse(ls(K_MINE)||"[]");return Array.isArray(a)?a.filter(function(x){return /^d\d{8}\/c[0-9a-z]{12}$/.test(x);}):[];}catch(e){return [];}}
+  function mineAdd(d,id){var a=mineGet(),k=d+"/"+id;if(!/^d\d{8}\/c[0-9a-z]{12}$/.test(k)||a.indexOf(k)>=0)return;a.push(k);if(a.length>300)a=a.slice(-300);ls(K_MINE,JSON.stringify(a));}
+  function mineDel(d,id){var k=d+"/"+id,a=mineGet();if(a.indexOf(k)>=0)ls(K_MINE,JSON.stringify(a.filter(function(x){return x!==k;})));}
   function admin(){var t=ls(K_ADM);return /^[A-Za-z0-9_-]{24,128}$/.test(t)?t:"";}
   function h(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
   function api(path,o){o=o||{};var hd={"X-Saebom-Device":dev()};if(o.body)hd["Content-Type"]="application/json";var a=o.auth===false?"":(o.auth||admin());if(a)hd.Authorization="Bearer "+a;
@@ -213,7 +226,8 @@ var SBC=(function(){
   var ERR={nick:"별명을 1~12자로 적어 주세요.",empty:"댓글 내용을 적어 주세요.",too_long:"댓글은 300자까지 남길 수 있습니다.",nick_long:"별명은 12자까지 쓸 수 있습니다.",
     banned:"쓸 수 없는 낱말이 들어 있습니다. 고쳐서 다시 남겨 주세요.",link:"광고를 막기 위해 인터넷 주소는 남길 수 없습니다.",rate_20s:"조금 천천히 남겨 주세요. 20초에 한 개씩 남길 수 있습니다.",
     rate_day:"오늘은 더 남길 수 없습니다. 하루에 5개까지 남길 수 있습니다.",rate_busy:"지금은 댓글이 많이 몰려 있습니다. 잠시 뒤 다시 남겨 주세요.",full:"이 날은 댓글이 가득 찼습니다(200개).",
-    bad_day:"이 날에는 댓글을 남길 수 없습니다.",expired:"24시간이 지나 지울 수 없습니다. 지워야 하면 교회에 말씀해 주세요.",not_found:"이미 지워진 댓글입니다.",forbidden:"관리자 비밀값이 맞지 않습니다."};
+    bad_day:"이 날에는 댓글을 남길 수 없습니다.",expired:"쓴 지 24시간이 지나 고치거나 삭제할 수 없습니다. 삭제해야 하면 목사님께 말씀해 주세요.",not_found:"이미 삭제된 댓글입니다.",forbidden:"관리자 비밀값이 맞지 않습니다.",
+    not_owner:"내가 쓴 댓글만 고치거나 삭제할 수 있습니다.",device:"이 기기에서는 고칠 수 없습니다. 앱을 다시 연 뒤 해 보세요.",edit_20s:"조금 천천히 고쳐 주세요. 20초에 한 번씩 고칠 수 있습니다.",edit_day:"오늘은 더 고칠 수 없습니다. 하루에 5번까지 고칠 수 있습니다."};
   function when(iso){var t=Date.parse(iso);if(isNaN(t))return "";var s=(Date.now()-t)/1000;if(s<60)return "방금";if(s<3600)return Math.floor(s/60)+"분 전";if(s<86400)return Math.floor(s/3600)+"시간 전";
     try{return new Intl.DateTimeFormat("ko-KR",{timeZone:"Asia/Seoul",month:"long",day:"numeric",hour:"numeric",minute:"2-digit"}).format(new Date(t));}catch(e){return iso.slice(0,10);}}
   function box(){return document.getElementById("cmbox");}
@@ -228,17 +242,24 @@ var SBC=(function(){
       (adm?'<p class="cmadm">관리자 모드 · 남기는 댓글에 「목사님」 표시가 붙습니다</p>':'')+
       '<p class="cmpriv">댓글은 별명·내용·작성시각만 저장되며 IP는 하루 뒤 삭제됩니다</p></form></section>';
     wire();return b;}
-  function li(c){var adm=admin(),mine=c.mine&&Date.now()-Date.parse(c.at)<DAY24;
-    return '<li class="cmitem'+(c.hidden?' cmhid':'')+'" data-id="'+h(c.id)+'"><div class="cmmeta"><b class="cmnick">'+h(c.nick)+'</b>'+(c.pastor?'<span class="cmbadge">목사님</span>':'')+
-      '<span class="cmtime">'+h(when(c.at))+'</span>'+(c.hidden?'<span class="cmhidtag">숨김</span>':'')+'</div><p class="cmtext">'+h(c.text)+'</p>'+
-      ((mine||adm)?'<div class="cmact">'+(adm?'<button type="button" data-act="'+(c.hidden?'show':'hide')+'">'+(c.hidden?'다시 보이기':'숨기기')+'</button>':'')+'<button type="button" data-act="'+(adm&&!mine?'delete':'own')+'">삭제</button></div>':'')+'</li>';}
+  function li(c){var adm=admin(),mine=c.mine&&Date.now()-Date.parse(c.at)<DAY24,canEd=mine||(adm&&c.pastor);
+    var meta='<div class="cmmeta"><b class="cmnick">'+h(c.nick)+'</b>'+(c.pastor?'<span class="cmbadge">목사님</span>':'')+
+      '<span class="cmtime">'+h(when(c.at))+'</span>'+(c.edited?'<span class="cmedited">(수정됨 · '+h(when(c.edited))+')</span>':'')+(c.hidden?'<span class="cmhidtag">숨김</span>':'')+'</div>';
+    if(EDIT===c.id&&canEd){var n=Array.from(EDTXT).length; /* 2.6.0 고치기: 그 자리에서 글상자 */
+      return '<li class="cmitem cmediting" data-id="'+h(c.id)+'">'+meta+'<label class="cmlab" for="cmEd">댓글 고치기</label><textarea id="cmEd" class="cmed" maxlength="'+TEXT_MAX+'" rows="3">'+h(EDTXT)+'</textarea>'+
+        '<div class="cmrow"><span class="cmmsg" id="cmEdMsg" role="status" aria-live="polite"></span><span class="cmn" id="cmEdLen">'+n+'/'+TEXT_MAX+'</span></div>'+
+        '<div class="cmact"><button type="button" data-act="cancel">취소</button><button type="button" class="cmsave" data-act="save">저장</button></div></li>';}
+    var old=!mine&&!adm&&MSET[DAY+"/"+c.id]&&Date.now()-Date.parse(c.at)>=DAY24; /* 2.6.0 CEO: 내 댓글인데 24시간이 지났으면 안내 */
+    return '<li class="cmitem'+(c.hidden?' cmhid':'')+'" data-id="'+h(c.id)+'">'+meta+'<p class="cmtext">'+h(c.text)+'</p>'+(old?'<p class="cmold">24시간이 지난 댓글은 수정·삭제할 수 없습니다. 지우고 싶으시면 목사님께 말씀해 주세요.</p>':'')+
+      ((mine||adm)?'<div class="cmact">'+(adm?'<button type="button" data-act="'+(c.hidden?'show':'hide')+'">'+(c.hidden?'다시 보이기':'숨기기')+'</button>':'')+(canEd?'<button type="button" data-act="edit">수정</button>':'')+'<button type="button" data-act="'+(adm&&!mine?'delete':'own')+'">삭제</button></div>':'')+'</li>';}
   function draw(){var ul=document.getElementById("cmList"),st=document.getElementById("cmSt"),mo=document.getElementById("cmMore"),cn=document.getElementById("cmCnt");if(!ul)return;
+    var ed=document.getElementById("cmEd");if(ed&&EDIT)EDTXT=ed.value;if(EDIT&&!LIST.some(function(x){return x.id===EDIT;}))EDIT=""; /* 고치던 글은 다시 그려도 그대로 */
     var vis=LIST.filter(function(c){return !c.hidden;}).length;cn.textContent=vis?String(vis):"";
-    ul.innerHTML=LIST.slice(0,SHOWN).map(li).join("");mo.hidden=LIST.length<=SHOWN;
+    MSET={};mineGet().forEach(function(k){MSET[k]=1;});ul.innerHTML=LIST.slice(0,SHOWN).map(li).join("");mo.hidden=LIST.length<=SHOWN;
     st.hidden=LIST.length>0;st.className="cmst";st.textContent="아직 댓글이 없습니다. 첫 댓글을 남겨 보세요.";}
   function fail(){var st=document.getElementById("cmSt"),ul=document.getElementById("cmList");if(!st)return;ul.innerHTML="";document.getElementById("cmMore").hidden=true;
     st.hidden=false;st.className="cmst cmerr";st.innerHTML='댓글을 불러오지 못했습니다 <button type="button" class="cmretry" id="cmRetry">다시 시도</button>';}
-  function load(){var g=++GEN,d=DAY;return api("/v1/comments?day="+encodeURIComponent(d)).then(function(j){if(g!==GEN||d!==DAY)return;if(!j.ok)throw 0;LIST=j.comments||[];draw();counts();})
+  function load(){var g=++GEN,d=DAY;return api("/v1/comments?day="+encodeURIComponent(d)).then(function(j){if(g!==GEN||d!==DAY)return;if(!j.ok)throw 0;LIST=j.comments||[];LIST.forEach(function(c){if(c.mine)mineAdd(d,c.id);});draw();counts();})
     .catch(function(){if(g===GEN&&d===DAY)fail();});}
   function say(t,bad){var m=document.getElementById("cmMsg");if(m){m.textContent=t;m.className="cmmsg"+(bad?" cmbad":"");}}
   function wire(){var f=document.getElementById("cmForm"),ta=document.getElementById("cmText"),nk=document.getElementById("cmNick"),len=document.getElementById("cmLen"),go=document.getElementById("cmGo");
@@ -247,23 +268,36 @@ var SBC=(function(){
       if(!nl||nl>NICK_MAX){say(ERR.nick,1);nk.focus();return;}if(!tl){say(ERR.empty,1);ta.focus();return;}if(tl>TEXT_MAX){say(ERR.too_long,1);return;}
       go.disabled=true;say("남기는 중…");var d=DAY;
       api("/v1/comments",{method:"POST",body:{day:d,nick:n,text:t}}).then(function(j){if(d!==DAY)return;
-        if(j.ok){ta.value="";len.textContent="0/"+TEXT_MAX;ls(K_NICK,n);say("댓글을 남겼습니다.");LIST.unshift(j.comment);draw();bump(d,1);}
+        if(j.ok){ta.value="";len.textContent="0/"+TEXT_MAX;ls(K_NICK,n);if(j.comment)mineAdd(d,j.comment.id);say("댓글을 남겼습니다.");LIST.unshift(j.comment);draw();bump(d,1);}
         else say(ERR[j.error]||"남기지 못했습니다. 잠시 뒤 다시 해 보세요.",1);})
       .catch(function(){say(navigator.onLine===false?"인터넷에 연결된 뒤 다시 남겨 주세요.":"지금은 댓글을 남길 수 없습니다. 잠시 뒤 다시 해 보세요.",1);})
       .then(function(){go.disabled=false;});});
+    box().addEventListener("input",function(ev){if(ev.target.id==="cmEd"){EDTXT=ev.target.value;var l=document.getElementById("cmEdLen"),em=document.getElementById("cmEdMsg");if(l)l.textContent=Array.from(ev.target.value).length+"/"+TEXT_MAX;if(em&&/cmbad/.test(em.className)){em.textContent="";em.className="cmmsg";}}});
     box().addEventListener("click",function(ev){var r=ev.target.closest("#cmRetry");if(r){document.getElementById("cmSt").textContent="댓글을 불러오는 중…";load();return;}
       if(ev.target.closest("#cmMore")){SHOWN+=STEP;draw();return;}
       var b=ev.target.closest(".cmact button");if(!b)return;var it=b.closest(".cmitem"),id=it.dataset.id,act=b.dataset.act,d=DAY;
-      if((act==="own"||act==="delete")&&!confirm("이 댓글을 지울까요?"))return;b.disabled=true;
+      var c0=LIST.filter(function(x){return x.id===id;})[0];
+      if(act==="edit"){if(!c0)return;EDIT=id;EDTXT=c0.text;draw();var e0=document.getElementById("cmEd");if(e0){e0.focus();e0.setSelectionRange(e0.value.length,e0.value.length);}return;}
+      if(act==="cancel"){EDIT="";EDTXT="";draw();return;}
+      if(act==="save"){var ta2=document.getElementById("cmEd"),em=document.getElementById("cmEdMsg"),t2=ta2.value.trim(),l2=Array.from(t2).length;
+        var esay=function(t,bad){em.textContent=t;em.className="cmmsg"+(bad?" cmbad":"");};
+        if(!l2){esay(ERR.empty,1);ta2.focus();return;}if(l2>TEXT_MAX){esay(ERR.too_long,1);return;}
+        if(c0&&t2===c0.text){EDIT="";EDTXT="";draw();return;}
+        b.disabled=true;esay("저장하는 중…");
+        api("/v1/comments/"+encodeURIComponent(d)+"/"+encodeURIComponent(id),{method:"PUT",body:{text:t2},auth:c0&&c0.mine?false:undefined}).then(function(j){if(d!==DAY)return;
+          if(j.ok){if(c0){c0.text=j.comment.text;c0.edited=j.comment.edited;}EDIT="";EDTXT="";draw();say("고쳤습니다.");}
+          else{b.disabled=false;esay(ERR[j.error]||"고치지 못했습니다. 잠시 뒤 다시 해 보세요.",1);}})
+        .catch(function(){b.disabled=false;esay(navigator.onLine===false?"인터넷에 연결된 뒤 다시 저장해 주세요.":"고치지 못했습니다. 잠시 뒤 다시 해 보세요.",1);});return;}
+      if((act==="own"||act==="delete")&&!confirm("이 댓글을 삭제할까요?"))return;b.disabled=true;
       var p=act==="own"?api("/v1/comments/"+encodeURIComponent(d)+"/"+encodeURIComponent(id),{method:"DELETE",auth:false})
         :api("/v1/admin/comments/"+encodeURIComponent(d)+"/"+encodeURIComponent(id),{method:"POST",body:{action:act}});
       p.then(function(j){if(!j.ok){b.disabled=false;say(ERR[j.error]||"처리하지 못했습니다.",1);return;}
-        var c=LIST.filter(function(x){return x.id===id;})[0];if(act==="own"||act==="delete"){LIST=LIST.filter(function(x){return x.id!==id;});if(c&&!c.hidden)bump(d,-1);}
-        else if(c){c.hidden=act==="hide";bump(d,act==="hide"?-1:1);}draw();say(act==="hide"?"숨겼습니다.":act==="show"?"다시 보이게 했습니다.":"지웠습니다.");})
+        var c=LIST.filter(function(x){return x.id===id;})[0];if(act==="own"||act==="delete"){LIST=LIST.filter(function(x){return x.id!==id;});mineDel(d,id);if(c&&!c.hidden)bump(d,-1);}
+        else if(c){c.hidden=act==="hide";bump(d,act==="hide"?-1:1);}if(EDIT===id)EDIT="";draw();say(act==="hide"?"숨겼습니다.":act==="show"?"다시 보이게 했습니다.":"삭제했습니다.");})
       .catch(function(){b.disabled=false;say("처리하지 못했습니다. 인터넷 연결을 확인해 주세요.",1);});});}
   /* 날 하나 보이기: 그날 글이 그려진 뒤에 부른다. 같은 날이면 다시 받지 않는다(force 만) */
   function show(day,force){var b=box();if(!b)return;if(!/^d\d{8}$/.test(day||"")){b.innerHTML="";DAY="";return;}if(day===DAY&&!force&&document.getElementById("cmForm"))return;
-    DAY=day;LIST=[];SHOWN=STEP;shell();setTimeout(load,0);}
+    DAY=day;LIST=[];SHOWN=STEP;EDIT="";EDTXT="";shell();setTimeout(load,0);}
   /* 지난 묵상 목록의 댓글 수: 한 번 받아 두고(앱 열 때·댓글 남긴 뒤), 목록을 다시 그릴 때마다 채운다 */
   function paint(){if(!COUNTS)return;var els=document.querySelectorAll("[data-cmn]");for(var i=0;i<els.length;i++){var n=COUNTS[els[i].getAttribute("data-cmn")]||0;els[i].textContent=n?"💬 "+n:"";els[i].hidden=!n;}}
   function counts(force){if(CBUSY)return CBUSY;if(!force&&COUNTS&&Date.now()-CAT<3e5)return Promise.resolve(); /* 받은 지 5분 안이면 다시 받지 않는다 · 실패하면 다음에 다시 */
