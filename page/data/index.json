@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-11-30",
+ "generated_for": "2026-12-01",
  "days": [
+  {
+   "id": "d20261201",
+   "iso": "2026-12-01",
+   "short": "12.01",
+   "date": "2026년 12월 1일 화요일",
+   "title": "너는 내 것이라",
+   "ref": "이사야 43장 1~13절 (1~7절)",
+   "book": "이사야",
+   "topics": [
+    "은혜와 용서"
+   ],
+   "special": false,
+   "hasPastorAudio": false,
+   "hasAiAudio": true
+  },
   {
    "id": "d20261130",
    "iso": "2026-11-30",
