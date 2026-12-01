@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-12-01",
+ "generated_for": "2026-12-02",
  "days": [
+  {
+   "id": "d20261202",
+   "iso": "2026-12-02",
+   "short": "12.02",
+   "date": "2026년 12월 2일 수요일",
+   "title": "네 죄를 기억하지 아니하리라",
+   "ref": "이사야 43장 14~28절 (18~25절)",
+   "book": "이사야",
+   "topics": [
+    "은혜와 용서"
+   ],
+   "special": false,
+   "hasPastorAudio": false,
+   "hasAiAudio": true
+  },
   {
    "id": "d20261201",
    "iso": "2026-12-01",
