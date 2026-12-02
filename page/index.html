@@ -256,17 +256,16 @@ var SBC=(function(){
       (adm?'<p class="cmadm">관리자 모드 · 남기는 댓글에 「목사님」 표시가 붙습니다</p>':'')+
       '<p class="cmpriv">댓글은 별명·내용·작성시각만 저장되며 IP는 하루 뒤 삭제됩니다</p></form></section>';
     wire();return b;}
-  function li(c){var adm=admin(),mine=c.mine&&Date.now()-Date.parse(c.at)<DAY24,canEd=mine||(adm&&c.pastor);
+  function li(c){var adm=admin(),mine=c.mine,canEd=mine||(adm&&c.pastor); /* 2.6.3 (오너 2026-12-03 「작성자가 언제나 수정하고 삭제」): 24시간 한도 없음 */
     var meta='<div class="cmmeta"><b class="cmnick">'+h(c.nick)+'</b>'+(c.pastor?'<span class="cmbadge">목사님</span>':'')+
-      '<span class="cmtime">'+h(when(c.at))+'</span>'+(c.edited?'<span class="cmedited">(수정됨 · '+h(when(c.edited))+')</span>':'')+(c.hidden?'<span class="cmhidtag">숨김</span>':'')+'</div>';
+      '<span class="cmtime">'+h(when(c.at))+'</span>'+(c.edited?'<span class="cmedited">(수정됨 · '+h(when(c.edited))+')</span>':'')+'</div>'; /* 2.6.3: 「숨김」 표시 없음 */
     if(EDIT===c.id&&canEd){var n=Array.from(EDTXT).length; /* 2.6.0 고치기: 그 자리에서 글상자 */
       return '<li class="cmitem cmediting" data-id="'+h(c.id)+'">'+meta+'<label class="cmlab" for="cmEd">댓글 고치기</label><textarea id="cmEd" class="cmed" maxlength="'+TEXT_MAX+'" rows="3">'+h(EDTXT)+'</textarea>'+
         '<div class="cmrow"><span class="cmmsg" id="cmEdMsg" role="status" aria-live="polite"></span><span class="cmn" id="cmEdLen">'+n+'/'+TEXT_MAX+'</span></div>'+
         '<div class="cmact"><button type="button" data-act="cancel">취소</button><button type="button" class="cmsave" data-act="save">저장</button></div></li>';}
-    var old=!mine&&!adm&&MSET[DAY+"/"+c.id]&&Date.now()-Date.parse(c.at)>=DAY24; /* 2.6.0 CEO: 내 댓글인데 24시간이 지났으면 안내 */
     /* 2.6.2 (CEO 지시 2026-12-02 · 오너 그림): 단추를 늘어놓지 않고 댓글 칸 오른쪽 위 「⋮」 하나 → 누르면 작은 메뉴(같은 항목 · 삭제는 하나만) */
-    var acts=(mine||adm)?(adm?'<button type="button" role="menuitem" data-act="'+(c.hidden?'show':'hide')+'">'+(c.hidden?'다시 보이기':'숨기기')+'</button>':'')+(canEd?'<button type="button" role="menuitem" data-act="edit">수정</button>':'')+'<button type="button" role="menuitem" data-act="'+(adm&&!mine?'delete':'own')+'">삭제</button>':'';
-    return '<li class="cmitem'+(c.hidden?' cmhid':'')+(acts?' cmhas':'')+'" data-id="'+h(c.id)+'">'+meta+'<p class="cmtext">'+h(c.text)+'</p>'+(old?'<p class="cmold">24시간이 지난 댓글은 수정·삭제할 수 없습니다. 지우고 싶으시면 목사님께 말씀해 주세요.</p>':'')+
+    var acts=(mine||adm)?(canEd?'<button type="button" role="menuitem" data-act="edit">수정</button>':'')+'<button type="button" role="menuitem" data-act="'+(adm&&!mine?'delete':'own')+'">삭제</button>':'';
+    return '<li class="cmitem'+(acts?' cmhas':'')+'" data-id="'+h(c.id)+'">'+meta+'<p class="cmtext">'+h(c.text)+'</p>'+
       (acts?'<button type="button" class="cmkebab" aria-label="댓글 메뉴" aria-haspopup="menu" aria-expanded="false" aria-controls="cmm-'+h(c.id)+'"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="2.2"/><circle cx="12" cy="12" r="2.2"/><circle cx="12" cy="19" r="2.2"/></svg></button>'+
         '<div class="cmmenu" id="cmm-'+h(c.id)+'" role="menu" aria-label="댓글 메뉴" hidden>'+acts+'</div>':'')+'</li>';}
   /* 2.6.2 메뉴: 한 번에 하나만 열림 · 바깥을 누르거나 Esc 로 닫힘(Esc·⋮ 다시 누름 → 초점이 ⋮ 로 돌아감) */
@@ -352,7 +351,9 @@ let ENTRIES=[];const FB={},FULL={},PEND={};let RTOK=0,PENDING=null;
 /* 새 페이지(2026-11-20): 자료는 data/ 의 JSON(자료 약속 v2). 처음엔 index.json + 보이는 날 하나만 읽고, 다른 날은 열 때 읽는다(앞뒤 하루만 미리).
    음성은 saebom-audio, 재생 실패하면 아티팩트 주소로 한 번 바꾼다 */
 function adapt(d){const F={p:"audio",f:"audio_f",m:"audio_m"};(d.voices||[]).forEach(v=>{const f=F[v.key];if(f&&v.src){d[f]=v.src;if(v.fallback&&v.fallback!==v.src)FB[v.src]=v.fallback;}});return d;}
-function stub(x){return Object.assign({},x,{audio:x.hasPastorAudio?"1":"",audio_f:x.hasAiAudio?"1":"",audio_m:""});}
+var NOAI_FROM="2026-12-04"; /* 2.6.3 (오너 2026-12-03 「내일 새봄묵상부터 ai음성(남녀) 없애라」 · CEO 지시 B3 · master 티켓 263): 이 날짜부터 AI 남성·여성 음성 선택지 없음 — 목사님 녹음만, 없으면 한 줄. 12-03까지는 그대로 */
+function aiOn(iso){return typeof iso==="string"&&iso<(typeof NOAI_FROM==="string"?NOAI_FROM:"2026-12-04");} /* 2.6.3 page: main() 밖(stub 이 index 를 읽을 때 씀) · 날짜가 없으면 AI 없음(그런 날은 audioOn 도 닫힘) · 아래 var 가 아직 안 읽힌 때에도 같은 날짜 */
+function stub(x){return Object.assign({},x,{audio:x.hasPastorAudio?"1":"",audio_f:x.hasAiAudio&&aiOn(x.iso)?"1":"",audio_m:""});} /* 2.6.3: 12-04부터 목록 「AI」 표시 없음 */
 function loadDay(s){return PEND[s.id]||(PEND[s.id]=fetch("data/"+s.iso+".json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(d=>(FULL[s.id]=adapt(d))).catch(e=>{delete PEND[s.id];throw e;}));}
 function main(){
 function prefetch(id){const i=VISIBLE.findIndex(x=>x.id===id);setTimeout(()=>[VISIBLE[i-1],VISIBLE[i+1]].forEach(x=>{if(x&&!FULL[x.id])loadDay(x).catch(()=>{});}),800);}
@@ -381,18 +382,18 @@ const VISIBLE=(()=>{const t=todayKST();const v=ENTRIES.filter(x=>!x.iso||x.iso<=
 function renderNow(id){
   const e=FULL[id];
   const AON=audioOn(e.iso),G=v=>AON?v:""; /* 2.5.1: AUDIO_FROM 전 날 = 음성 주소를 아예 안 쓴다(재생기 없음) */
-  const ALL=[["p",G(e.audio),e.dur,"신철 목사 음성","담임목사"],["m",G(e.audio_m),e.dur_m,"남성 낭독","남성"],["f",G(e.audio_f),e.dur_f,"여성 낭독","여성"]];
-  const SRC=["p","f","m"].map(k=>ALL.find(x=>x[0]===k)).filter(x=>x[1]); /* v2.0.1: 단추 순서만 바꿈 — 고른 목소리가 없는 날 기본 순서는 예전 그대로(목사→여성→남성) */
+  const ALL=[["p",G(e.audio),e.dur,"신철 목사 음성","담임목사"],["m",G(e.audio_m),e.dur_m,"남성 낭독","남성"],["f",G(e.audio_f),e.dur_f,"여성 낭독","여성"]].filter(x=>x[0]==="p"||aiOn(e.iso)); /* 2.6.3: 12-04부터 남성·여성 단추 자체가 없음(회색도 아님) · 목소리가 하나뿐이면 목소리 칸도 없음 */
+  const SRC=["p","f","m"].map(k=>ALL.find(x=>x[0]===k)).filter(x=>x&&x[1]); /* v2.0.1: 단추 순서만 바꿈 — 고른 목소리가 없는 날 기본 순서는 예전 그대로(목사→여성→남성) */
   const pick=(ALL[0][1]&&!VCLICK)?ALL[0]:(SRC.find(x=>x[0]===VOICE)||SRC[0]);
   const cur=pick?{src:pick[1],dur:pick[2]||"",kind:pick[0]}:null;
   const RL=[[SLOW,"천천히"],[1,"보통"],[1.2,"빠르게"]]; /* 2.5.0 오너 지시(CEO 2026-11-28 20:2x): 큰 단추 천천히·보통·빠르게, 처음 = 보통 */
   const audio=cur
-    ? `<div class="tts"><span class="lab">듣기</span><button type="button" class="pp" id="pp" aria-label="재생">▶</button><button type="button" class="st" id="st" aria-label="처음으로" disabled>■</button><span class="vsel" role="group" aria-label="목소리">${ALL.map(x=>`<button type="button" data-voice="${x[0]}" class="${pick&&x[0]===pick[0]?"on":""}" aria-pressed="${pick&&x[0]===pick[0]}"${x[1]?"":" disabled"} title="${x[3]}${x[1]?"":" · 아직 없습니다"}">${x[4]}</button>`).join("")}</span></div>
+    ? `<div class="tts"><span class="lab">듣기</span><button type="button" class="pp" id="pp" aria-label="재생">▶</button><button type="button" class="st" id="st" aria-label="처음으로" disabled>■</button>${ALL.length>1?`<span class="vsel" role="group" aria-label="목소리">${ALL.map(x=>`<button type="button" data-voice="${x[0]}" class="${pick&&x[0]===pick[0]?"on":""}" aria-pressed="${pick&&x[0]===pick[0]}"${x[1]?"":" disabled"} title="${x[3]}${x[1]?"":" · 아직 없습니다"}">${x[4]}</button>`).join("")}</span>`:""}</div>
        <div class="bar"><span class="tm"><span id="cur">0:00</span> / <span id="tot">${esc(cur.dur?cur.dur.replace(/(\d+)분 (\d+)초/,(m,a,b)=>a+":"+b.padStart(2,"0")):"--:--")}</span></span><input type="range" id="seek" min="0" max="1000" value="0" aria-label="재생 위치"></div>
        <div class="spd" role="group" aria-label="읽는 속도">${RL.map(([r,l])=>`<button type="button" data-rate="${r}" class="${r===RATE?"on":""}" aria-pressed="${r===RATE}">${l}</button>`).join("")}</div>
        <audio id="player" preload="metadata" src="${esc(cur.src)}" data-kind="${cur.kind}" data-fb="${esc(FB[cur.src]||"")}"></audio>
        ${cur.kind!=="p"?`<p class="aiNote">${cur.kind==="f"?"여성":"남성"} AI 음성으로 읽어 드립니다</p>`:""}`
-    : AON?`<p class="aiNote">오늘 묵상 음성은 준비 중입니다.</p>`:NO_AUDIO;
+    : AON?(aiOn(e.iso)?`<p class="aiNote">오늘 묵상 음성은 준비 중입니다.</p>`:NO_VOICE):NO_AUDIO; /* 2.6.3: 12-04부터 = 오너 문구 한 줄, AI 대체 없음 */
   document.getElementById("today").innerHTML=`
   <div class="wrap" style="padding:0">
     <div class="hero">
@@ -466,6 +467,7 @@ var STRETCH={pastor:1.10,ai:1.15}; /* 2.5.0 (CEO 결정 2026-11-28 via master 29
 var AUDIO_FROM="2026-11-28"; /* 2.5.1 (오너 2026-11-29 00:1x via CEO, master 298): 이 날짜 전(11-27까지) 묵상은 음성을 내지 않는다 — 재생기·목소리·속도 단추·목록 「음성」 표시 모두 없음, 회색 한 줄만. 음성 기능은 그대로, 11-28부터 열림 */
 function audioOn(iso){return typeof iso==="string"&&typeof AUDIO_FROM==="string"&&iso>=AUDIO_FROM;} /* 날짜가 없거나 판단 못 하면 닫는다 */
 var NO_AUDIO='<p class="aiNote">이 날의 음성은 제공하지 않습니다.</p>';
+var NO_VOICE='<p class="aiNote">오늘은 음성이 준비되지 않았습니다</p>'; /* 2.6.3: 12-04부터 목사님 녹음이 없는 날(오너 문구 그대로) */
 var SLOW=1/STRETCH.pastor; /* 천천히 단추의 값(이 기기에 기억하는 표지). 실제 재생 속도는 rateOf: 천천히 = 1/STRETCH[목소리] = 녹음·낭독 원래 빠르기 */
 var RATES=[SLOW,1,1.2]; /* 2.5.0: 천천히(목소리별 원래 빠르기) · 보통 1.0 · 빠르게 1.2, 처음 = 보통 */
 var RATE=1;
