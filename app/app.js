@@ -1,6 +1,6 @@
 /* 새봄묵상 앱 — 재작업 2026-11-20 (worker-2). 이 파일의 화면 코드(render·색인·재생기·글자 크기)는 새봄묵상 페이지 index.html(ver 1795058595-16e9)의 스크립트를 그대로 옮기고,
    데이터만 app/data(묶음 B: index.json + 날짜별 json)에서 읽도록 몇 줄 바꿨다. 앱에만 있는 것: 설정 화면(밝게/어둡게·홈 화면에 추가·알림·앱 정보), 인터넷 없음 표시, 아이폰 보조 링크. */
-var VERSION="v1-17e0857ba1", APP_VER="2.6.0", BUILT="2026-12-02"; /* v2.0.3: VERSION = 빌드 판(해시), APP_VER = 사람이 읽는 판 - 원본은 manifest.webmanifest 의 version, stamp_app.py 가 sw.js 와 여기에 똑같이 넣는다 */
+var VERSION="v1-d3aff65515", APP_VER="2.6.1", BUILT="2026-12-02"; /* v2.0.3: VERSION = 빌드 판(해시), APP_VER = 사람이 읽는 판 - 원본은 manifest.webmanifest 의 version, stamp_app.py 가 sw.js 와 여기에 똑같이 넣는다 */
 var DATA_IDX=null, DAYS={};
 var ARTIFACT="https://cheol0929-thejoy.github.io/saebom/page/"; /* v2.2.2 (owner GO via CEO 11-21): 아이폰 「묵상 페이지에서 듣기」 = GitHub 페이지(#dYYYYMMDD), claude.ai 아티팩트로 가지 않음 */
 const IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
@@ -416,15 +416,21 @@ unreadAt0500();
 /* ===== 2.4.0 댓글 관리자 (설정 「관리자」): 비밀값을 붙여 넣으면 서버에 한 번 확인 → 이 기기 localStorage 에만 저장. 주소에 넣지 않는다 ===== */
 function admUI(){const on=typeof SBC!=="undefined"&&SBC.isAdmin(),i=document.getElementById("adm-in"),o=document.getElementById("adm-off"),s=document.getElementById("adm-st");if(!i)return;
   i.hidden=on;o.hidden=!on;s.textContent=on?"이 기기는 관리자 모드입니다. 묵상 화면 댓글에 숨기기·삭제 단추가 보이고, 남기는 댓글에 「목사님」 표시가 붙습니다.":"";}
-{const g=document.getElementById("adm-go"),o=document.getElementById("adm-off"),t=document.getElementById("adm-tok"),s=document.getElementById("adm-st");
-  if(g)g.addEventListener("click",()=>{if(typeof SBC==="undefined")return;g.disabled=true;s.textContent="확인하는 중…";SBC.adminOn(t.value).then(ok=>{g.disabled=false;
-    if(ok){t.value="";admUI();}else s.textContent=ok===null?"인터넷 연결을 확인한 뒤 다시 해 보세요.":"비밀값이 맞지 않습니다.";});});
+{const g=document.getElementById("adm-go"),o=document.getElementById("adm-off"),t=document.getElementById("adm-tok"),s=document.getElementById("adm-st"),c=document.getElementById("adm-code"),cg=document.getElementById("adm-codego");
+  /* 2.6.1: 6자리 일회용 코드(숫자 자판) 또는 예전 비밀값 — 둘 다 같은 길(SBC.adminOn)로 */
+  const tryAdm=(inp,btn)=>{if(typeof SBC==="undefined")return;const v=inp.value.trim(),code=/^\d{6}$/.test(v);btn.disabled=true;s.textContent="확인하는 중…";SBC.adminOn(v).then(ok=>{btn.disabled=false;
+    if(ok===true){inp.value="";admUI();if(code)s.textContent="목사님 기기로 등록되었습니다. "+s.textContent;}
+    else s.textContent=ok===null?"인터넷 연결을 확인한 뒤 다시 해 보세요.":ok==="rate"?"시도가 너무 많습니다. 한 시간 뒤 다시 해 보세요.":code||inp===c?"코드가 맞지 않거나 시간이 지났습니다. 새 코드를 받아 주세요.":"비밀값이 맞지 않습니다.";});};
+  if(g)g.addEventListener("click",()=>tryAdm(t,g));
+  if(c){c.addEventListener("input",()=>{const v=c.value.replace(/\D/g,"").slice(0,6);if(v!==c.value)c.value=v;});c.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();tryAdm(c,cg);}});}
+  if(cg)cg.addEventListener("click",()=>tryAdm(c,cg));
   if(o)o.addEventListener("click",()=>{if(typeof SBC==="undefined")return;SBC.adminOff();admUI();});}
 /* ===== /2.4.0 ===== */
 /* SBC:BEGIN 새봄묵상 댓글 2.4.0 (CEO 지시 2026-11-26 · 오너 「새봄묵상 앱에 '댓글' 기능 추가하라」) — 우리 Cloudflare Worker saebom-comments(제3자 스크립트 아님).
    2.6.0 (CEO 지시 2026-12-02 · 오너 「새봄묵상에서 '댓글에 수정과삭제 기능' 작업하라」): 쓴 기기에서 24시간 안 「수정」「삭제」(기기 표시는 머리글로만 · 주소에 안 넣음), 고친 글에 「(수정됨)」+시각, 목사님은 아무 댓글이나 삭제.
    로그인 없음 · 쿠키 없음. 저장 = 별명·내용·작성시각(서버). 이 기기 표시(무작위 값)는 「내가 쓴 댓글 24시간 안에 지우기」에만 쓰고 서버는 그 해시만 둔다.
-   관리자(목사님) = 설정 「관리자」에 비밀값을 한 번 붙여 넣으면 이 기기에만 저장 → 숨기기·지우기, 쓴 댓글에 「목사님」 표시. 글을 먼저 보이고 댓글은 그 뒤에 불러온다(실패해도 글은 그대로) */
+   관리자(목사님) = 설정 「관리자」에 비밀값을 한 번 붙여 넣으면 이 기기에만 저장 → 숨기기·지우기, 쓴 댓글에 「목사님」 표시. 글을 먼저 보이고 댓글은 그 뒤에 불러온다(실패해도 글은 그대로)
+   2.6.1 (CEO GO-BUILD 2026-12-02 · master 티켓 261): 비밀값 대신 PC 에서 받은 6자리 일회용 코드(10분)도 받는다 → /v1/admin/claim 이 돌려준 관리자 값을 비밀값과 똑같이 이 기기에만 저장. 코드는 몸통(POST)으로만 보내고 저장하지 않는다 */
 var SBC=(function(){
   var API="https://saebom-comments.saebom-achim.workers.dev", NICK_MAX=12, TEXT_MAX=300, STEP=20, DAY24=864e5;
   var K_DEV="saebom-cm-dev", K_NICK="saebom-cm-nick", K_ADM="saebom-cm-admin", K_MINE="saebom-cm-mine", MSET={};
@@ -521,7 +527,10 @@ var SBC=(function(){
     CBUSY=api("/v1/counts",{auth:false}).then(function(j){if(j.ok&&j.counts&&typeof j.counts==="object"){COUNTS=j.counts;CAT=Date.now();paint();}}).catch(function(){}).then(function(){CBUSY=null;});return CBUSY;}
   function bump(d,n){if(!COUNTS)COUNTS={};COUNTS[d]=Math.max(0,(COUNTS[d]||0)+n);paint();}
   /* 관리자 켜기·끄기 (설정): 비밀값을 서버에 한 번 확인한 뒤 이 기기에만 저장 */
-  function adminOn(tok){tok=String(tok||"").trim();if(!/^[A-Za-z0-9_-]{24,128}$/.test(tok))return Promise.resolve(false);
+  function adminOn(tok){tok=String(tok||"").trim();
+    if(/^\d{6}$/.test(tok))return api("/v1/admin/claim",{method:"POST",body:{code:tok},auth:false}).then(function(j){var t=j&&j.token; /* 2.6.1 일회용 코드 → 관리자 값 · 429 = 시도가 너무 많음 */
+      if(j.ok&&/^[A-Za-z0-9_-]{24,128}$/.test(t||"")){ls(K_ADM,t);if(DAY)show(DAY,true);return true;}return j.status===429?"rate":false;}).catch(function(){return null;});
+    if(!/^[A-Za-z0-9_-]{24,128}$/.test(tok))return Promise.resolve(false);
     return api("/v1/admin/check",{auth:tok}).then(function(j){if(j.ok){ls(K_ADM,tok);if(DAY)show(DAY,true);return true;}return false;}).catch(function(){return null;});}
   function adminOff(){ls(K_ADM,null);if(DAY)show(DAY,true);}
   window.addEventListener("online",function(){var st=document.getElementById("cmSt");if(DAY&&st&&/cmerr/.test(st.className))load();});

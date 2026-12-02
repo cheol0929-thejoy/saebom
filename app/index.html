@@ -297,6 +297,9 @@ header.top .unread[hidden]{display:none}
 .cmed:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .cmold{margin:8px 0 0;font-size:.95rem;line-height:1.5;color:var(--muted)}
 /* SBC-CSS:END */
+/* 2.6.1 목사님 기기 등록 코드: 숫자 자판 · 손가락 크기(48px 이상) */
+#set-admin #adm-code{min-height:48px;font-size:1.4rem;letter-spacing:.35em;text-align:center;font-variant-numeric:tabular-nums}
+#set-admin .btn{min-height:48px;width:100%;margin:0 0 12px}
 </style>
 </head>
 <body>
@@ -388,7 +391,7 @@ header.top .unread[hidden]{display:none}
       <p class="small">댓글은 새봄교회 댓글 서버(Cloudflare)에만 저장됩니다. 로그인·쿠키·분석 도구는 쓰지 않습니다. 내가 쓴 댓글은 24시간 안에 그 댓글의 「삭제」로 지울 수 있습니다.</p>
       <details class="adm" id="set-admin"><summary>관리자</summary>
         <p class="small" id="adm-st" role="status" aria-live="polite"></p>
-        <div id="adm-in"><label class="small" for="adm-tok">관리자 비밀값을 붙여 넣으세요 (이 기기에만 저장)</label><input id="adm-tok" type="password" autocomplete="off" autocapitalize="off" spellcheck="false"><button type="button" class="btn" id="adm-go">관리자 켜기</button></div>
+        <div id="adm-in"><label class="small" for="adm-code">목사님 기기 등록 코드 6자리 (PC에서 받은 코드 · 10분 안에)</label><input id="adm-code" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="6" autocomplete="one-time-code" autocapitalize="off" spellcheck="false" enterkeyhint="done"><button type="button" class="btn fill" id="adm-codego">코드로 등록</button><label class="small" for="adm-tok">관리자 비밀값을 붙여 넣으세요 (이 기기에만 저장)</label><input id="adm-tok" type="password" autocomplete="off" autocapitalize="off" spellcheck="false"><button type="button" class="btn" id="adm-go">관리자 켜기</button></div>
         <button type="button" class="btn" id="adm-off" hidden>관리자 끄기</button></details></section>
     <section class="card" id="set-info"><h2>앱 정보 · 업데이트</h2>
       <dl><dt>버전</dt><dd id="ver">-</dd><dt>빌드</dt><dd id="build">-</dd><dt>마지막 확인</dt><dd id="upd-chk">-</dd><dt>상태</dt><dd id="upd-st" role="status" aria-live="polite">-</dd><dt>묵상</dt><dd id="datainfo">-</dd><dt>성경</dt><dd>개역개정</dd><dt>문의</dt><dd>새봄교회</dd></dl>
