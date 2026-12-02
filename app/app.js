@@ -1,6 +1,6 @@
 /* 새봄묵상 앱 — 재작업 2026-11-20 (worker-2). 이 파일의 화면 코드(render·색인·재생기·글자 크기)는 새봄묵상 페이지 index.html(ver 1795058595-16e9)의 스크립트를 그대로 옮기고,
    데이터만 app/data(묶음 B: index.json + 날짜별 json)에서 읽도록 몇 줄 바꿨다. 앱에만 있는 것: 설정 화면(밝게/어둡게·홈 화면에 추가·알림·앱 정보), 인터넷 없음 표시, 아이폰 보조 링크. */
-var VERSION="v1-d3aff65515", APP_VER="2.6.1", BUILT="2026-12-02"; /* v2.0.3: VERSION = 빌드 판(해시), APP_VER = 사람이 읽는 판 - 원본은 manifest.webmanifest 의 version, stamp_app.py 가 sw.js 와 여기에 똑같이 넣는다 */
+var VERSION="v1-a951e554ac", APP_VER="2.6.2", BUILT="2026-12-02"; /* v2.0.3: VERSION = 빌드 판(해시), APP_VER = 사람이 읽는 판 - 원본은 manifest.webmanifest 의 version, stamp_app.py 가 sw.js 와 여기에 똑같이 넣는다 */
 var DATA_IDX=null, DAYS={};
 var ARTIFACT="https://cheol0929-thejoy.github.io/saebom/page/"; /* v2.2.2 (owner GO via CEO 11-21): 아이폰 「묵상 페이지에서 듣기」 = GitHub 페이지(#dYYYYMMDD), claude.ai 아티팩트로 가지 않음 */
 const IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
@@ -473,12 +473,26 @@ var SBC=(function(){
         '<div class="cmrow"><span class="cmmsg" id="cmEdMsg" role="status" aria-live="polite"></span><span class="cmn" id="cmEdLen">'+n+'/'+TEXT_MAX+'</span></div>'+
         '<div class="cmact"><button type="button" data-act="cancel">취소</button><button type="button" class="cmsave" data-act="save">저장</button></div></li>';}
     var old=!mine&&!adm&&MSET[DAY+"/"+c.id]&&Date.now()-Date.parse(c.at)>=DAY24; /* 2.6.0 CEO: 내 댓글인데 24시간이 지났으면 안내 */
-    return '<li class="cmitem'+(c.hidden?' cmhid':'')+'" data-id="'+h(c.id)+'">'+meta+'<p class="cmtext">'+h(c.text)+'</p>'+(old?'<p class="cmold">24시간이 지난 댓글은 수정·삭제할 수 없습니다. 지우고 싶으시면 목사님께 말씀해 주세요.</p>':'')+
-      ((mine||adm)?'<div class="cmact">'+(adm?'<button type="button" data-act="'+(c.hidden?'show':'hide')+'">'+(c.hidden?'다시 보이기':'숨기기')+'</button>':'')+(canEd?'<button type="button" data-act="edit">수정</button>':'')+'<button type="button" data-act="'+(adm&&!mine?'delete':'own')+'">삭제</button></div>':'')+'</li>';}
+    /* 2.6.2 (CEO 지시 2026-12-02 · 오너 그림): 단추를 늘어놓지 않고 댓글 칸 오른쪽 위 「⋮」 하나 → 누르면 작은 메뉴(같은 항목 · 삭제는 하나만) */
+    var acts=(mine||adm)?(adm?'<button type="button" role="menuitem" data-act="'+(c.hidden?'show':'hide')+'">'+(c.hidden?'다시 보이기':'숨기기')+'</button>':'')+(canEd?'<button type="button" role="menuitem" data-act="edit">수정</button>':'')+'<button type="button" role="menuitem" data-act="'+(adm&&!mine?'delete':'own')+'">삭제</button>':'';
+    return '<li class="cmitem'+(c.hidden?' cmhid':'')+(acts?' cmhas':'')+'" data-id="'+h(c.id)+'">'+meta+'<p class="cmtext">'+h(c.text)+'</p>'+(old?'<p class="cmold">24시간이 지난 댓글은 수정·삭제할 수 없습니다. 지우고 싶으시면 목사님께 말씀해 주세요.</p>':'')+
+      (acts?'<button type="button" class="cmkebab" aria-label="댓글 메뉴" aria-haspopup="menu" aria-expanded="false" aria-controls="cmm-'+h(c.id)+'"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="2.2"/><circle cx="12" cy="12" r="2.2"/><circle cx="12" cy="19" r="2.2"/></svg></button>'+
+        '<div class="cmmenu" id="cmm-'+h(c.id)+'" role="menu" aria-label="댓글 메뉴" hidden>'+acts+'</div>':'')+'</li>';}
+  /* 2.6.2 메뉴: 한 번에 하나만 열림 · 바깥을 누르거나 Esc 로 닫힘(Esc·⋮ 다시 누름 → 초점이 ⋮ 로 돌아감) */
+  var OPEN=null;
+  function menuOf(k){return k&&document.getElementById(k.getAttribute("aria-controls"));}
+  function closeMenu(focus){var k=OPEN,m=menuOf(k);OPEN=null;if(!k)return;k.setAttribute("aria-expanded","false");if(m)m.hidden=true;if(focus&&k.isConnected)k.focus();}
+  function openMenu(k){closeMenu(false);var m=menuOf(k);if(!m)return;m.hidden=false;k.setAttribute("aria-expanded","true");OPEN=k;var f=m.querySelector("button");if(f)f.focus();}
+  document.addEventListener("pointerdown",function(ev){if(!OPEN)return;var t=ev.target;if(!(t instanceof Element)||(t.closest(".cmkebab")!==OPEN&&t.closest(".cmmenu")!==menuOf(OPEN)))closeMenu(false);},true);
+  document.addEventListener("keydown",function(ev){if(!OPEN)return;var m=menuOf(OPEN);
+    if(ev.key==="Escape"){ev.preventDefault();closeMenu(true);return;}
+    if(ev.key==="Tab"){closeMenu(true);return;}
+    if((ev.key==="ArrowDown"||ev.key==="ArrowUp")&&m){var bs=Array.prototype.slice.call(m.querySelectorAll("button")),i=bs.indexOf(document.activeElement);ev.preventDefault();
+      i=ev.key==="ArrowDown"?(i+1)%bs.length:(i<=0?bs.length-1:i-1);bs[i].focus();}});
   function draw(){var ul=document.getElementById("cmList"),st=document.getElementById("cmSt"),mo=document.getElementById("cmMore"),cn=document.getElementById("cmCnt");if(!ul)return;
     var ed=document.getElementById("cmEd");if(ed&&EDIT)EDTXT=ed.value;if(EDIT&&!LIST.some(function(x){return x.id===EDIT;}))EDIT=""; /* 고치던 글은 다시 그려도 그대로 */
     var vis=LIST.filter(function(c){return !c.hidden;}).length;cn.textContent=vis?String(vis):"";
-    MSET={};mineGet().forEach(function(k){MSET[k]=1;});ul.innerHTML=LIST.slice(0,SHOWN).map(li).join("");mo.hidden=LIST.length<=SHOWN;
+    MSET={};mineGet().forEach(function(k){MSET[k]=1;});OPEN=null;ul.innerHTML=LIST.slice(0,SHOWN).map(li).join("");mo.hidden=LIST.length<=SHOWN;
     st.hidden=LIST.length>0;st.className="cmst";st.textContent="아직 댓글이 없습니다. 첫 댓글을 남겨 보세요.";}
   function fail(){var st=document.getElementById("cmSt"),ul=document.getElementById("cmList");if(!st)return;ul.innerHTML="";document.getElementById("cmMore").hidden=true;
     st.hidden=false;st.className="cmst cmerr";st.innerHTML='댓글을 불러오지 못했습니다 <button type="button" class="cmretry" id="cmRetry">다시 시도</button>';}
@@ -495,10 +509,13 @@ var SBC=(function(){
         else say(ERR[j.error]||"남기지 못했습니다. 잠시 뒤 다시 해 보세요.",1);})
       .catch(function(){say(navigator.onLine===false?"인터넷에 연결된 뒤 다시 남겨 주세요.":"지금은 댓글을 남길 수 없습니다. 잠시 뒤 다시 해 보세요.",1);})
       .then(function(){go.disabled=false;});});
+    var bx=box();if(bx.getAttribute("data-cmw"))return;bx.setAttribute("data-cmw","1"); /* 2.6.2: 같은 날을 다시 그려도(관리자 켜기·끄기) 칸 전체 듣개는 한 번만 — 두 번 붙으면 한 번 누름이 두 번 처리돼 ⋮ 가 열리자마자 닫히고 삭제 확인창이 두 번 뜬다 */
     box().addEventListener("input",function(ev){if(ev.target.id==="cmEd"){EDTXT=ev.target.value;var l=document.getElementById("cmEdLen"),em=document.getElementById("cmEdMsg");if(l)l.textContent=Array.from(ev.target.value).length+"/"+TEXT_MAX;if(em&&/cmbad/.test(em.className)){em.textContent="";em.className="cmmsg";}}});
     box().addEventListener("click",function(ev){var r=ev.target.closest("#cmRetry");if(r){document.getElementById("cmSt").textContent="댓글을 불러오는 중…";load();return;}
       if(ev.target.closest("#cmMore")){SHOWN+=STEP;draw();return;}
-      var b=ev.target.closest(".cmact button");if(!b)return;var it=b.closest(".cmitem"),id=it.dataset.id,act=b.dataset.act,d=DAY;
+      var k=ev.target.closest(".cmkebab");if(k){if(OPEN===k)closeMenu(true);else openMenu(k);return;}
+      var b=ev.target.closest(".cmact button,.cmmenu button");if(!b)return;var it=b.closest(".cmitem"),id=it.dataset.id,act=b.dataset.act,d=DAY;
+      var kb=it.querySelector(".cmkebab");if(b.closest(".cmmenu"))closeMenu(false);
       var c0=LIST.filter(function(x){return x.id===id;})[0];
       if(act==="edit"){if(!c0)return;EDIT=id;EDTXT=c0.text;draw();var e0=document.getElementById("cmEd");if(e0){e0.focus();e0.setSelectionRange(e0.value.length,e0.value.length);}return;}
       if(act==="cancel"){EDIT="";EDTXT="";draw();return;}
@@ -511,7 +528,7 @@ var SBC=(function(){
           if(j.ok){if(c0){c0.text=j.comment.text;c0.edited=j.comment.edited;}EDIT="";EDTXT="";draw();say("고쳤습니다.");}
           else{b.disabled=false;esay(ERR[j.error]||"고치지 못했습니다. 잠시 뒤 다시 해 보세요.",1);}})
         .catch(function(){b.disabled=false;esay(navigator.onLine===false?"인터넷에 연결된 뒤 다시 저장해 주세요.":"고치지 못했습니다. 잠시 뒤 다시 해 보세요.",1);});return;}
-      if((act==="own"||act==="delete")&&!confirm("이 댓글을 삭제할까요?"))return;b.disabled=true;
+      if((act==="own"||act==="delete")&&!confirm("이 댓글을 삭제할까요?")){if(kb)kb.focus();return;}b.disabled=true;
       var p=act==="own"?api("/v1/comments/"+encodeURIComponent(d)+"/"+encodeURIComponent(id),{method:"DELETE",auth:false})
         :api("/v1/admin/comments/"+encodeURIComponent(d)+"/"+encodeURIComponent(id),{method:"POST",body:{action:act}});
       p.then(function(j){if(!j.ok){b.disabled=false;say(ERR[j.error]||"처리하지 못했습니다.",1);return;}

@@ -274,6 +274,19 @@ header.top .unread[hidden]{display:none}
 .cmed{font:inherit;font-size:1rem;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;box-sizing:border-box;resize:vertical;min-height:5.2em}
 .cmed:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .cmold{margin:8px 0 0;font-size:.95rem;line-height:1.5;color:var(--muted)}
+/* 2.6.2 댓글 「⋮」 메뉴(오너 그림 · CEO 지시 2026-12-02): 칸 오른쪽 위 48px 단추 하나 → 작은 메뉴(줄마다 48px 이상 · 360px 에서도 칸 안) */
+.cmitem{position:relative}
+.cmitem.cmhid{opacity:1}
+.cmitem.cmhid>:not(.cmkebab):not(.cmmenu){opacity:.55}
+.cmhas .cmmeta{padding-right:38px;min-height:32px}
+.cmkebab{position:absolute;top:0;right:0;width:48px;height:48px;display:grid;place-items:center;padding:0;margin:0;font:inherit;background:transparent;border:0;border-radius:12px;color:var(--ink);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.cmkebab svg{width:24px;height:24px;fill:currentColor}
+.cmkebab[aria-expanded="true"]{background:var(--leaf-soft)}
+.cmmenu{position:absolute;top:46px;right:6px;z-index:30;min-width:10em;max-width:calc(100% - 12px);box-sizing:border-box;display:flex;flex-direction:column;background:var(--bg);border:1.5px solid var(--muted);border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.35);padding:4px 0;overflow:hidden}
+.cmmenu button{font:inherit;font-size:1rem;text-align:left;min-height:48px;padding:10px 20px;margin:0;background:transparent;border:0;border-radius:0;color:var(--ink);cursor:pointer;white-space:nowrap}
+.cmmenu button+button{border-top:1px solid var(--line)}
+.cmmenu button:hover,.cmmenu button:focus-visible{background:var(--leaf-soft)}
+.cm .cmmenu button:focus-visible{outline-offset:-3px}
 /* SBC-CSS:END */
 /* 2.6.1 목사님 기기 등록 코드: 숫자 자판 · 손가락 크기(48px 이상) */
 #set-admin #adm-code{min-height:48px;font-size:1.4rem;letter-spacing:.35em;text-align:center;font-variant-numeric:tabular-nums}
