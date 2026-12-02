@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6f8fb8"/><stop offset="0.5" stop-color="#f0cfa0"/><stop offset="0.68" stop-color="#ffe6b8"/></linearGradient>
+<radialGradient id="sun" cx="600" cy="255" r="430" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fffbe8"/><stop offset="0.2" stop-color="#ffecc0" stop-opacity="0.9"/><stop offset="0.55" stop-color="#ffd896" stop-opacity="0.3"/><stop offset="1" stop-color="#ffd896" stop-opacity="0"/></radialGradient>
+<linearGradient id="dry" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d3ad78"/><stop offset="1" stop-color="#9c7144"/></linearGradient>
+<linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3fbfc"/><stop offset="1" stop-color="#5aa3b8"/></linearGradient>
+<linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c79a62"/><stop offset="1" stop-color="#8a5f34"/></linearGradient>
+<linearGradient id="char" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2e2620"/><stop offset="1" stop-color="#5a4434"/></linearGradient>
+<radialGradient id="ash" cx="0.5" cy="0.4" r="0.6"><stop offset="0" stop-color="#d9d4cc"/><stop offset="1" stop-color="#8f877c"/></radialGradient>
+<radialGradient id="ember" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffb35c" stop-opacity="0.9"/><stop offset="1" stop-color="#ff7a2e" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#sky)"/>
+<rect width="1200" height="675" fill="url(#sun)"/>
+<g fill="#eef2f6" opacity="0.8"><ellipse cx="230" cy="105" rx="150" ry="30"/><ellipse cx="330" cy="88" rx="95" ry="24"/><ellipse cx="960" cy="118" rx="165" ry="32"/><ellipse cx="870" cy="98" rx="85" ry="22"/></g>
+<circle cx="600" cy="258" r="50" fill="#fff8e2"/>
+<g stroke="#fff3d6" stroke-width="3" opacity="0.45" stroke-linecap="round"><line x1="600" y1="190" x2="600" y2="140"/><line x1="660" y1="205" x2="700" y2="170"/><line x1="540" y1="205" x2="500" y2="170"/><line x1="680" y1="250" x2="735" y2="245"/><line x1="520" y1="250" x2="465" y2="245"/></g>
+<!-- far hills -->
+<path d="M0 320 C150 280 300 290 430 310 C520 300 560 300 600 312 C700 296 860 280 1000 300 C1080 292 1150 300 1200 306 L1200 380 L0 380 Z" fill="#a8a07e"/>
+<path d="M0 345 C180 325 360 335 520 345 L700 345 C860 330 1020 322 1200 340 L1200 400 L0 400 Z" fill="#b9a87c"/>
+<!-- dry land -->
+<rect x="0" y="372" width="1200" height="303" fill="url(#dry)"/>
+<g stroke="#80592f" stroke-width="2" fill="none" opacity="0.6"><path d="M40 600 l60 -30 l40 20 l50 -40"/><path d="M90 520 l40 -20 l30 30"/><path d="M230 640 l50 -40 l60 10"/><path d="M1010 610 l50 -30 l50 25"/><path d="M1060 520 l-40 -25 l-30 25"/><path d="M880 650 l40 -35 l50 15"/><path d="M150 450 l35 -15 l25 20"/></g>
+<!-- stream from the light (v3) -->
+<path d="M590 330 C600 360 640 380 700 400 C780 425 840 455 870 500 C900 545 930 600 1000 675 L1110 675 C1040 610 1000 550 970 500 C930 440 860 405 760 385 C680 368 625 355 610 330 Z" fill="url(#water)"/>
+<g stroke="#ffffff" stroke-width="2" fill="none" opacity="0.7" stroke-linecap="round"><path d="M700 405 q30 8 55 4"/><path d="M800 440 q30 14 50 12"/><path d="M890 520 q20 20 40 22"/><path d="M960 610 q25 18 50 20"/></g>
+<!-- green shoots along stream -->
+<g fill="#6fa040"><path d="M690 392 q-6 -26 4 -40 q2 22 -4 40z"/><path d="M760 395 q4 -28 18 -36 q-6 22 -18 36z"/><path d="M845 470 q-2 -30 12 -42 q-2 26 -12 42z"/><path d="M1000 540 q6 -30 22 -38 q-8 24 -22 38z"/><path d="M1060 600 q-4 -32 10 -46 q0 28 -10 46z"/><path d="M905 560 q-8 -28 0 -44 q4 24 0 44z"/></g>
+<g fill="#8cc055"><path d="M700 392 q10 -20 24 -24 q-10 16 -24 24z"/><path d="M855 470 q12 -18 26 -20 q-12 14 -26 20z"/><path d="M1012 540 q14 -16 28 -16 q-14 12 -28 16z"/></g>
+<!-- tree stump, left -->
+<path d="M250 470 L250 400 C250 388 340 388 340 400 L340 470 C360 478 370 488 380 492 L215 492 C225 486 235 478 250 470 Z" fill="url(#wood)"/>
+<ellipse cx="295" cy="400" rx="45" ry="12" fill="#e1c08c"/>
+<g fill="none" stroke="#a77d4a" stroke-width="2"><ellipse cx="295" cy="400" rx="30" ry="8"/><ellipse cx="295" cy="400" rx="15" ry="4"/></g>
+<g fill="#7a5530"><rect x="380" y="474" width="60" height="16" rx="6" transform="rotate(-8 410 482)"/><rect x="190" y="486" width="50" height="14" rx="6" transform="rotate(10 215 493)"/></g>
+<!-- center: ash heap of the burnt half (v16, v20) -->
+<ellipse cx="540" cy="520" rx="150" ry="42" fill="url(#ash)"/>
+<ellipse cx="540" cy="505" rx="105" ry="28" fill="#b8b1a6"/>
+<g fill="url(#char)"><rect x="470" y="482" width="110" height="20" rx="9" transform="rotate(-12 525 492)"/><rect x="520" y="490" width="100" height="18" rx="8" transform="rotate(14 570 499)"/><rect x="455" y="500" width="80" height="16" rx="7" transform="rotate(4 495 508)"/></g>
+<ellipse cx="545" cy="500" rx="40" ry="14" fill="url(#ember)" opacity="0.5"/>
+<g fill="none" stroke="#e8e4dc" stroke-width="5" stroke-linecap="round" opacity="0.5"><path d="M540 470 C525 440 560 420 545 390 C532 365 560 345 552 320"/><path d="M575 476 C590 450 570 430 585 405"/></g>
+<!-- center-right: the other half carved into a plain idol post, toppled (v17) -->
+<g transform="rotate(-72 700 520)">
+<rect x="650" y="390" width="96" height="210" rx="14" fill="url(#wood)"/>
+<ellipse cx="698" cy="385" rx="44" ry="34" fill="#b88a55"/>
+<g stroke="#7d5530" stroke-width="3" fill="none" opacity="0.8"><path d="M650 440 L746 440"/><path d="M650 470 L746 470"/><path d="M660 520 q38 14 76 0"/><path d="M660 560 q38 14 76 0"/></g>
+<g stroke="#9b7244" stroke-width="1.5" fill="none" opacity="0.7"><path d="M668 400 q4 90 0 190"/><path d="M698 420 q-4 80 2 170"/><path d="M726 410 q4 90 -2 180"/></g>
+</g>
+<ellipse cx="690" cy="560" rx="130" ry="14" fill="#5e4428" opacity="0.35"/>
+<!-- carving tools left near the post -->
+<g><rect x="790" y="548" width="70" height="8" rx="3" fill="#6b6f74" transform="rotate(-6 825 552)"/><rect x="845" y="543" width="30" height="12" rx="4" fill="#7a5530" transform="rotate(-6 860 549)"/></g>
+<!-- small stones -->
+<g fill="#9a8a72"><ellipse cx="420" cy="560" rx="22" ry="10"/><ellipse cx="960" cy="470" rx="18" ry="8"/><ellipse cx="160" cy="590" rx="26" ry="11"/></g>
+</svg>

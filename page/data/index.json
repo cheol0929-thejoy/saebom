@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-12-02",
+ "generated_for": "2026-12-03",
  "days": [
+  {
+   "id": "d20261203",
+   "iso": "2026-12-03",
+   "short": "12.03",
+   "date": "2026년 12월 3일 목요일",
+   "title": "내가 만든 신, 나를 만드신 하나님",
+   "ref": "이사야 44장 1~20절 · 중심 구절 17절",
+   "book": "이사야",
+   "topics": [
+    "하나님"
+   ],
+   "special": false,
+   "hasPastorAudio": true,
+   "hasAiAudio": true
+  },
   {
    "id": "d20261202",
    "iso": "2026-12-02",
