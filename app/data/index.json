@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-12-03",
+ "generated_for": "2026-12-04",
  "days": [
+  {
+   "id": "d20261204",
+   "iso": "2026-12-04",
+   "short": "12.04",
+   "date": "2026년 12월 4일 금요일",
+   "title": "안개가 걷힌 길로 돌아오라",
+   "ref": "이사야 44장 21절~45장 7절 · 중심 구절 44장 22절",
+   "book": "이사야",
+   "topics": [
+    "은혜와 용서"
+   ],
+   "special": false,
+   "hasPastorAudio": true,
+   "hasAiAudio": false
+  },
   {
    "id": "d20261203",
    "iso": "2026-12-03",
@@ -14,8 +29,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261202",
@@ -30,8 +44,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261201",
@@ -46,8 +59,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261130",
@@ -62,8 +74,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261128",
@@ -78,8 +89,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261127",
@@ -94,8 +104,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261126",
@@ -110,8 +119,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261125",
@@ -126,8 +134,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261124",
@@ -142,8 +149,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261123",
@@ -158,8 +164,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261121",
@@ -174,8 +179,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261120",
@@ -190,8 +194,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261119",
@@ -206,8 +209,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261118",
@@ -222,8 +224,7 @@
    ],
    "special": false,
    "hasPastorAudio": false,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261117",
@@ -238,8 +239,7 @@
    ],
    "special": false,
    "hasPastorAudio": false,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261116",
@@ -254,8 +254,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261114",
@@ -270,8 +269,7 @@
    ],
    "special": false,
    "hasPastorAudio": false,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261113",
@@ -286,8 +284,7 @@
    ],
    "special": false,
    "hasPastorAudio": false,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261112",
@@ -302,8 +299,7 @@
    ],
    "special": false,
    "hasPastorAudio": false,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261111",
@@ -318,8 +314,7 @@
    ],
    "special": false,
    "hasPastorAudio": false,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261110",
@@ -334,8 +329,7 @@
    ],
    "special": false,
    "hasPastorAudio": false,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261109",
@@ -350,8 +344,7 @@
    ],
    "special": false,
    "hasPastorAudio": false,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261107",
@@ -366,8 +359,7 @@
    ],
    "special": false,
    "hasPastorAudio": false,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261106",
@@ -382,8 +374,7 @@
    ],
    "special": false,
    "hasPastorAudio": false,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261105",
@@ -398,8 +389,7 @@
    ],
    "special": false,
    "hasPastorAudio": false,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261104",
@@ -414,8 +404,7 @@
    ],
    "special": false,
    "hasPastorAudio": false,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261103",
@@ -430,8 +419,7 @@
    ],
    "special": false,
    "hasPastorAudio": false,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261102",
@@ -446,8 +434,7 @@
    ],
    "special": false,
    "hasPastorAudio": false,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261031",
@@ -463,8 +450,7 @@
    ],
    "special": false,
    "hasPastorAudio": false,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261030",
@@ -480,8 +466,7 @@
    ],
    "special": false,
    "hasPastorAudio": false,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261028",
@@ -708,232 +693,5 @@
    "hasPastorAudio": false,
    "hasAiAudio": true
   }
- ],
- "full": {
-  "2026-12-03": {
-   "id": "d20261203",
-   "image": {
-    "src": "img/2026-12-03.svg",
-    "alt": "새벽빛 아래 나무 그루터기 옆에 장작불이 꺼져 재만 남아 있고, 그 곁에 쓰러진 작은 나무 신상이 놓여 있으며, 뒤편 메마른 땅 사이로 맑은 시내가 흘러 들어온다",
-    "caption": "재와 시냇물 · 새봄묵상 그림"
-   },
-   "iso": "2026-12-03",
-   "date": "2026년 12월 3일 목요일",
-   "short": "12.03",
-   "title": "내가 만든 신, 나를 만드신 하나님",
-   "book": "이사야",
-   "topics": [
-    "하나님"
-   ],
-   "ref": "이사야 44장 1~20절 · 중심 구절 17절",
-   "audio": "audio/2026-12-03.mp3",
-   "dur": "9분 3초",
-   "audio_f": "audio/2026-12-03-f.mp3",
-   "dur_f": "3분 33초",
-   "audio_m": "audio/2026-12-03-m.mp3",
-   "dur_m": "3분 47초",
-   "verses": [
-    [
-     17,
-     "그 나머지로 신상 곧 자기의 우상을 만들고 그 앞에 엎드려 경배하며 그것에게 기도하여 이르기를 너는 나의 신이니 나를 구원하라 하는도다"
-    ]
-   ],
-   "observe": [
-    "2절에서는 하나님께서 이스라엘을 지으시고, 9~17절에서는 **인간이 자신이 섬길 신을 만듭니다.** 우상숭배자는 나무의 일부로 음식을 준비하고 나머지로 신상을 만들어 구원을 요청합니다. 17절에서 그는 그 신상 앞에 엎드려 “너는 나의 신이니 나를 구원하라” 하고 기도합니다. 20절은 그 모습을 **재를 먹는 것**으로 표현합니다. 반면 3절에서 하나님은 목마른 자에게 물을 주겠다고 약속하십니다."
-   ],
-   "interpret": [
-    "**자신을 만드신 하나님 대신 자신이 만든 것을 의지하는 것이 우상숭배의 어리석음입니다.** 팀 켈러의 『내가 만든 신』의 취지처럼, 하나님께서 주신 **좋은 것도 하나님만이 주실 수 있는 것을 기대하는 대상이 되면 우상이 될 수 있습니다.** 12절의 지친 우상 제작자와 3절의 은혜를 부어 주시는 하나님이 대조됩니다. **우리는 구원을 만들어 내는 사람이 아니라 예수 그리스도 안에서 구원의 은혜를 받는 사람입니다.**"
-   ],
-   "key": "내가 만든 것을 의지하지 말고, 나를 만드신 하나님을 의지하십시오.",
-   "apply": [
-    "**자녀를 사랑하되 하나님께 맡기고, 미래를 준비하되 하나님을 신뢰하십시오.** 나는 무엇을 잃으면 인생이 무너질 것처럼 두려워합니까? 오늘 하나님께 맡길 걱정은 무엇입니까?"
-   ],
-   "practice": "",
-   "prayer": [
-    "하나님 아버지,",
-    "우리를 지으시고 구원하시며 오늘도 우리의 삶을 돌보아 주시니 감사합니다.",
-    "하나님께서 주신 선물을 사랑하다가 그 선물을 주신 하나님을 잊고 살아왔던 우리의 어리석음을 용서하여 주십시오.",
-    "우리의 가정도, 자녀도, 앞으로 살아갈 모든 날도 주님께 맡깁니다.",
-    "내가 만든 것이 아니라 나를 만드신 하나님을 의지하며 오늘 하루를 살아가게 하옵소서.",
-    "예수님의 이름으로 기도합니다. 아멘."
-   ],
-   "requests": [
-    "하나. 2027년 새해 사역을 기도로 준비하고 있습니다. 우리 교회에 꼭 필요하고 하나님의 마음에 합한 사역 계획이 온전히 세워지게 하소서. 아멘.",
-    "둘. 담임목사님께 성령 충만과 지혜 충만을 더하여 주셔서, 교회를 건강하게 세워가는 섬김의 리더십을 잘 감당하게 하소서. 아멘.",
-    "셋. 교회의 미래인 다음세대를 향한 거룩한 비전을 품게 하시고, 어린 영혼들이 믿음 안에서 바르게 자라나게 하소서. 아멘.",
-    "넷. 12월부터 새롭게 시작되는 ‘가정새벽교회’를 통해 온 성도가 하나의 말씀과 목표를 품고 함께 기도하며 세워가는 살아 있는 교회가 되게 하소서. 아멘.",
-    "다섯. 육신의 연약함과 질병으로 고통받는 성도님들에게 주님의 치유 광선을 비추사 깨끗함과 강건함의 은혜를 베풀어 주소서. 아멘."
-   ],
-   "verse": "그 나머지로 신상 곧 자기의 우상을 만들고 그 앞에 엎드려 경배하며 그것에게 기도하여 이르기를 너는 나의 신이니 나를 구원하라 하는도다",
-   "verseRef": "이사야 44장 17절",
-   "audio_base": "https://390c2bfa-a026-419c-8ba4-610297f81a00.frame.claudeusercontent.com/_f/1795058595-16e9/",
-   "listen": "https://claude.ai/artifact/83acT3uNMUC3NGidY5284F#d20261203",
-   "share": "https://cheol0929-thejoy.github.io/saebom/kakao.html?d=1203",
-   "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "v": 2,
-   "voices": [
-    {
-     "key": "p",
-     "label": "신철 목사 음성",
-     "short": "목사",
-     "src": "https://cheol0929-thejoy.github.io/saebom-audio/2026/2026-12-03_pastor.mp3",
-     "fallback": "https://raw.githubusercontent.com/cheol0929-thejoy/saebom-audio/main/2026/2026-12-03_pastor.mp3",
-     "path": "audio/2026-12-03.mp3",
-     "dur": "9분 3초"
-    },
-    {
-     "key": "f",
-     "label": "여성 낭독",
-     "short": "여",
-     "src": "https://cheol0929-thejoy.github.io/saebom-audio/2026/2026-12-03_f.mp3",
-     "fallback": "https://raw.githubusercontent.com/cheol0929-thejoy/saebom-audio/main/2026/2026-12-03_f.mp3",
-     "path": "audio/2026-12-03-f.mp3",
-     "dur": "3분 33초"
-    },
-    {
-     "key": "m",
-     "label": "남성 낭독",
-     "short": "남",
-     "src": "https://cheol0929-thejoy.github.io/saebom-audio/2026/2026-12-03_m.mp3",
-     "fallback": "https://raw.githubusercontent.com/cheol0929-thejoy/saebom-audio/main/2026/2026-12-03_m.mp3",
-     "path": "audio/2026-12-03-m.mp3",
-     "dur": "3분 47초"
-    }
-   ],
-   "pastor_release_url": "https://cheol0929-thejoy.github.io/saebom-audio/2026/2026-12-03_pastor.mp3",
-   "card": "https://cheol0929-thejoy.github.io/saebom/kakao.html?d=1203",
-   "card_page": "https://cheol0929-thejoy.github.io/saebom/1203.html"
-  },
-  "2026-12-02": {
-   "id": "d20261202",
-   "image": {
-    "src": "img/2026-12-02.svg",
-    "alt": "새벽빛이 비치는 사막 한가운데로 맑은 강물이 흘러 들어오고 강을 따라 푸른 풀과 길이 생겨 멀리 산으로 이어지며, 앞쪽 바위 위에는 글씨가 지워진 빈 석판과 깃털 하나가 놓여 있다",
-    "caption": "광야에 길을, 사막에 강을 · 새봄묵상 그림"
-   },
-   "iso": "2026-12-02",
-   "date": "2026년 12월 2일 수요일",
-   "short": "12.02",
-   "title": "네 죄를 기억하지 아니하리라",
-   "book": "이사야",
-   "topics": [
-    "은혜와 용서"
-   ],
-   "ref": "이사야 43장 14~28절 (18~25절)",
-   "audio": "audio/2026-12-02.mp3",
-   "dur": "9분 46초",
-   "audio_f": "audio/2026-12-02-f.mp3",
-   "dur_f": "7분 25초",
-   "audio_m": "audio/2026-12-02-m.mp3",
-   "dur_m": "8분 0초",
-   "verses": [
-    [
-     18,
-     "너희는 이전 일을 기억하지 말며 옛날 일을 생각하지 말라"
-    ],
-    [
-     19,
-     "보라 내가 새 일을 행하리니 이제 나타낼 것이라 너희가 그것을 알지 못하겠느냐 반드시 내가 광야에 길을 사막에 강을 내리니"
-    ],
-    [
-     20,
-     "장차 들짐승 곧 승냥이와 타조도 나를 존경할 것은 내가 광야에 물을, 사막에 강들을 내어 내 백성, 내가 택한 자에게 마시게 할 것임이라"
-    ],
-    [
-     21,
-     "이 백성은 내가 나를 위하여 지었나니 나를 찬송하게 하려 함이니라"
-    ],
-    [
-     22,
-     "그러나 야곱아 너는 나를 부르지 아니하였고 이스라엘아 너는 나를 괴롭게 여겼으며"
-    ],
-    [
-     23,
-     "네 번제의 양을 내게로 가져오지 아니하였고 네 제물로 나를 공경하지 아니하였느니라 나는 제물로 말미암아 너를 수고롭게 하지 아니하였고 유향으로 말미암아 너를 괴롭게 하지 아니하였거늘"
-    ],
-    [
-     24,
-     "너는 나를 위하여 돈으로 향품을 사지 아니하며 희생의 기름으로 나를 흡족하게 하지 아니하고 네 죄짐으로 나를 수고롭게 하며 네 죄악으로 나를 괴롭게 하였느니라"
-    ],
-    [
-     25,
-     "나 곧 나는 나를 위하여 네 허물을 도말하는 자니 네 죄를 기억하지 아니하리라"
-    ]
-   ],
-   "observe": [
-    "14절부터 17절에서 하나님은 바벨론을 치시고, 바다 가운데 길을 내셨던 구속자이심을 밝히십니다. 18절부터 21절에서 이전 일을 기억하지 말라 하시며, 광야에 길을 사막에 강을 내는 새 일을 약속하십니다. 22절부터 24절에서 이스라엘은 하나님을 부르지 않았고 죄짐으로 하나님을 수고롭게 했습니다. 25절부터 28절에서 하나님은 자신을 위하여 허물을 도말하고 죄를 기억하지 않겠다고 하시면서도, 범죄한 조상과 교사들 때문에 내리신 징계를 말씀하십니다."
-   ],
-   "interpret": [
-    "여러분, 어제 43장 앞부분에서 하나님은 \"너는 내 것이라\" 하셨습니다. 오늘 본문은 이어서 기억이라는 말을 세 번 꺼냅니다. 18절은 \"기억하지 말며\", 25절은 \"기억하지 아니하리라\", 26절은 \"기억이 나게 하라\"고 합니다.",
-    "첫째, 지난 일에 붙잡혀 있지 말라고 하십니다. 18절을 보십시오. \"너희는 이전 일을 기억하지 말며 옛날 일을 생각하지 말라\" 16절과 17절은 홍해에 길을 내신 출애굽 사건을 떠올립니다. 그런데 하나님은 그 놀라운 옛일에만 머물지 말라고 하십니다. 19절에서 \"반드시 내가 광야에 길을 사막에 강을 내리니\" 하십니다. 광야는 길이 없는 곳이고, 사막은 물이 없는 곳입니다. 바로 그곳에 하나님이 길과 강을 내십니다. **하나님은 지난 일에 묶인 사람에게 오늘 새 길을 내십니다.**",
-    "둘째, 우리는 죄짐으로 하나님을 수고롭게 했습니다. 22절부터 24절에서 이스라엘은 하나님을 부르지 않았고, 하나님을 괴롭게 여겼습니다. 그리고 24절에서 이렇게 말씀하십니다. \"네 죄짐으로 나를 수고롭게 하며 네 죄악으로 나를 괴롭게 하였느니라\" 우리가 하나님을 섬긴 것이 아니라, 오히려 하나님께 죄의 짐을 지워 드린 것입니다. 솔직히 말하면, 우리는 하나님께 드린 것보다 떠넘긴 것이 더 많습니다. 신앙은 내가 하나님께 무엇을 해 드렸는지가 아니라 **하나님이 나를 위해 무엇을 지셨는지에서 시작합니다.**",
-    "셋째, 하나님은 내 허물을 지우시고 기억하지 않으십니다. 25절입니다. \"나 곧 나는 나를 위하여 네 허물을 도말하는 자니 네 죄를 기억하지 아니하리라\" 도말한다는 히브리어로 마하입니다. 쓴 글씨를 문질러 깨끗이 지워 없앤다는 뜻입니다. 하나님은 \"나를 위하여\" 지우신다고 하십니다. 우리가 잘해서가 아니라 하나님의 이름과 사랑 때문입니다. 이 약속은 십자가에서 이루어졌습니다. 골로새서 2장 14절은 이렇게 말합니다. \"우리를 거스르고 불리하게 하는 법조문으로 쓴 증서를 지우시고 제하여 버리사 십자가에 못 박으시고\" 우리를 고발하던 증서는 예수님의 십자가에 함께 못 박혔습니다. 우리가 기억해야 할 것은 내 죄의 목록이 아니라 하나님의 약속입니다. **하나님이 잊기로 하신 죄를 내가 붙들고 살 이유가 없습니다.** 그 주님의 마음을 풀어 보면 이렇습니다. \"얘야, 네 허물은 내가 지웠다. 나는 그것을 기억하지 않는다. 너도 이제 그 짐을 내려놓고 나와 함께 새 길을 가자.\" 아멘."
-   ],
-   "key": "하나님은 우리의 허물을 지우시고 오늘 새 길을 여십니다. 하나님이 잊기로 하신 죄를 내가 붙들고 살 이유가 없습니다.",
-   "apply": [
-    "여러분, 어릴 적 연필로 세게 눌러 쓴 글씨는 지우개로 지워도 자국이 남았습니다. 우리 마음에도 오래전 지은 죄, 내가 준 상처, 받은 상처의 자국이 남아 있습니다. 마음속에서 이런 소리가 올라옵니다. \"그 일만은 용서받지 못했을 거야.\" \"내가 나를 용서할 수가 없어.\" 그럴 때 내 죄의 목록을 다시 꺼내 읽지 마십시오. 25절을 소리 내어 읽으십시오.",
-    "**신앙은 \"내 죄를 내가 끝까지 기억하는 것\"이 아니라,** \"하나님이 지우신 것을 믿고 새 길을 걷는 것\"입니다. **하나님은 우리의 허물을 지우시고 오늘 새 길을 여십니다.**",
-    "오늘은 수요일입니다. 저녁 7시 30분 수요예배에서 함께 하나님의 말씀 앞에 섭니다. 지워 주신 은혜를 감사하며 예배의 자리로 나오십시오. 지난 일에 묶이지 않고 지우신 은혜를 기억하며 새 길을 걷는 우리 새봄 식구들이 되시길 주님의 이름으로 축복합니다."
-   ],
-   "practice": "",
-   "prayer": [
-    "하나님 아버지,",
-    "죄짐으로 주님을 수고롭게 한 우리를 버리지 않으시고,",
-    "주님을 위하여 우리의 허물을 지워 주시니 감사합니다.",
-    "지난 일에 묶여 원망하고, 주님이 지우신 죄를 다시 붙들고 살던 우리를 용서하여 주십시오.",
-    "우리를 고발하던 증서를 십자가에 못 박으신 예수 그리스도를 찬양합니다.",
-    "오늘 광야 같은 자리에도 새 길을 내어 주시고,",
-    "지우신 은혜를 기억하며 살게 하옵소서.",
-    "예수님의 이름으로 기도합니다. 아멘!"
-   ],
-   "requests": [
-    "하나. 2027년 새해 사역을 기도로 준비하고 있습니다. 우리 교회에 꼭 필요하고 하나님의 마음에 합한 사역 계획이 온전히 세워지게 하소서. 아멘.",
-    "둘. 담임목사님께 성령 충만과 지혜 충만을 더하여 주셔서, 교회를 건강하게 세워가는 섬김의 리더십을 잘 감당하게 하소서. 아멘.",
-    "셋. 교회의 미래인 다음세대를 향한 거룩한 비전을 품게 하시고, 어린 영혼들이 믿음 안에서 바르게 자라나게 하소서. 아멘.",
-    "넷. 12월부터 새롭게 시작되는 ‘가정새벽교회’를 통해 온 성도가 하나의 말씀과 목표를 품고 함께 기도하며 세워가는 살아 있는 교회가 되게 하소서. 아멘.",
-    "다섯. 육신의 연약함과 질병으로 고통받는 성도님들에게 주님의 치유 광선을 비추사 깨끗함과 강건함의 은혜를 베풀어 주소서. 아멘."
-   ],
-   "verse": "나 곧 나는 나를 위하여 네 허물을 도말하는 자니 네 죄를 기억하지 아니하리라",
-   "verseRef": "이사야 43장 25절",
-   "audio_base": "https://390c2bfa-a026-419c-8ba4-610297f81a00.frame.claudeusercontent.com/_f/1795058595-16e9/",
-   "listen": "https://claude.ai/artifact/83acT3uNMUC3NGidY5284F#d20261202",
-   "share": "https://cheol0929-thejoy.github.io/saebom/kakao.html?d=1202",
-   "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "v": 2,
-   "voices": [
-    {
-     "key": "p",
-     "label": "신철 목사 음성",
-     "short": "목사",
-     "src": "https://cheol0929-thejoy.github.io/saebom-audio/2026/2026-12-02_pastor.mp3",
-     "fallback": "https://raw.githubusercontent.com/cheol0929-thejoy/saebom-audio/main/2026/2026-12-02_pastor.mp3",
-     "path": "audio/2026-12-02.mp3",
-     "dur": "9분 46초"
-    },
-    {
-     "key": "f",
-     "label": "여성 낭독",
-     "short": "여",
-     "src": "https://cheol0929-thejoy.github.io/saebom-audio/2026/2026-12-02_f.mp3",
-     "fallback": "https://raw.githubusercontent.com/cheol0929-thejoy/saebom-audio/main/2026/2026-12-02_f.mp3",
-     "path": "audio/2026-12-02-f.mp3",
-     "dur": "7분 25초"
-    },
-    {
-     "key": "m",
-     "label": "남성 낭독",
-     "short": "남",
-     "src": "https://cheol0929-thejoy.github.io/saebom-audio/2026/2026-12-02_m.mp3",
-     "fallback": "https://raw.githubusercontent.com/cheol0929-thejoy/saebom-audio/main/2026/2026-12-02_m.mp3",
-     "path": "audio/2026-12-02-m.mp3",
-     "dur": "8분 0초"
-    }
-   ],
-   "pastor_release_url": "https://cheol0929-thejoy.github.io/saebom-audio/2026/2026-12-02_pastor.mp3",
-   "card": "https://cheol0929-thejoy.github.io/saebom/kakao.html?d=1202",
-   "card_page": "https://cheol0929-thejoy.github.io/saebom/1202.html"
-  }
- }
+ ]
 }
