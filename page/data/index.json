@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-12-03",
+ "generated_for": "2026-12-04",
  "days": [
+  {
+   "id": "d20261204",
+   "iso": "2026-12-04",
+   "short": "12.04",
+   "date": "2026년 12월 4일 금요일",
+   "title": "안개가 걷힌 길로 돌아오라",
+   "ref": "이사야 44장 21절~45장 7절 · 중심 구절 44장 22절",
+   "book": "이사야",
+   "topics": [
+    "은혜와 용서"
+   ],
+   "special": false,
+   "hasPastorAudio": true,
+   "hasAiAudio": false
+  },
   {
    "id": "d20261203",
    "iso": "2026-12-03",
