@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d9cc4"/><stop offset="0.55" stop-color="#f2d3a4"/><stop offset="0.7" stop-color="#ffe7bc"/></linearGradient>
+<radialGradient id="sun" cx="600" cy="250" r="430" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fffbe8"/><stop offset="0.2" stop-color="#ffecc0" stop-opacity="0.9"/><stop offset="0.55" stop-color="#ffd896" stop-opacity="0.3"/><stop offset="1" stop-color="#ffd896" stop-opacity="0"/></radialGradient>
+<linearGradient id="soil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a6440"/><stop offset="1" stop-color="#4f3822"/></linearGradient>
+<linearGradient id="frost" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef3f6"/><stop offset="1" stop-color="#c8d3da"/></linearGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#sky)"/><rect width="1200" height="675" fill="url(#sun)"/>
+<!-- sun hidden behind cloud, rays escaping -->
+<circle cx="600" cy="230" r="52" fill="#fff8e2"/>
+<g stroke="#fff3d6" stroke-width="4" opacity="0.55" stroke-linecap="round"><line x1="600" y1="300" x2="600" y2="350"/><line x1="660" y1="290" x2="710" y2="335"/><line x1="540" y1="290" x2="490" y2="335"/><line x1="700" y1="250" x2="760" y2="270"/><line x1="500" y1="250" x2="440" y2="270"/></g>
+<g fill="#e4e8ee"><ellipse cx="600" cy="225" rx="170" ry="48"/><ellipse cx="520" cy="205" rx="90" ry="36"/><ellipse cx="690" cy="200" rx="100" ry="40"/><ellipse cx="600" cy="185" rx="70" ry="34"/></g>
+<g fill="#eef1f5" opacity="0.8"><ellipse cx="180" cy="120" rx="150" ry="30"/><ellipse cx="1030" cy="130" rx="150" ry="30"/></g>
+<path d="M0 300 C180 270 360 280 520 292 L700 292 C860 280 1020 270 1200 288 L1200 360 L0 360 Z" fill="#aab0a6"/>
+<!-- frosted field surface -->
+<rect x="0" y="340" width="1200" height="40" fill="url(#frost)"/>
+<!-- soil cross-section -->
+<rect x="0" y="378" width="1200" height="297" fill="url(#soil)"/>
+<line x1="0" y1="378" x2="1200" y2="378" stroke="#f4f7f9" stroke-width="4"/>
+<!-- barley sprouts: tiny above, long roots below -->
+<g id="plants">
+<g><path d="M220 378 q-4 -11 -12 -22" stroke="#7fae4a" stroke-width="3" fill="none"/><path d="M220 378 q4 -11 12 -18" stroke="#8cbc55" stroke-width="3" fill="none"/>
+<g stroke="#e8d7b0" stroke-width="2" fill="none" opacity="0.9"><path d="M220 380 q-6 46.666666666666664 -2 140"/><path d="M220 380 q-30 35 -46 98"/><path d="M220 380 q28 35 44 105"/><path d="M220 400 q-18 28 -26 63"/><path d="M220 400 q18 28 26 70"/></g></g>
+<g><path d="M330 378 q-4 -11 -12 -22" stroke="#7fae4a" stroke-width="3" fill="none"/><path d="M330 378 q4 -11 12 -18" stroke="#8cbc55" stroke-width="3" fill="none"/>
+<g stroke="#e8d7b0" stroke-width="2" fill="none" opacity="0.9"><path d="M330 380 q-6 59 -2 177"/><path d="M330 380 q-30 44.25 -46 123.89999999999999"/><path d="M330 380 q28 44.25 44 132.75"/><path d="M330 400 q-18 35.4 -26 79.65"/><path d="M330 400 q18 35.4 26 88.5"/></g></g>
+<g><path d="M440 378 q-4 -11 -12 -22" stroke="#7fae4a" stroke-width="3" fill="none"/><path d="M440 378 q4 -11 12 -18" stroke="#8cbc55" stroke-width="3" fill="none"/>
+<g stroke="#e8d7b0" stroke-width="2" fill="none" opacity="0.9"><path d="M440 380 q-6 51.333333333333336 -2 154"/><path d="M440 380 q-30 38.5 -46 107.8"/><path d="M440 380 q28 38.5 44 115.5"/><path d="M440 400 q-18 30.8 -26 69.3"/><path d="M440 400 q18 30.8 26 77"/></g></g>
+<g><path d="M520 378 q-4 -11 -12 -22" stroke="#7fae4a" stroke-width="3" fill="none"/><path d="M520 378 q4 -11 12 -18" stroke="#8cbc55" stroke-width="3" fill="none"/>
+<g stroke="#e8d7b0" stroke-width="2" fill="none" opacity="0.9"><path d="M520 380 q-6 63.666666666666664 -2 191"/><path d="M520 380 q-30 47.75 -46 133.7"/><path d="M520 380 q28 47.75 44 143.25"/><path d="M520 400 q-18 38.2 -26 85.95"/><path d="M520 400 q18 38.2 26 95.5"/></g></g>
+<g><path d="M600 378 q-4 -19 -12 -38" stroke="#7fae4a" stroke-width="5" fill="none"/><path d="M600 378 q4 -19 12 -34" stroke="#8cbc55" stroke-width="5" fill="none"/>
+<g stroke="#e8d7b0" stroke-width="3" fill="none" opacity="0.9"><path d="M600 380 q-6 76.66666666666667 -2 230"/><path d="M600 380 q-30 57.5 -46 161"/><path d="M600 380 q28 57.5 44 172.5"/><path d="M600 400 q-18 46 -26 103.5"/><path d="M600 400 q18 46 26 115"/></g></g>
+<g><path d="M680 378 q-4 -11 -12 -22" stroke="#7fae4a" stroke-width="3" fill="none"/><path d="M680 378 q4 -11 12 -18" stroke="#8cbc55" stroke-width="3" fill="none"/>
+<g stroke="#e8d7b0" stroke-width="2" fill="none" opacity="0.9"><path d="M680 380 q-6 48.333333333333336 -2 145"/><path d="M680 380 q-30 36.25 -46 101.5"/><path d="M680 380 q28 36.25 44 108.75"/><path d="M680 400 q-18 29 -26 65.25"/><path d="M680 400 q18 29 26 72.5"/></g></g>
+<g><path d="M760 378 q-4 -11 -12 -22" stroke="#7fae4a" stroke-width="3" fill="none"/><path d="M760 378 q4 -11 12 -18" stroke="#8cbc55" stroke-width="3" fill="none"/>
+<g stroke="#e8d7b0" stroke-width="2" fill="none" opacity="0.9"><path d="M760 380 q-6 60.666666666666664 -2 182"/><path d="M760 380 q-30 45.5 -46 127.39999999999999"/><path d="M760 380 q28 45.5 44 136.5"/><path d="M760 400 q-18 36.4 -26 81.9"/><path d="M760 400 q18 36.4 26 91"/></g></g>
+<g><path d="M870 378 q-4 -11 -12 -22" stroke="#7fae4a" stroke-width="3" fill="none"/><path d="M870 378 q4 -11 12 -18" stroke="#8cbc55" stroke-width="3" fill="none"/>
+<g stroke="#e8d7b0" stroke-width="2" fill="none" opacity="0.9"><path d="M870 380 q-6 53 -2 159"/><path d="M870 380 q-30 39.75 -46 111.3"/><path d="M870 380 q28 39.75 44 119.25"/><path d="M870 400 q-18 31.8 -26 71.55"/><path d="M870 400 q18 31.8 26 79.5"/></g></g>
+<g><path d="M980 378 q-4 -11 -12 -22" stroke="#7fae4a" stroke-width="3" fill="none"/><path d="M980 378 q4 -11 12 -18" stroke="#8cbc55" stroke-width="3" fill="none"/>
+<g stroke="#e8d7b0" stroke-width="2" fill="none" opacity="0.9"><path d="M980 380 q-6 65.33333333333333 -2 196"/><path d="M980 380 q-30 49 -46 137.2"/><path d="M980 380 q28 49 44 147"/><path d="M980 400 q-18 39.2 -26 88.2"/><path d="M980 400 q18 39.2 26 98"/></g></g>
+</g>
+<!-- light shaft into the soil from above at center -->
+<path d="M560 378 L640 378 L700 675 L500 675 Z" fill="#ffe6a8" opacity="0.12"/>
+<g fill="#6a4c30"><ellipse cx="120" cy="520" rx="22" ry="10"/><ellipse cx="1090" cy="560" rx="26" ry="11"/><ellipse cx="420" cy="620" rx="18" ry="8"/><ellipse cx="800" cy="610" rx="20" ry="9"/></g>
+</svg>

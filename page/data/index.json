@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-12-04",
+ "generated_for": "2026-12-05",
  "days": [
+  {
+   "id": "d20261205",
+   "iso": "2026-12-05",
+   "short": "12.05",
+   "date": "2026년 12월 5일 토요일",
+   "title": "숨어 계셔도 구원자이신 하나님",
+   "ref": "이사야 45장 8~17절 · 중심 구절 15절",
+   "book": "이사야",
+   "topics": [
+    "고난과 소망"
+   ],
+   "special": false,
+   "hasPastorAudio": true,
+   "hasAiAudio": false
+  },
   {
    "id": "d20261204",
    "iso": "2026-12-04",
