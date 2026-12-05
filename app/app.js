@@ -1,6 +1,6 @@
 /* 새봄묵상 앱 — 재작업 2026-11-20 (worker-2). 이 파일의 화면 코드(render·색인·재생기·글자 크기)는 새봄묵상 페이지 index.html(ver 1795058595-16e9)의 스크립트를 그대로 옮기고,
    데이터만 app/data(묶음 B: index.json + 날짜별 json)에서 읽도록 몇 줄 바꿨다. 앱에만 있는 것: 설정 화면(밝게/어둡게·홈 화면에 추가·알림·앱 정보), 인터넷 없음 표시, 아이폰 보조 링크. */
-var VERSION="v1-3d4b7197ed", APP_VER="2.6.3", BUILT="2026-12-03"; /* v2.0.3: VERSION = 빌드 판(해시), APP_VER = 사람이 읽는 판 - 원본은 manifest.webmanifest 의 version, stamp_app.py 가 sw.js 와 여기에 똑같이 넣는다 */
+var VERSION="v1-2dec8d77f6", APP_VER="2.6.5", BUILT="2026-12-05"; /* v2.0.3: VERSION = 빌드 판(해시), APP_VER = 사람이 읽는 판 - 원본은 manifest.webmanifest 의 version, stamp_app.py 가 sw.js 와 여기에 똑같이 넣는다 */
 var DATA_IDX=null, DAYS={};
 var ARTIFACT="https://cheol0929-thejoy.github.io/saebom/page/"; /* v2.2.2 (owner GO via CEO 11-21): 아이폰 「묵상 페이지에서 듣기」 = GitHub 페이지(#dYYYYMMDD), claude.ai 아티팩트로 가지 않음 */
 const IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
@@ -49,7 +49,7 @@ function render(id){const tok=++RTOK,dir=NAVDIR;NAVDIR="";PENDING=id; /* r2 (Cod
   const cur=pick?{src:pick[1],dur:pick[2]||"",kind:pick[0],fb:pick[5]||""}:null;
   const RL=[[SLOW,"천천히"],[1,"보통"],[1.2,"빠르게"]]; /* 2.5.0 오너 지시(CEO 2026-11-28 20:2x): 큰 단추 천천히·보통·빠르게, 처음 = 보통, 천천히만 목소리별(rateOf) */
   const audio=cur
-    ? `<div class="tts"><span class="lab">듣기</span><button type="button" class="sk" id="sk-b" data-skip="-15" aria-label="15초 뒤로"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 4V1L7 5l5 4V6a7 7 0 1 1-7 7H3a9 9 0 1 0 9-9z"/></svg><span aria-hidden="true">15</span></button><button type="button" class="pp" id="pp" aria-label="재생">▶</button><button type="button" class="sk fw" id="sk-f" data-skip="15" aria-label="15초 앞으로"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 4V1l5 4-5 4V6a7 7 0 1 0 7 7h2a9 9 0 1 1-9-9z"/></svg><span aria-hidden="true">15</span></button><span class="brk" aria-hidden="true"></span><button type="button" class="st" id="st" aria-label="처음으로" disabled>■</button>${ALL.length>1?`<span class="vsel" role="group" aria-label="목소리">${ALL.map(x=>`<button type="button" data-voice="${x[0]}" class="${pick&&x[0]===pick[0]?"on":""}" aria-pressed="${pick&&x[0]===pick[0]}"${x[1]?"":" disabled"} title="${x[3]}${x[1]?"":" · 아직 없습니다"}">${x[4]}</button>`).join("")}</span>`:""}</div>
+    ? `<div class="tts"><span class="lab">듣기</span><button type="button" class="sk" id="sk-b" data-skip="-15" aria-label="15초 뒤로"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 4V1L7 5l5 4V6a7 7 0 1 1-7 7H3a9 9 0 1 0 9-9z"/></svg><span aria-hidden="true">15</span></button><button type="button" class="pp" id="pp" aria-label="재생"><span class="ppi" aria-hidden="true">▶</span><span class="ppl" aria-hidden="true">재생</span></button><button type="button" class="sk fw" id="sk-f" data-skip="15" aria-label="15초 앞으로"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 4V1l5 4-5 4V6a7 7 0 1 0 7 7h2a9 9 0 1 1-9-9z"/></svg><span aria-hidden="true">15</span></button><span class="brk" aria-hidden="true"></span><button type="button" class="st" id="st" aria-label="처음으로" disabled>■</button>${ALL.length>1?`<span class="vsel" role="group" aria-label="목소리">${ALL.map(x=>`<button type="button" data-voice="${x[0]}" class="${pick&&x[0]===pick[0]?"on":""}" aria-pressed="${pick&&x[0]===pick[0]}"${x[1]?"":" disabled"} title="${x[3]}${x[1]?"":" · 아직 없습니다"}">${x[4]}</button>`).join("")}</span>`:""}</div>
        <div class="bar"><span class="tm"><span id="cur">0:00</span> / <span id="tot">${esc(cur.dur?cur.dur.replace(/(\d+)분 (\d+)초/,(m,a,b)=>a+":"+b.padStart(2,"0")):"--:--")}</span></span><input type="range" id="seek" min="0" max="1000" value="0" aria-label="재생 위치"></div>
        <div class="spd" role="group" aria-label="읽는 속도">${RL.map(([r,l])=>`<button type="button" data-rate="${r}" class="${r===RATE?"on":""}" aria-pressed="${r===RATE}">${l}</button>`).join("")}</div>
        <audio id="player" preload="${OFFLINE?"none":"metadata"}" src="${esc(cur.src)}" data-kind="${cur.kind}"${cur.fb&&cur.fb!==cur.src?` data-fb="${esc(cur.fb)}"`:""}></audio>
@@ -144,14 +144,16 @@ const rateOf=a=>RATE===SLOW?1/STRETCH[a&&a.dataset.kind&&a.dataset.kind!=="p"?"a
 function applyRate(){const a=document.getElementById("player");if(a){a.preservesPitch=true;a.webkitPreservesPitch=true;a.mozPreservesPitch=true; /* 오너 21:20: 빠르게 들어도 목소리 높이 그대로 (mp3 는 손대지 않음) */a.playbackRate=rateOf(a);a.defaultPlaybackRate=rateOf(a);}
   document.querySelectorAll(".spd button[data-rate]").forEach(b=>{const on=parseFloat(b.dataset.rate)===RATE;b.classList.toggle("on",on);b.setAttribute("aria-pressed",String(on));}); /* 2.5.0: 고른 속도 단추 밝게 */
   wirePlayer();}
+/* 2.6.5 (오너 2026-12-05 via CEO · master 티켓 오디오버튼_네모확대): 재생/일시정지 단추 = 그림표(.ppi) + 글자(.ppl) 「재생」「일시정지」 */
+function ppMark(b,on){const i=b.querySelector(".ppi"),l=b.querySelector(".ppl");if(i)i.textContent=on?"❚❚":"▶";if(l)l.textContent=on?"일시정지":"재생";}
 function wirePlayer(){
   const a=document.getElementById("player");if(!a||a.dataset.wired)return;a.dataset.wired="1";
   const pp=document.getElementById("pp"),st=document.getElementById("st"),seek=document.getElementById("seek"),cur=document.getElementById("cur"),tot=document.getElementById("tot");
   const upd=()=>{if(a.duration){tot.textContent=fmtT(a.duration);if(!seek.matches(":active"))seek.value=Math.round(a.currentTime/a.duration*1000);}cur.textContent=fmtT(a.currentTime);st.disabled=a.paused&&a.currentTime===0;};
   a.addEventListener("loadedmetadata",upd);a.addEventListener("timeupdate",upd);
-  a.addEventListener("play",()=>{a.playbackRate=rateOf(a);pp.textContent="❚❚";pp.setAttribute("aria-label","일시정지");st.disabled=false;});
-  a.addEventListener("pause",()=>{pp.textContent="▶";pp.setAttribute("aria-label","재생");upd();});
-  a.addEventListener("ended",()=>{pp.textContent="▶";pp.setAttribute("aria-label","재생");});
+  a.addEventListener("play",()=>{a.playbackRate=rateOf(a);ppMark(pp,1);pp.setAttribute("aria-label","일시정지");st.disabled=false;});
+  a.addEventListener("pause",()=>{ppMark(pp,0);pp.setAttribute("aria-label","재생");upd();});
+  a.addEventListener("ended",()=>{ppMark(pp,0);pp.setAttribute("aria-label","재생");});
   pp.addEventListener("click",()=>{if(a.paused)a.play().catch(()=>{});else a.pause();}); /* 앱: 재생 시작 중 목소리를 바꾸면 이전 재생 요청이 취소된다 - 오류로 남기지 않음 */
   st.addEventListener("click",()=>{a.pause();a.currentTime=0;upd();posClear(a);});
   seek.addEventListener("input",()=>{if(typeof UPD==="object")UPD.input=Date.now();noRestore(a);if(a.duration)a.currentTime=seek.value/1000*a.duration;}); /* r2 (Gemini m1): 끄는 동안은 손댄 것으로 */

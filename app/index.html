@@ -313,6 +313,14 @@ header.top .unread[hidden]{display:none}
 /* 2.6.1 목사님 기기 등록 코드: 숫자 자판 · 손가락 크기(48px 이상) */
 #set-admin #adm-code{min-height:48px;font-size:1.4rem;letter-spacing:.35em;text-align:center;font-variant-numeric:tabular-nums}
 #set-admin .btn{min-height:48px;width:100%;margin:0 0 12px}
+
+/* 2.6.5 (오너 2026-12-05 06:1x via CEO 「플레이 버튼과 정지 버튼…원으로 하지 말고 네모로…크기를 키워라…그 라인에 맞춰서, 그 폭에 맞춰서」 · master 티켓 오디오버튼_네모확대):
+   재생/일시정지 단추만 바꾼다 — 네모(모서리 8px), 높이 72px, 아래 재생 줄(.bar)과 같은 폭(왼쪽·오른쪽 끝이 같음, 최대 640px), 큰 그림표 + 「재생」「일시정지」 글자(24px 이상).
+   나머지 단추(±15초·처음으로·속도·목소리)와 색은 그대로 한 줄, 그 아래 이 단추, 그 아래 재생 줄. touch-action:manipulation = 두 번 눌림 확대 지연 없음 */
+.tts{flex-wrap:wrap;width:100%;max-width:640px;row-gap:12px}
+.tts .pp{order:1;flex:0 0 100%;box-sizing:border-box;width:100%;height:auto;min-height:72px;padding:10px 16px;border-radius:8px;display:flex;align-items:center;justify-content:center;gap:14px;font-size:max(24px,1.2rem);font-weight:700;line-height:1.2;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.tts .pp .ppi{font-size:1.1em;line-height:1}
+.tts .pp .ppl{letter-spacing:.02em}
 </style>
 </head>
 <body>
