@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-12-05",
+ "generated_for": "2026-12-07",
  "days": [
+  {
+   "id": "d20261207",
+   "iso": "2026-12-07",
+   "short": "12.07",
+   "date": "2026년 12월 7일 월요일",
+   "title": "끝까지 업어 주시는 하나님",
+   "ref": "이사야 46장 1~13절 · 중심 구절 4절",
+   "book": "이사야",
+   "topics": [
+    "하나님"
+   ],
+   "special": false,
+   "hasPastorAudio": true,
+   "hasAiAudio": false
+  },
   {
    "id": "d20261205",
    "iso": "2026-12-05",
