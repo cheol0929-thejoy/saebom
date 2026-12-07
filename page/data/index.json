@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-12-07",
+ "generated_for": "2026-12-08",
  "days": [
+  {
+   "id": "d20261208",
+   "iso": "2026-12-08",
+   "short": "12.08",
+   "date": "2026년 12월 8일 화요일",
+   "title": "우리의 구원자는 만군의 여호와",
+   "ref": "이사야 47장 1~15절 · 중심 구절 4절",
+   "book": "이사야",
+   "topics": [
+    "하나님"
+   ],
+   "special": false,
+   "hasPastorAudio": true,
+   "hasAiAudio": false
+  },
   {
    "id": "d20261207",
    "iso": "2026-12-07",

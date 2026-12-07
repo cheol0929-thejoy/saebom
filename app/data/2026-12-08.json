@@ -15,7 +15,7 @@
  ],
  "ref": "이사야 47장 1~15절 · 중심 구절 4절",
  "audio": "audio/2026-12-08.mp3",
- "dur": "9분 27초",
+ "dur": "8분 35초",
  "verses": [
   [
    4,
@@ -54,5 +54,20 @@
  "listen": "https://claude.ai/artifact/83acT3uNMUC3NGidY5284F#d20261208",
  "share": "https://cheol0929-thejoy.github.io/saebom/kakao.html?d=1208",
  "hasPastorAudio": true,
- "hasAiAudio": false
+ "hasAiAudio": false,
+ "v": 2,
+ "voices": [
+  {
+   "key": "p",
+   "label": "신철 목사 음성",
+   "short": "목사",
+   "src": "https://cheol0929-thejoy.github.io/saebom-audio/2026/2026-12-08_pastor.mp3",
+   "fallback": "https://raw.githubusercontent.com/cheol0929-thejoy/saebom-audio/main/2026/2026-12-08_pastor.mp3",
+   "path": "audio/2026-12-08.mp3",
+   "dur": "8분 35초"
+  }
+ ],
+ "pastor_release_url": "https://cheol0929-thejoy.github.io/saebom-audio/2026/2026-12-08_pastor.mp3",
+ "card": "https://cheol0929-thejoy.github.io/saebom/kakao.html?d=1208",
+ "card_page": "https://cheol0929-thejoy.github.io/saebom/1208.html"
 }

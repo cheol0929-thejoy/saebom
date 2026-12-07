@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f6d97"/><stop offset="0.38" stop-color="#c9a6a0"/><stop offset="0.6" stop-color="#ffd9a8"/></linearGradient>
+<radialGradient id="sun" cx="760" cy="300" r="520" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fffbe8"/><stop offset="0.16" stop-color="#ffe7bd" stop-opacity="0.9"/><stop offset="0.5" stop-color="#ffcf8c" stop-opacity="0.32"/><stop offset="1" stop-color="#ffcf8c" stop-opacity="0"/></radialGradient>
+<linearGradient id="far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a93ad"/><stop offset="1" stop-color="#c3aea6"/></linearGradient>
+<linearGradient id="city" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a7a86"/><stop offset="1" stop-color="#a28c86"/></linearGradient>
+<linearGradient id="plain" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c79f6e"/><stop offset="0.45" stop-color="#9c7a50"/><stop offset="1" stop-color="#5a4430"/></linearGradient>
+<linearGradient id="light" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1cc" stop-opacity="0.75"/><stop offset="1" stop-color="#ffe3a6" stop-opacity="0"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d27a"/><stop offset="0.45" stop-color="#c9973e"/><stop offset="1" stop-color="#7d5a22"/></linearGradient>
+<linearGradient id="goldDark" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a6526"/><stop offset="1" stop-color="#5e4218"/></linearGradient>
+<linearGradient id="velvet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8e3b4a"/><stop offset="1" stop-color="#4f1d2a"/></linearGradient>
+<linearGradient id="stone" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b3aa9c"/><stop offset="0.6" stop-color="#857c70"/><stop offset="1" stop-color="#5c554c"/></linearGradient>
+<radialGradient id="ember" cx="0.5" cy="0.7" r="0.6"><stop offset="0" stop-color="#ffd27a"/><stop offset="0.5" stop-color="#e2742e" stop-opacity="0.8"/><stop offset="1" stop-color="#7a2e12" stop-opacity="0"/></radialGradient>
+<radialGradient id="dust" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#e8cf9e" stop-opacity="0.75"/><stop offset="1" stop-color="#e8cf9e" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#sky)"/>
+<rect width="1200" height="675" fill="url(#sun)"/>
+<!-- rising sun -->
+<circle cx="760" cy="318" r="54" fill="#fff6d6"/>
+<g stroke="#fff0cc" stroke-width="5" stroke-linecap="round" opacity="0.45">
+<line x1="760" y1="240" x2="760" y2="160"/><line x1="818" y1="256" x2="884" y2="186"/><line x1="702" y1="256" x2="636" y2="186"/>
+<line x1="862" y1="292" x2="952" y2="250"/><line x1="658" y1="292" x2="568" y2="250"/>
+</g>
+<!-- soft clouds -->
+<g fill="#f4e6de" opacity="0.7"><ellipse cx="180" cy="110" rx="170" ry="26"/><ellipse cx="275" cy="92" rx="90" ry="20"/><ellipse cx="1040" cy="128" rx="160" ry="24"/><ellipse cx="960" cy="108" rx="80" ry="18"/><ellipse cx="560" cy="150" rx="110" ry="14"/></g>
+<!-- far hills -->
+<path d="M0 340 C120 300 230 320 340 300 C450 282 560 318 660 306 C780 292 880 318 990 296 C1080 280 1150 296 1200 302 L1200 420 L0 420 Z" fill="url(#far)"/>
+<!-- crumbling city of Babylon on the horizon (left) -->
+<g fill="url(#city)" opacity="0.9">
+<path d="M40 372 L40 330 L56 330 L56 322 L70 322 L70 330 L96 330 L96 312 L112 312 L112 330 L150 330 L150 344 L170 340 L176 372 Z"/>
+<path d="M190 372 L196 300 L214 300 L214 288 L250 288 L250 300 L268 300 L274 372 Z"/>
+<path d="M222 288 L228 262 L244 262 L250 288 Z"/>
+<path d="M290 372 L290 336 L330 336 L338 350 L352 334 L376 334 L376 372 Z"/>
+</g>
+<g fill="#7d6c78" opacity="0.6"><rect x="60" y="342" width="8" height="12"/><rect x="104" y="340" width="8" height="12"/><rect x="226" y="314" width="8" height="12"/><rect x="304" y="346" width="8" height="10"/></g>
+<!-- plain -->
+<path d="M0 378 C200 362 380 372 560 380 C760 388 960 370 1200 376 L1200 675 L0 675 Z" fill="url(#plain)"/>
+<!-- light path from the sun across the dust -->
+<path d="M730 380 L790 380 L1060 675 L460 675 Z" fill="url(#light)"/>
+<!-- dry grass tufts -->
+<g stroke="#6d5434" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.8">
+<path d="M90 470 l-6 -22 M96 470 l2 -26 M102 470 l8 -20"/><path d="M1080 455 l-6 -22 M1086 455 l2 -26 M1092 455 l8 -20"/>
+<path d="M240 520 l-6 -20 M246 520 l2 -24 M252 520 l8 -18"/><path d="M980 525 l-6 -20 M986 525 l2 -24 M992 525 l8 -18"/>
+</g>
+<!-- dust cloud under the fallen throne -->
+<ellipse cx="610" cy="492" rx="300" ry="46" fill="url(#dust)"/>
+<!-- shadow -->
+<ellipse cx="600" cy="500" rx="250" ry="26" fill="#3e2e1e" opacity="0.45"/>
+<!-- fallen golden throne lying on its back, tilted -->
+<g transform="translate(600 420) rotate(-14)">
+<!-- seat block -->
+<rect x="-150" y="-10" width="250" height="70" rx="10" fill="url(#gold)"/>
+<rect x="-140" y="-4" width="230" height="22" rx="8" fill="url(#velvet)"/>
+<!-- tall back lying toward left, broken -->
+<path d="M-150 -10 L-150 60 L-330 72 L-350 40 L-338 30 L-352 14 L-336 4 Z" fill="url(#gold)"/>
+<path d="M-160 4 L-320 16 L-322 48 L-160 50 Z" fill="url(#velvet)" opacity="0.9"/>
+<path d="M-336 4 L-352 14 L-338 30 L-350 40 L-330 72" stroke="#5e4218" stroke-width="3" fill="none"/>
+<!-- crack -->
+<path d="M-250 10 L-238 30 L-252 44 L-240 62" stroke="#4a3412" stroke-width="3" fill="none"/>
+<!-- legs pointing up/right -->
+<rect x="70" y="-62" width="22" height="58" rx="5" fill="url(#goldDark)"/>
+<rect x="-40" y="-58" width="22" height="52" rx="5" fill="url(#goldDark)"/>
+<circle cx="81" cy="-66" r="12" fill="#e7c264"/><circle cx="-29" cy="-62" r="12" fill="#e7c264"/>
+<!-- armrest with lion-like scroll -->
+<path d="M90 -10 C130 -14 150 10 140 40 C134 58 112 62 100 54 L100 -10 Z" fill="url(#gold)"/>
+<circle cx="126" cy="20" r="11" fill="none" stroke="#7d5a22" stroke-width="4"/>
+<!-- gems -->
+<circle cx="-90" cy="40" r="7" fill="#3f78b0"/><circle cx="-40" cy="40" r="7" fill="#b03f4f"/><circle cx="10" cy="40" r="7" fill="#3fa078"/><circle cx="60" cy="40" r="7" fill="#3f78b0"/>
+<g fill="#fff6d6" opacity="0.7"><circle cx="-92" cy="38" r="2"/><circle cx="-42" cy="38" r="2"/><circle cx="8" cy="38" r="2"/><circle cx="58" cy="38" r="2"/></g>
+<!-- gold edge highlight facing the sun -->
+<path d="M-150 -10 L100 -10" stroke="#ffe9a8" stroke-width="4" opacity="0.8"/>
+</g>
+<!-- fallen crown in the dust (front left) -->
+<g transform="translate(660 556) rotate(-12)">
+<path d="M-46 0 L46 0 L52 -34 L30 -14 L14 -44 L0 -16 L-14 -44 L-30 -14 L-52 -34 Z" fill="url(#gold)" stroke="#6e4f1c" stroke-width="2"/>
+<rect x="-46" y="-6" width="92" height="12" rx="3" fill="#b7883a"/>
+<circle cx="0" cy="0" r="5" fill="#b03f4f"/><circle cx="-26" cy="0" r="4" fill="#3f78b0"/><circle cx="26" cy="0" r="4" fill="#3f78b0"/>
+</g>
+<!-- millstone (right) -->
+<g transform="translate(830 470)">
+<ellipse cx="0" cy="22" rx="78" ry="18" fill="#3e2e1e" opacity="0.4"/>
+<ellipse cx="0" cy="0" rx="74" ry="30" fill="url(#stone)"/>
+<rect x="-74" y="0" width="148" height="20" fill="#6e665b"/>
+<ellipse cx="0" cy="20" rx="74" ry="30" fill="#5c554c" opacity="0.0"/>
+<ellipse cx="0" cy="0" rx="74" ry="30" fill="url(#stone)"/>
+<ellipse cx="0" cy="-2" rx="14" ry="6" fill="#3d372f"/>
+<rect x="44" y="-40" width="10" height="38" rx="4" fill="#6b4a2c" transform="rotate(12 49 -21)"/>
+<!-- spilled flour -->
+<ellipse cx="-96" cy="18" rx="34" ry="8" fill="#f2eadb" opacity="0.85"/>
+</g>
+<!-- straw fire burning out (left of centre front) -->
+<g transform="translate(150 478)">
+<path d="M-40 18 L-30 4 L-14 12 L0 -2 L14 10 L30 2 L42 18 Z" fill="#c9a25a"/>
+<g stroke="#a7843f" stroke-width="2"><line x1="-36" y1="16" x2="-20" y2="2"/><line x1="-10" y1="16" x2="6" y2="0"/><line x1="12" y1="16" x2="28" y2="4"/></g>
+<ellipse cx="0" cy="6" rx="34" ry="20" fill="url(#ember)"/>
+<path d="M-6 6 C-14 -8 -2 -14 -4 -28 C6 -18 10 -10 4 6 Z" fill="#f3a54a" opacity="0.85"/>
+<path d="M-2 -30 C-14 -56 14 -70 0 -100 C-4 -118 10 -128 4 -150" stroke="#8a8680" stroke-width="7" fill="none" opacity="0.35" stroke-linecap="round"/>
+</g>
+<!-- scattered pebbles -->
+<g fill="#7a6248" opacity="0.75"><ellipse cx="520" cy="548" rx="9" ry="4"/><ellipse cx="700" cy="560" rx="11" ry="5"/><ellipse cx="760" cy="532" rx="7" ry="3"/><ellipse cx="380" cy="536" rx="8" ry="4"/></g>
+</svg>
