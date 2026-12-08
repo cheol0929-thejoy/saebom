@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-12-08",
+ "generated_for": "2026-12-09",
  "days": [
+  {
+   "id": "d20261209",
+   "iso": "2026-12-09",
+   "short": "12.09",
+   "date": "2026년 12월 9일 수요일",
+   "title": "나의 자격이 아닌, 하나님의 이름을 위하여",
+   "ref": "이사야 48장 1~11절 · 중심 구절 9~11절",
+   "book": "이사야",
+   "topics": [
+    "은혜와 용서"
+   ],
+   "special": false,
+   "hasPastorAudio": true,
+   "hasAiAudio": false
+  },
   {
    "id": "d20261208",
    "iso": "2026-12-08",
