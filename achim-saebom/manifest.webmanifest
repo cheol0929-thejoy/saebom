@@ -2,7 +2,7 @@
  "name": "아침한권",
  "short_name": "아침한권",
  "description": "새봄교회 성도와 함께 · 하루 한 편, 5분 고전 읽기",
- "version": "1.5.0",
+ "version": "1.5.1",
  "lang": "ko",
  "start_url": "./",
  "scope": "./",
