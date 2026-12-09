@@ -1,6 +1,6 @@
 /* 아침한권 앱 1.5.0 (댓글 켜짐 — 우리 Cloudflare Worker achim-comments) · 1.4.0 (지난 글 찾기 5탭·밑줄, 오너 지시 2026-11-23) · 1.3.0 (아이패드 설치 안내·색인·홈→설정 밀기, 오너 지시 2026-11-23) · 1.2.0 (머리줄 고정·탭 줄 삭제·한 줄 재생기·빨간 MORNING 아이콘, 오너 지시 2026-11-22) — 새봄묵상 앱(saebom/app)의 설치 배너·아이폰 안내·카카오톡 바깥 열기·글자 크기·서비스워커 방식을 따른다 */
 "use strict";
-var APP_VER="1.5.0";
+var APP_VER="1.5.1";
 var IDX=null,CACHE={},OFF=false;
 var V=document.getElementById("view"),SET=document.getElementById("settings");
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
@@ -87,7 +87,7 @@ function wirePlayer(d){var a=document.getElementById("player");if(!a)return;var 
    목록은 data/index.json 에서만 만든다. 날짜가 오늘(한국 시각)보다 뒤인 글은 목록에 넣지 않는다 */
 var ARCH_JUMP=false,CUR=null,TAB="date",TABS=[["date","날짜순"],["book","책별"],["queue","읽을 책"],["hl","내 밑줄"],["cm","내 댓글"]];
 try{var t0=localStorage.getItem("achim-tab");if(TABS.some(function(x){return x[0]===t0;}))TAB=t0;}catch(e){}
-function todayKST(){var n=new Date(Date.now()+9*3600e3);return n.toISOString().slice(0,10);}
+function todayKST(){var n=new Date(Date.now()+2*3600e3);return n.toISOString().slice(0,10);} /* 1.5.1: KST-7h, a day unlocks at 07:00 KST (HQ/owner 2026-12-09) */
 function visDays(){var t=todayKST();return IDX.days.filter(function(x){return x.date<=t;});}
 function latestVis(){var v=visDays();return v.length?v[0].id:null;}
 function isVis(id){return visDays().some(function(x){return x.id===id;});}
