@@ -77,8 +77,8 @@ function render(id){const tok=++RTOK,dir=NAVDIR;NAVDIR="";PENDING=id; /* r2 (Cod
       ${e.practice?`<section><div class="practice"><b>오늘의 실천</b>${fmt(e.practice)}</div></section>`:""}
       <section><h2>함께 드리는 기도제목</h2>
         <ol class="req">${e.requests.map(r=>`<li>${esc(r)}</li>`).join("")}</ol></section>
-      <section><h2>오늘의 한 구절</h2>
-        <p class="verse">“${esc(e.verse)}”<cite>${esc(e.verseRef)}</cite></p></section>
+      ${e.omitLastVerse?"":`<section><h2>오늘의 한 구절</h2>
+        <p class="verse">“${esc(e.verse)}”<cite>${esc(e.verseRef)}</cite></p></section>`}
       <section class="share"><h2>오늘 묵상 나눠요</h2>
         <p>오늘 묵상을 가족과 이웃에게 보내 주세요.</p>
         ${e.share===null?'<p class="small">이 날은 카카오톡 공유 카드가 없습니다.</p>':`<a class="kakao-btn" href="${esc((typeof e.share==="string"&&e.share)||(e.share&&e.share.url)||("https://cheol0929-thejoy.github.io/saebom/kakao.html?d="+(e.iso||"").slice(5).replace("-","")))}" target="_blank" rel="noopener">💬 카카오톡으로 보내기</a>

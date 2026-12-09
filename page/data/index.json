@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-12-09",
+ "generated_for": "2026-12-10",
  "days": [
+  {
+   "id": "d20261210",
+   "iso": "2026-12-10",
+   "short": "12.10",
+   "date": "2026년 12월 10일 목요일",
+   "title": "인생의 내비게이션, 강 같은 평강을 주시는 말씀",
+   "ref": "이사야 48장 12~22절 · 중심 구절 17~18절",
+   "book": "이사야",
+   "topics": [
+    "말씀"
+   ],
+   "special": false,
+   "hasPastorAudio": true,
+   "hasAiAudio": false
+  },
   {
    "id": "d20261209",
    "iso": "2026-12-09",
