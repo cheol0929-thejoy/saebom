@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-12-10",
+ "generated_for": "2026-12-11",
  "days": [
+  {
+   "id": "d20261211",
+   "iso": "2026-12-11",
+   "short": "12.11",
+   "date": "2026년 12월 11일 금요일",
+   "title": "손 그늘에 감추신 마광한 화살, 세상을 밝힐 빛으로 다듬으시는 은혜",
+   "ref": "이사야 49장 1~13절 · 중심 구절 6절",
+   "book": "이사야",
+   "topics": [
+    "고난과 소망"
+   ],
+   "special": false,
+   "hasPastorAudio": true,
+   "hasAiAudio": false
+  },
   {
    "id": "d20261210",
    "iso": "2026-12-10",
