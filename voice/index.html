@@ -55,14 +55,15 @@ let rec=null,recog=null,ctx=null,an=null,stream=null,chunks=[],lv=[],t0=0,heard=
 async function startRec(){heard='';chunks=[];lv=[];
  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
  if(!SR){$('#result').innerHTML='<p class="miss">이 브라우저는 음성 인식을 지원하지 않습니다. 안드로이드 크롬을 써 주세요.</p>';return;}
+ recog=new SR();recog.lang='ko-KR';recog.interimResults=true;recog.continuous=true;
+ recog.onresult=e=>{let f='';for(let k=0;k<e.results.length;k++)f+=e.results[k][0].transcript+' ';heard=f;$('#result').innerHTML='<p class="note">들은 말: '+f+'</p>';};
+ recog.onstart=()=>console.log('SR start');recog.onaudiostart=()=>console.log('SR audiostart');recog.onspeechstart=()=>console.log('SR speechstart');recog.onend=()=>console.log('SR end');recog.onerror=e=>{console.log('SR error '+e.error);$('#result').innerHTML+='<p class="note">음성 인식 오류: '+e.error+'</p>';};
+ recog.start();
  try{stream=await navigator.mediaDevices.getUserMedia({audio:true});}catch(e){$('#result').innerHTML='<p class="miss">마이크를 쓸 수 없습니다: '+e.message+'</p>';return;}
  rec=new MediaRecorder(stream);rec.ondataavailable=e=>chunks.push(e.data);rec.onstop=()=>{const b=new Blob(chunks,{type:rec.mimeType});const a=$('#play');a.src=URL.createObjectURL(b);a.style.display='block';};rec.start();
  ctx=new (window.AudioContext||window.webkitAudioContext)();const src=ctx.createMediaStreamSource(stream);an=ctx.createAnalyser();an.fftSize=2048;src.connect(an);const buf=new Float32Array(an.fftSize);t0=performance.now();
  (function loop(){an.getFloatTimeDomainData(buf);let s=0;for(const x of buf)s+=x*x;const r=Math.sqrt(s/buf.length);const db=20*Math.log10(r+1e-9);lv.push([performance.now()-t0,db]);$('#lvl').style.width=Math.max(0,Math.min(100,(db+60)*1.8))+'%';raf=requestAnimationFrame(loop);})();
- recog=new SR();recog.lang='ko-KR';recog.interimResults=true;recog.continuous=true;
- recog.onresult=e=>{let f='';for(let k=0;k<e.results.length;k++)f+=e.results[k][0].transcript+' ';heard=f;$('#result').innerHTML='<p class="note">들은 말: '+f+'</p>';};
- recog.onstart=()=>console.log('SR start');recog.onaudiostart=()=>console.log('SR audiostart');recog.onspeechstart=()=>console.log('SR speechstart');recog.onend=()=>console.log('SR end');recog.onerror=e=>{console.log('SR error '+e.error);$('#result').innerHTML+='<p class="note">음성 인식 오류: '+e.error+'</p>';};
- recog.start();$('#rec').textContent='■ 멈춤';}
+$('#rec').textContent='■ 멈춤';}
 function stopRec(){try{recog&&recog.stop();}catch(e){}cancelAnimationFrame(raf);try{rec&&rec.state!='inactive'&&rec.stop();}catch(e){}stream&&stream.getTracks().forEach(t=>t.stop());ctx&&ctx.close();$('#rec').textContent='● 녹음';setTimeout(score,900);}
 $('#rec').onclick=()=>{if($('#rec').textContent.includes('멈춤'))stopRec();else startRec();};
 function score(){const tgt=cur.items[cur.i];const a=norm(tgt),b=norm(heard);if(!a)return;const ok=diff(a,b);let k=0,h='';
