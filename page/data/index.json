@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-12-11",
+ "generated_for": "2026-12-12",
  "days": [
+  {
+   "id": "d20261212",
+   "iso": "2026-12-12",
+   "short": "12.12",
+   "date": "2026년 12월 12일 토요일",
+   "title": "손바닥에 새기신 사랑, 영원히 잊지 않으시는 은혜",
+   "ref": "이사야 49장 14~26절 · 중심 구절 15절",
+   "book": "이사야",
+   "topics": [
+    "고난과 소망"
+   ],
+   "special": false,
+   "hasPastorAudio": true,
+   "hasAiAudio": false
+  },
   {
    "id": "d20261211",
    "iso": "2026-12-11",
