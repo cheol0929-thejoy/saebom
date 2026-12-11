@@ -61,14 +61,14 @@ async function startRec(){heard='';chunks=[];lv=[];
  (function loop(){an.getFloatTimeDomainData(buf);let s=0;for(const x of buf)s+=x*x;const r=Math.sqrt(s/buf.length);const db=20*Math.log10(r+1e-9);lv.push([performance.now()-t0,db]);$('#lvl').style.width=Math.max(0,Math.min(100,(db+60)*1.8))+'%';raf=requestAnimationFrame(loop);})();
  recog=new SR();recog.lang='ko-KR';recog.interimResults=true;recog.continuous=true;
  recog.onresult=e=>{let f='';for(let k=0;k<e.results.length;k++)f+=e.results[k][0].transcript+' ';heard=f;$('#result').innerHTML='<p class="note">들은 말: '+f+'</p>';};
- recog.onerror=e=>{$('#result').innerHTML+='<p class="note">음성 인식 오류: '+e.error+'</p>';};
+ recog.onstart=()=>console.log('SR start');recog.onaudiostart=()=>console.log('SR audiostart');recog.onspeechstart=()=>console.log('SR speechstart');recog.onend=()=>console.log('SR end');recog.onerror=e=>{console.log('SR error '+e.error);$('#result').innerHTML+='<p class="note">음성 인식 오류: '+e.error+'</p>';};
  recog.start();$('#rec').textContent='■ 멈춤';}
 function stopRec(){try{recog&&recog.stop();}catch(e){}cancelAnimationFrame(raf);try{rec&&rec.state!='inactive'&&rec.stop();}catch(e){}stream&&stream.getTracks().forEach(t=>t.stop());ctx&&ctx.close();$('#rec').textContent='● 녹음';setTimeout(score,900);}
 $('#rec').onclick=()=>{if($('#rec').textContent.includes('멈춤'))stopRec();else startRec();};
 function score(){const tgt=cur.items[cur.i];const a=norm(tgt),b=norm(heard);if(!a)return;const ok=diff(a,b);let k=0,h='';
  for(const ch of tgt){if(/[가-힣]/.test(ch)){h+=ok[k]?'<span class="ok">'+ch+'</span>':'<span class="miss">'+ch+'</span>';k++;}else h+=ch;}
  const acc=Math.round(100*ok.filter(Boolean).length/a.length);
- const sp=lv.filter(x=>x[1]>-45);const dur=sp.length?(sp[sp.length-1][0]-sp[0][0])/1000:0;const sps=dur>0.3?a.length/dur:0;
+ const mx=lv.reduce((m,x)=>Math.max(m,x[1]),-99);const sp=lv.filter(x=>x[1]>Math.max(-50,mx-25));const dur=sp.length?(sp[sp.length-1][0]-sp[0][0])/1000:0;const sps=dur>0.3?a.length/dur:0;
  const band=sps==0?'-':sps<3?'느림':sps<=5?'알맞음':'빠름';const vdb=sp.length?sp.reduce((s,x)=>s+x[1],0)/sp.length:-99;const vb=vdb<-35?'작음':vdb>-12?'큼':'알맞음';
  $('#result').innerHTML='<p class="big">'+h+'</p><p class="note">들은 말: '+(heard||'(못 알아들음)')+'</p><div class="row"><span class="pill">정확도 '+acc+'%</span><span class="pill">빠르기 '+(sps?sps.toFixed(1):'-')+' 음절/초 · '+band+'</span><span class="pill">목소리 '+vb+'</span></div><p class="note">알맞은 빠르기: 초당 3~5음절(차분하게).</p>';
  const d=new Date().toISOString().slice(0,10);const H=JSON.parse(localStorage.getItem('vt_hist')||'{}');H[d]=H[d]||{n:0,sum:0};H[d].n++;H[d].sum+=acc;localStorage.setItem('vt_hist',JSON.stringify(H));
