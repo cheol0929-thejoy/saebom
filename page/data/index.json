@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-12-12",
+ "generated_for": "2026-12-14",
  "days": [
+  {
+   "id": "d20261214",
+   "iso": "2026-12-14",
+   "short": "12.14",
+   "date": "2026년 12월 14일 월요일",
+   "title": "학자의 혀와 열린 귀로, 고난을 이기는 순종의 은혜",
+   "ref": "이사야 50장 1~11절 · 중심 구절 4절",
+   "book": "이사야",
+   "topics": [
+    "믿음과 순종"
+   ],
+   "special": false,
+   "hasPastorAudio": true,
+   "hasAiAudio": false
+  },
   {
    "id": "d20261212",
    "iso": "2026-12-12",
