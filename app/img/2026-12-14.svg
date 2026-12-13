@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e9dcc6"/><stop offset="1" stop-color="#f4e8d2"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fb6dc"/><stop offset="0.6" stop-color="#f3d9b5"/><stop offset="1" stop-color="#ffc98a"/></linearGradient>
+<radialGradient id="sun" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff6d8"/><stop offset="0.4" stop-color="#ffe0a0" stop-opacity="0.9"/><stop offset="1" stop-color="#ffd38a" stop-opacity="0"/></radialGradient>
+<linearGradient id="desk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a6b43"/><stop offset="1" stop-color="#6e4a2c"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3cf" stop-opacity="0.55"/><stop offset="1" stop-color="#fff3cf" stop-opacity="0"/></linearGradient>
+<linearGradient id="page" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#efe2c8"/></linearGradient>
+<radialGradient id="flame" cx="0.5" cy="0.6" r="0.5"><stop offset="0" stop-color="#fff7c2"/><stop offset="0.6" stop-color="#ffb347"/><stop offset="1" stop-color="#ff8c1a" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#wall)"/>
+<!-- window -->
+<rect x="690" y="70" width="420" height="330" rx="6" fill="#7a5a3a"/>
+<rect x="705" y="85" width="390" height="300" fill="url(#sky)"/>
+<circle cx="900" cy="300" r="150" fill="url(#sun)"/>
+<circle cx="900" cy="300" r="38" fill="#fff4cf"/>
+<path d="M705 330 Q790 270 880 315 T1095 300 L1095 385 L705 385 Z" fill="#9db58c"/>
+<path d="M705 355 Q820 315 940 350 T1095 340 L1095 385 L705 385 Z" fill="#7d9b6e"/>
+<g stroke="#5e4a3a" stroke-width="3" fill="none" stroke-linecap="round"><path d="M790 160 q8 -8 16 0 q8 -8 16 0"/><path d="M840 130 q6 -6 12 0 q6 -6 12 0"/></g>
+<rect x="895" y="85" width="10" height="300" fill="#7a5a3a"/>
+<rect x="705" y="228" width="390" height="10" fill="#7a5a3a"/>
+<rect x="680" y="396" width="440" height="16" rx="4" fill="#8a6644"/>
+<!-- light beam -->
+<polygon points="705,385 1095,385 1180,675 560,675" fill="url(#beam)"/>
+<!-- desk -->
+<rect x="0" y="520" width="1200" height="155" fill="url(#desk)"/>
+<rect x="0" y="512" width="1200" height="14" fill="#a87a50"/>
+<!-- open book -->
+<g transform="translate(905 470)">
+<path d="M-212 40 Q-110 2 0 40 Q110 2 212 40 L212 78 Q110 48 0 80 Q-110 48 -212 78 Z" fill="#5b2f2a"/>
+<path d="M-200 26 Q-105 -14 0 28 L0 70 Q-105 36 -200 66 Z" fill="url(#page)" stroke="#d8c6a2" stroke-width="1.5"/>
+<path d="M200 26 Q105 -14 0 28 L0 70 Q105 36 200 66 Z" fill="url(#page)" stroke="#d8c6a2" stroke-width="1.5"/>
+<g stroke="#c9b48c" stroke-width="2.2" stroke-linecap="round" fill="none">
+<path d="M-180 32 Q-110 4 -20 30"/><path d="M-180 42 Q-110 14 -20 40"/><path d="M-180 52 Q-110 24 -20 50"/><path d="M-180 60 Q-110 34 -20 58"/>
+<path d="M20 30 Q110 4 180 32"/><path d="M20 40 Q110 14 180 42"/><path d="M20 50 Q110 24 180 52"/><path d="M20 58 Q110 34 180 60"/>
+</g>
+<path d="M0 28 L0 70" stroke="#b9a37c" stroke-width="2"/>
+<path d="M30 66 L30 104 L40 96 L50 104 L50 64" fill="#b23a3a"/>
+</g>
+<!-- small oil lamp -->
+<g transform="translate(640 470)">
+<ellipse cx="0" cy="48" rx="46" ry="12" fill="#3f2a1a" opacity="0.35"/>
+<path d="M-38 40 Q0 62 38 40 Q30 22 0 22 Q-30 22 -38 40 Z" fill="#c58a3c"/>
+<path d="M30 30 L56 18 L50 34 Z" fill="#c58a3c"/>
+<ellipse cx="56" cy="2" rx="16" ry="24" fill="url(#flame)"/>
+<ellipse cx="56" cy="8" rx="5" ry="10" fill="#fff8d6"/>
+</g>
+</svg>
