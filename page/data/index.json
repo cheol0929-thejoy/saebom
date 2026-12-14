@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-12-14",
+ "generated_for": "2026-12-15",
  "days": [
+  {
+   "id": "d20261215",
+   "iso": "2026-12-15",
+   "short": "12.15",
+   "date": "2026년 12월 15일 화요일",
+   "title": "황폐한 광야를 에덴으로 바꾸시는 은혜, 영원한 위로의 구원",
+   "ref": "이사야 51장 1~11절 · 중심 구절 3절",
+   "book": "이사야",
+   "topics": [
+    "고난과 소망"
+   ],
+   "special": false,
+   "hasPastorAudio": true,
+   "hasAiAudio": false
+  },
   {
    "id": "d20261214",
    "iso": "2026-12-14",
