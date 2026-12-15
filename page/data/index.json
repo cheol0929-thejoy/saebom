@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-12-15",
+ "generated_for": "2026-12-16",
  "days": [
+  {
+   "id": "d20261216",
+   "iso": "2026-12-16",
+   "short": "12.16",
+   "date": "2026년 12월 16일 수요일",
+   "title": "세상의 두려움을 넘어서는 위로, 잔을 거두시는 구원의 은혜",
+   "ref": "이사야 51장 12~23절 · 중심 구절 12절",
+   "book": "이사야",
+   "topics": [
+    "고난과 소망"
+   ],
+   "special": false,
+   "hasPastorAudio": true,
+   "hasAiAudio": false
+  },
   {
    "id": "d20261215",
    "iso": "2026-12-15",
