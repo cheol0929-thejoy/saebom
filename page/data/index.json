@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-12-16",
+ "generated_for": "2026-12-17",
  "days": [
+  {
+   "id": "d20261217",
+   "iso": "2026-12-17",
+   "short": "12.17",
+   "date": "2026년 12월 17일 목요일",
+   "title": "절망의 먼지를 털어버리는 은혜, 왕 되신 하나님의 통치",
+   "ref": "이사야 52장 1~12절 · 중심 구절 7절",
+   "book": "이사야",
+   "topics": [
+    "하나님"
+   ],
+   "special": false,
+   "hasPastorAudio": true,
+   "hasAiAudio": false
+  },
   {
    "id": "d20261216",
    "iso": "2026-12-16",
