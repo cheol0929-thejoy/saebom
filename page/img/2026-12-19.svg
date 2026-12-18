@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+<title>황무지 위의 새 집</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe0f5"/><stop offset="0.55" stop-color="#fde7c2"/><stop offset="1" stop-color="#f6c98a"/></linearGradient>
+<linearGradient id="land" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9b27d"/><stop offset="1" stop-color="#8f7a4e"/></linearGradient>
+<linearGradient id="newland" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9cc56a"/><stop offset="1" stop-color="#5f8d3e"/></linearGradient>
+<linearGradient id="cloth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff8ea"/><stop offset="1" stop-color="#ecdcbd"/></linearGradient>
+<linearGradient id="curtainR" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b8323a"/><stop offset="1" stop-color="#7d1f2a"/></linearGradient>
+<linearGradient id="curtainB" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f5d8a"/><stop offset="1" stop-color="#1f3f63"/></linearGradient>
+<radialGradient id="sun" cx="860" cy="170" r="260" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fffbe6"/><stop offset="0.25" stop-color="#ffe7a8" stop-opacity="0.9"/><stop offset="1" stop-color="#ffe7a8" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#sky)"/>
+<rect width="1200" height="675" fill="url(#sun)"/>
+<circle cx="860" cy="170" r="46" fill="#fffdf0"/>
+<path d="M0 430 Q200 395 420 420 T820 410 T1200 420 L1200 675 L0 675 Z" fill="#b9a46f" opacity="0.6"/>
+<path d="M0 470 Q300 440 600 465 T1200 460 L1200 675 L0 675 Z" fill="url(#land)"/>
+<!-- renewed ground around the house -->
+<ellipse cx="600" cy="600" rx="470" ry="95" fill="url(#newland)"/>
+<!-- broken old fence on the left (the wasteland) -->
+<g stroke="#7b6648" stroke-width="7" stroke-linecap="round"><line x1="40" y1="560" x2="48" y2="505"/><line x1="95" y1="566" x2="88" y2="520"/><line x1="150" y1="572" x2="166" y2="530"/><line x1="40" y1="525" x2="92" y2="538"/><line x1="150" y1="548" x2="190" y2="560"/></g>
+<g fill="none" stroke="#7d6a3c" stroke-width="3" opacity="0.8"><path d="M0 560 q3 -18 6 0 M5 560 q4 -14 8 0" /><path d="M31 577 q3 -18 6 0 M36 577 q4 -14 8 0" /><path d="M62 594 q3 -18 6 0 M67 594 q4 -14 8 0" /><path d="M93 611 q3 -18 6 0 M98 611 q4 -14 8 0" /><path d="M124 628 q3 -18 6 0 M129 628 q4 -14 8 0" /><path d="M155 645 q3 -18 6 0 M160 645 q4 -14 8 0" /><path d="M186 572 q3 -18 6 0 M191 572 q4 -14 8 0" /><path d="M217 589 q3 -18 6 0 M222 589 q4 -14 8 0" /><path d="M248 606 q3 -18 6 0 M253 606 q4 -14 8 0" /><path d="M279 623 q3 -18 6 0 M284 623 q4 -14 8 0" /><path d="M310 640 q3 -18 6 0 M315 640 q4 -14 8 0" /><path d="M341 567 q3 -18 6 0 M346 567 q4 -14 8 0" /><path d="M372 584 q3 -18 6 0 M377 584 q4 -14 8 0" /><path d="M403 601 q3 -18 6 0 M408 601 q4 -14 8 0" /><path d="M434 618 q3 -18 6 0 M439 618 q4 -14 8 0" /><path d="M465 635 q3 -18 6 0 M470 635 q4 -14 8 0" /><path d="M496 562 q3 -18 6 0 M501 562 q4 -14 8 0" /><path d="M527 579 q3 -18 6 0 M532 579 q4 -14 8 0" /><path d="M558 596 q3 -18 6 0 M563 596 q4 -14 8 0" /><path d="M589 613 q3 -18 6 0 M594 613 q4 -14 8 0" /><path d="M620 630 q3 -18 6 0 M625 630 q4 -14 8 0" /><path d="M651 647 q3 -18 6 0 M656 647 q4 -14 8 0" /><path d="M682 574 q3 -18 6 0 M687 574 q4 -14 8 0" /><path d="M713 591 q3 -18 6 0 M718 591 q4 -14 8 0" /><path d="M744 608 q3 -18 6 0 M749 608 q4 -14 8 0" /><path d="M775 625 q3 -18 6 0 M780 625 q4 -14 8 0" /><path d="M806 642 q3 -18 6 0 M811 642 q4 -14 8 0" /><path d="M837 569 q3 -18 6 0 M842 569 q4 -14 8 0" /><path d="M868 586 q3 -18 6 0 M873 586 q4 -14 8 0" /><path d="M899 603 q3 -18 6 0 M904 603 q4 -14 8 0" /><path d="M930 620 q3 -18 6 0 M935 620 q4 -14 8 0" /><path d="M961 637 q3 -18 6 0 M966 637 q4 -14 8 0" /><path d="M992 564 q3 -18 6 0 M997 564 q4 -14 8 0" /><path d="M1023 581 q3 -18 6 0 M1028 581 q4 -14 8 0" /><path d="M1054 598 q3 -18 6 0 M1059 598 q4 -14 8 0" /><path d="M1085 615 q3 -18 6 0 M1090 615 q4 -14 8 0" /><path d="M1116 632 q3 -18 6 0 M1121 632 q4 -14 8 0" /><path d="M1147 649 q3 -18 6 0 M1152 649 q4 -14 8 0" /><path d="M1178 576 q3 -18 6 0 M1183 576 q4 -14 8 0" /><path d="M9 593 q3 -18 6 0 M14 593 q4 -14 8 0" /></g>
+<!-- the new wide tent-house -->
+<g>
+<path d="M260 520 L600 300 L940 520 Z" fill="url(#cloth)" stroke="#c8b48c" stroke-width="4"/>
+<path d="M600 300 L600 520" stroke="#b9a37a" stroke-width="3"/>
+<path d="M430 410 L600 300 L770 410" fill="none" stroke="#d9c79f" stroke-width="3"/>
+<!-- wide spread curtains -->
+<path d="M520 520 Q540 430 600 372 Q660 430 680 520 Z" fill="#fff3d6"/>
+<path d="M520 520 Q530 440 600 372 L560 520 Z" fill="url(#curtainR)"/>
+<path d="M680 520 Q670 440 600 372 L640 520 Z" fill="url(#curtainB)"/>
+<!-- pillars -->
+<rect x="296" y="470" width="14" height="52" fill="#8a5f36"/><rect x="890" y="470" width="14" height="52" fill="#8a5f36"/>
+<rect x="594" y="296" width="12" height="226" fill="#8a5f36" opacity="0.9"/>
+<!-- long cords and firm pegs -->
+<g stroke="#8a6a44" stroke-width="3"><line x1="300" y1="474" x2="240" y2="562"/><line x1="900" y1="474" x2="960" y2="562"/><line x1="430" y1="410" x2="300" y2="522"/><line x1="770" y1="410" x2="900" y2="522"/></g>
+<line x1="300" y1="520" x2="300" y2="542" stroke="#6b4a2b" stroke-width="7"/><line x1="900" y1="520" x2="900" y2="542" stroke="#6b4a2b" stroke-width="7"/><line x1="240" y1="560" x2="240" y2="582" stroke="#6b4a2b" stroke-width="7"/><line x1="960" y1="560" x2="960" y2="582" stroke="#6b4a2b" stroke-width="7"/>
+<!-- warm light from the doorway -->
+<path d="M560 520 Q600 470 640 520 Z" fill="#ffe08a" opacity="0.9"/>
+</g>
+<!-- family seen from behind, holding hands, facing the house -->
+<g transform="translate(520 600) scale(1)" fill="#3d3530"><circle cx="0" cy="-92" r="15"/><path d="M-20 -74 Q0 -82 20 -74 L26 -10 L16 -10 L12 30 L-12 30 L-16 -10 L-26 -10 Z"/></g><g transform="translate(565 606) scale(0.82)" fill="#3d3530"><circle cx="0" cy="-92" r="15"/><path d="M-20 -74 Q0 -82 20 -74 L26 -10 L16 -10 L12 30 L-12 30 L-16 -10 L-26 -10 Z"/></g><g transform="translate(610 600) scale(1.05)" fill="#3d3530"><circle cx="0" cy="-92" r="15"/><path d="M-20 -74 Q0 -82 20 -74 L26 -10 L16 -10 L12 30 L-12 30 L-16 -10 L-26 -10 Z"/></g><g transform="translate(650 612) scale(0.62)" fill="#3d3530"><circle cx="0" cy="-92" r="15"/><path d="M-20 -74 Q0 -82 20 -74 L26 -10 L16 -10 L12 30 L-12 30 L-16 -10 L-26 -10 Z"/></g>
+<g stroke="#3d3530" stroke-width="7" stroke-linecap="round"><line x1="540" y1="560" x2="548" y2="562"/><line x1="583" y1="562" x2="590" y2="560"/><line x1="628" y1="562" x2="636" y2="566"/></g>
+<!-- birds -->
+<g fill="none" stroke="#6e5a44" stroke-width="3"><path d="M300 150 q12 -10 24 0 q12 -10 24 0"/><path d="M360 120 q9 -8 18 0 q9 -8 18 0"/><path d="M250 190 q8 -7 16 0 q8 -7 16 0"/></g>
+</svg>

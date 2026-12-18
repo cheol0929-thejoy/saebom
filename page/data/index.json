@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-12-18",
+ "generated_for": "2026-12-19",
  "days": [
+  {
+   "id": "d20261219",
+   "iso": "2026-12-19",
+   "short": "12.19",
+   "date": "2026년 12월 19일 토요일",
+   "title": "수치를 덮으시는 영원한 사랑, 장막터를 넓히는 은혜",
+   "ref": "이사야 54장 1~17절 · 중심 구절 2절",
+   "book": "이사야",
+   "topics": [
+    "하나님"
+   ],
+   "special": false,
+   "hasPastorAudio": true,
+   "hasAiAudio": false
+  },
   {
    "id": "d20261218",
    "iso": "2026-12-18",
