@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-12-19",
+ "generated_for": "2026-12-21",
  "days": [
+  {
+   "id": "d20261221",
+   "iso": "2026-12-21",
+   "short": "12.21",
+   "date": "2026년 12월 21일 월요일",
+   "title": "값없이 베푸시는 구원의 초청, 영원한 언약의 은혜",
+   "ref": "이사야 55장 1~13절 · 중심 구절 1절",
+   "book": "이사야",
+   "topics": [
+    "은혜와 용서"
+   ],
+   "special": false,
+   "hasPastorAudio": true,
+   "hasAiAudio": false
+  },
   {
    "id": "d20261219",
    "iso": "2026-12-19",
