@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+<title>사막 끝의 왕의 잔치</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fcbe8"/><stop offset="0.5" stop-color="#fbe0b4"/><stop offset="1" stop-color="#f4b97a"/></linearGradient>
+<linearGradient id="dune1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3b777"/><stop offset="1" stop-color="#c58f52"/></linearGradient>
+<linearGradient id="dune2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9a566"/><stop offset="1" stop-color="#a97440"/></linearGradient>
+<linearGradient id="hall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff7e2"/><stop offset="1" stop-color="#efd9a6"/></linearGradient>
+<linearGradient id="roof" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a8283a"/><stop offset="1" stop-color="#7a1b2c"/></linearGradient>
+<linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfeaff"/><stop offset="1" stop-color="#4fa6d8"/></linearGradient>
+<radialGradient id="sun" cx="930" cy="190" r="280" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fffbe6"/><stop offset="0.3" stop-color="#ffe3a0" stop-opacity="0.85"/><stop offset="1" stop-color="#ffe3a0" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow" cx="600" cy="360" r="230" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff3c0" stop-opacity="0.95"/><stop offset="1" stop-color="#fff3c0" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#sky)"/>
+<rect width="1200" height="675" fill="url(#sun)"/>
+<circle cx="930" cy="190" r="44" fill="#fffdf0"/>
+<!-- far dunes -->
+<path d="M0 420 Q180 380 380 410 T760 400 T1200 410 L1200 675 L0 675 Z" fill="#e8c28a" opacity="0.7"/>
+<path d="M0 455 Q260 420 520 448 T1200 440 L1200 675 L0 675 Z" fill="url(#dune1)"/>
+<path d="M0 520 Q300 480 640 515 T1200 505 L1200 675 L0 675 Z" fill="url(#dune2)"/>
+<!-- glow behind the hall -->
+<rect x="360" y="130" width="480" height="440" fill="url(#glow)"/>
+<!-- banquet hall: roof, columns, arches -->
+<path d="M430 232 L600 150 L770 232 Z" fill="url(#roof)"/>
+<rect x="430" y="232" width="340" height="14" fill="#6d1727"/>
+<rect x="445" y="246" width="310" height="214" fill="url(#hall)"/>
+<g fill="#f6e8c4" stroke="#c9a85e" stroke-width="3"><rect x="440" y="246" width="22" height="222"/><rect x="538" y="246" width="22" height="222"/><rect x="640" y="246" width="22" height="222"/><rect x="738" y="246" width="22" height="222"/></g>
+<g fill="#ffe9a8" opacity="0.95"><path d="M462 468 L462 330 Q500 290 538 330 L538 468 Z"/><path d="M562 468 L562 330 Q600 290 638 330 L638 468 Z"/><path d="M662 468 L662 330 Q700 290 738 330 L738 468 Z"/></g>
+<!-- banners -->
+<g><path d="M452 252 L452 300 L466 288 L480 300 L480 252 Z" fill="#2f5d8a"/><path d="M720 252 L720 300 L734 288 L748 300 L748 252 Z" fill="#2f5d8a"/></g>
+<!-- lanterns -->
+<g stroke="#8a6a2e" stroke-width="2"><line x1="500" y1="250" x2="500" y2="272"/><line x1="600" y1="250" x2="600" y2="272"/><line x1="700" y1="250" x2="700" y2="272"/></g>
+<g fill="#ffcf5a"><ellipse cx="500" cy="282" rx="11" ry="14"/><ellipse cx="600" cy="282" rx="11" ry="14"/><ellipse cx="700" cy="282" rx="11" ry="14"/></g>
+<!-- long table with cups, jugs, grapes, bread -->
+<rect x="470" y="404" width="260" height="14" rx="3" fill="#8a4b2a"/>
+<rect x="470" y="400" width="260" height="8" fill="#fff4dc"/>
+<g fill="#7d3b22"><rect x="486" y="418" width="9" height="50"/><rect x="705" y="418" width="9" height="50"/></g>
+<g><path d="M506 400 L506 370 Q506 360 514 360 Q522 360 522 370 L522 400 Z" fill="#5f9fd0"/><path d="M580 400 L580 372 Q580 362 588 362 Q596 362 596 372 L596 400 Z" fill="#fff"/><path d="M652 400 L652 368 Q652 358 660 358 Q668 358 668 368 L668 400 Z" fill="#8c2f4d"/></g>
+<g fill="#d9b25c"><path d="M540 400 L545 384 L557 384 L562 400 Z"/><path d="M616 400 L621 384 L633 384 L638 400 Z"/></g>
+<g fill="#6b2d6e"><circle cx="688" cy="392" r="6"/><circle cx="699" cy="392" r="6"/><circle cx="693" cy="383" r="6"/><circle cx="705" cy="383" r="6"/></g>
+<ellipse cx="480" cy="396" rx="16" ry="6" fill="#c68a3c"/>
+<!-- water: fountain basin in front of the hall flowing down the path -->
+<ellipse cx="600" cy="500" rx="86" ry="20" fill="#5aa8d6"/>
+<ellipse cx="600" cy="497" rx="74" ry="14" fill="url(#water)"/>
+<path d="M600 497 q-6 -34 0 -50 q6 16 0 50" fill="#d8f2ff" opacity="0.9"/>
+<path d="M590 508 Q560 560 470 600 Q380 640 300 675 L360 675 Q430 640 520 600 Q612 556 622 508 Z" fill="url(#water)" opacity="0.9"/>
+<g fill="none" stroke="#fff" stroke-width="2" opacity="0.7"><path d="M575 520 q-30 40 -90 70"/><path d="M596 524 q-24 44 -80 74"/></g>
+<!-- green near the water -->
+<g fill="#6f9f4a"><path d="M690 500 q6 -26 12 0 q6 -22 12 0 q6 -24 12 0 z"/><path d="M500 520 q6 -22 12 0 q6 -18 12 0 z"/></g>
+<!-- traveler (back view, staff, no face) walking toward the hall -->
+<g>
+<ellipse cx="228" cy="600" rx="40" ry="7" fill="#7a5530" opacity="0.5"/>
+<path d="M215 470 Q214 458 226 456 Q238 458 237 470 Q244 490 240 540 L246 596 L228 596 L226 548 L220 596 L204 596 L210 540 Q206 490 215 470 Z" fill="#4a3322"/>
+<circle cx="226" cy="445" r="13" fill="#4a3322"/>
+<path d="M212 448 Q226 432 241 448 L241 442 Q226 428 212 442 Z" fill="#6a5238"/>
+<line x1="256" y1="470" x2="262" y2="598" stroke="#6b4a2a" stroke-width="5" stroke-linecap="round"/>
+<path d="M240 480 L258 492" stroke="#4a3322" stroke-width="7" stroke-linecap="round"/>
+</g>
+<!-- footprints trailing back -->
+<g fill="#9b6a3a" opacity="0.6"><ellipse cx="170" cy="604" rx="7" ry="3"/><ellipse cx="132" cy="612" rx="7" ry="3"/><ellipse cx="92" cy="620" rx="7" ry="3"/><ellipse cx="54" cy="627" rx="7" ry="3"/></g>
+<!-- dry bush, bones of the desert -->
+<g stroke="#8a6a3c" stroke-width="3" fill="none"><path d="M60 560 q20 -30 40 -8 M70 562 q10 -40 30 -22"/></g>
+</svg>
