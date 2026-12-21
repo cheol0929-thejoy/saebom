@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+<title>모두에게 열린 기도하는 집</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d3ee"/><stop offset="0.55" stop-color="#fde6c2"/><stop offset="1" stop-color="#f7c98f"/></linearGradient>
+<radialGradient id="sun" cx="600" cy="170" r="300" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fffbe6"/><stop offset="0.35" stop-color="#ffe7a8" stop-opacity="0.8"/><stop offset="1" stop-color="#ffe7a8" stop-opacity="0"/></radialGradient>
+<linearGradient id="hill1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a7c98a"/><stop offset="1" stop-color="#7fa866"/></linearGradient>
+<linearGradient id="hill2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fbb74"/><stop offset="1" stop-color="#5f8f4e"/></linearGradient>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff8e8"/><stop offset="1" stop-color="#ecd9b0"/></linearGradient>
+<linearGradient id="roof" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3e6d9c"/><stop offset="1" stop-color="#2a4f78"/></linearGradient>
+<radialGradient id="door" cx="930" cy="400" r="120" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fffbe0"/><stop offset="0.6" stop-color="#ffe08a"/><stop offset="1" stop-color="#f3b84f"/></radialGradient>
+<radialGradient id="glow" cx="930" cy="360" r="260" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff3c4" stop-opacity="0.9"/><stop offset="1" stop-color="#fff3c4" stop-opacity="0"/></radialGradient>
+<linearGradient id="path" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e2b4"/><stop offset="1" stop-color="#e2c48a"/></linearGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#sky)"/>
+<rect width="1200" height="675" fill="url(#sun)"/>
+<circle cx="600" cy="150" r="40" fill="#fffdf0"/>
+<g fill="#ffffff" opacity="0.75"><ellipse cx="260" cy="120" rx="90" ry="22"/><ellipse cx="320" cy="108" rx="60" ry="20"/><ellipse cx="560" cy="80" rx="70" ry="16"/></g>
+<path d="M0 400 Q200 350 420 385 T820 360 T1200 370 L1200 675 L0 675 Z" fill="#c4dba6" opacity="0.8"/>
+<path d="M0 470 Q250 420 520 455 Q760 480 900 430 Q1050 380 1200 410 L1200 675 L0 675 Z" fill="url(#hill1)"/>
+<g transform="translate(-330,0)"><rect x="640" y="140" width="580" height="440" fill="url(#glow)"/>
+<!-- converging paths to the door -->
+<g fill="url(#path)">
+<path d="M-330 640 Q300 560 600 520 Q800 490 905 468 L955 468 Q820 505 640 560 Q360 640 120 675 L-330 675 Z"/>
+<path d="M480 675 Q640 590 800 520 Q870 490 915 470 L950 470 Q890 505 840 545 Q720 620 640 675 Z"/>
+<path d="M1530 600 Q1080 540 990 490 L955 470 L985 470 Q1060 500 1530 545 Z"/>
+<path d="M1060 675 Q1000 590 955 500 L945 470 L970 470 Q1020 560 1200 675 Z"/>
+</g>
+</g><path d="M0 560 Q300 520 560 560 Q800 600 1200 560 L1200 675 L0 675 Z" fill="url(#hill2)" opacity="0.35"/><g transform="translate(-330,0)">
+<!-- the house -->
+<path d="M770 300 L930 205 L1090 300 Z" fill="url(#roof)"/>
+<rect x="770" y="300" width="320" height="12" fill="#22405f"/>
+<rect x="785" y="312" width="290" height="160" fill="url(#wall)"/>
+<g fill="#ffe9a8" stroke="#c9a85e" stroke-width="3"><rect x="808" y="345" width="46" height="46" rx="4"/><rect x="1006" y="345" width="46" height="46" rx="4"/></g>
+<g stroke="#c9a85e" stroke-width="2"><line x1="831" y1="345" x2="831" y2="391"/><line x1="808" y1="368" x2="854" y2="368"/><line x1="1029" y1="345" x2="1029" y2="391"/><line x1="1006" y1="368" x2="1052" y2="368"/></g>
+<path d="M890 472 L890 360 Q930 320 970 360 L970 472 Z" fill="url(#door)"/>
+<path d="M890 472 L890 360 Q880 365 862 380 L862 478 Z" fill="#8a5a2e"/>
+<path d="M970 472 L970 360 Q980 365 998 380 L998 478 Z" fill="#8a5a2e"/>
+<!-- stone memorial pillar with engraved name lines -->
+<rect x="1100" y="372" width="44" height="104" rx="5" fill="#d9d2c3" stroke="#a89c86" stroke-width="2"/>
+<rect x="1096" y="364" width="52" height="12" rx="3" fill="#c7bfad"/>
+<g stroke="#8b7f69" stroke-width="2.5" stroke-linecap="round"><line x1="1110" y1="390" x2="1134" y2="390"/><line x1="1110" y1="402" x2="1130" y2="402"/><line x1="1110" y1="414" x2="1134" y2="414"/><line x1="1110" y1="426" x2="1126" y2="426"/><line x1="1110" y1="438" x2="1132" y2="438"/><line x1="1110" y1="450" x2="1128" y2="450"/></g>
+</g><!-- dry stump with a new green shoot --><g transform="translate(520,0)">
+<path d="M300 560 L304 505 Q306 492 318 490 L336 490 Q348 492 350 505 L354 560 Z" fill="#8b6b4a"/>
+<ellipse cx="327" cy="491" rx="24" ry="6" fill="#b89470"/>
+<path d="M326 490 Q322 462 334 440" stroke="#4f8a3a" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M332 452 Q350 440 356 452 Q342 460 332 452 Z" fill="#6fb04f"/>
+<path d="M329 466 Q310 456 306 468 Q320 474 329 466 Z" fill="#6fb04f"/>
+</g><!-- small trees --><g transform="translate(-330,0)">
+<g><rect x="700" y="430" width="8" height="40" fill="#7a5a3a"/><circle cx="704" cy="420" r="26" fill="#6e9e55"/><rect x="1160" y="440" width="7" height="34" fill="#7a5a3a"/><circle cx="1163" cy="432" r="20" fill="#6e9e55"/></g>
+</g><g fill="#ffffff" opacity="0.6"><circle cx="150" cy="620" r="3"/><circle cx="420" cy="610" r="3"/><circle cx="760" cy="640" r="3"/></g>
+</svg>
