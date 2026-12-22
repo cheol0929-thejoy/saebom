@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-12-22",
+ "generated_for": "2026-12-23",
  "days": [
+  {
+   "id": "d20261223",
+   "iso": "2026-12-23",
+   "short": "12.23",
+   "date": "2026년 12월 23일 수요일",
+   "title": "바람에 날려 갈 우상, 땅을 차지할 믿음",
+   "ref": "이사야 56장 9절~57장 13절 · 중심 구절 57장 13절",
+   "book": "이사야",
+   "topics": [
+    "믿음과 순종"
+   ],
+   "special": false,
+   "hasPastorAudio": true,
+   "hasAiAudio": false
+  },
   {
    "id": "d20261222",
    "iso": "2026-12-22",
