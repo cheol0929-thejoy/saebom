@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+<title>바람에 날아가는 것과 굳게 선 거룩한 산</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9ec9e8"/><stop offset="0.5" stop-color="#fbe3c0"/><stop offset="1" stop-color="#f6c48a"/></linearGradient>
+<radialGradient id="sun" cx="600" cy="120" r="330" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fffbe8"/><stop offset="0.3" stop-color="#ffe6a6" stop-opacity="0.85"/><stop offset="1" stop-color="#ffe6a6" stop-opacity="0"/></radialGradient>
+<linearGradient id="far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9c7d6"/><stop offset="1" stop-color="#d9d4c6"/></linearGradient>
+<linearGradient id="mtn" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a7a66"/><stop offset="0.5" stop-color="#b59f80"/><stop offset="1" stop-color="#7d6d5a"/></linearGradient>
+<linearGradient id="mtnlit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3dcb0" stop-opacity="0.9"/><stop offset="1" stop-color="#f3dcb0" stop-opacity="0"/></linearGradient>
+<linearGradient id="green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fc47f"/><stop offset="1" stop-color="#5f8f4c"/></linearGradient>
+<linearGradient id="dry" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8bf8e"/><stop offset="1" stop-color="#b8975f"/></linearGradient>
+<linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e4b8"/><stop offset="1" stop-color="#e3c68c"/></linearGradient>
+<radialGradient id="refuge" cx="600" cy="300" r="70" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff6cf"/><stop offset="0.55" stop-color="#ffd978"/><stop offset="1" stop-color="#e9a948"/></radialGradient>
+<radialGradient id="rglow" cx="600" cy="300" r="170" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff1bf" stop-opacity="0.85"/><stop offset="1" stop-color="#fff1bf" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#sky)"/>
+<rect width="1200" height="675" fill="url(#sun)"/>
+<circle cx="600" cy="112" r="38" fill="#fffdf2"/>
+<g fill="#fff" opacity="0.7"><ellipse cx="230" cy="110" rx="95" ry="20"/><ellipse cx="300" cy="96" rx="60" ry="17"/><ellipse cx="960" cy="90" rx="85" ry="18"/></g>
+<!-- far ranges -->
+<path d="M0 360 L120 300 L230 340 L340 270 L450 330 L760 330 L880 280 L990 335 L1100 290 L1200 330 L1200 675 L0 675 Z" fill="url(#far)" opacity="0.85"/>
+<!-- the holy mountain, centred -->
+<path d="M300 520 L470 300 L540 230 L600 160 L660 225 L735 300 L900 520 Z" fill="url(#mtn)"/>
+<path d="M600 160 L660 225 L735 300 L820 410 L600 300 Z" fill="#6f604f" opacity="0.45"/>
+<path d="M600 160 L540 230 L470 300 L430 352 L600 260 Z" fill="url(#mtnlit)"/>
+<path d="M585 178 L600 160 L617 180 L605 190 L596 184 Z" fill="#fff8e6"/>
+<g stroke="#6b5c4a" stroke-width="3" fill="none" opacity="0.55" stroke-linecap="round"><path d="M520 300 L500 340"/><path d="M690 290 L715 335"/><path d="M640 360 L655 400"/><path d="M555 380 L540 420"/></g>
+<!-- refuge: a cleft in the rock with warm light -->
+<rect x="430" y="150" width="340" height="300" fill="url(#rglow)"/>
+<path d="M572 336 L572 296 Q600 258 628 296 L628 336 Z" fill="url(#refuge)"/>
+<path d="M566 340 L566 294 Q600 248 634 294 L634 340" fill="none" stroke="#5e4f3e" stroke-width="5"/>
+<rect x="556" y="336" width="88" height="8" rx="3" fill="#7d6b55"/>
+<!-- foothills joining both grounds -->
+<path d="M0 520 Q300 495 600 505 Q900 495 1200 515 L1200 675 L0 675 Z" fill="#cdb98f"/>
+<path d="M380 530 Q600 500 820 530 L820 675 L380 675 Z" fill="#c2ad82"/>
+<g fill="#6e9e55"><circle cx="470" cy="470" r="12"/><circle cx="742" cy="452" r="11"/><circle cx="760" cy="470" r="9"/><circle cx="455" cy="488" r="9"/></g>
+<g fill="#8b7b65" opacity="0.8"><path d="M500 420 l30 -6 l12 10 l-34 6 z"/><path d="M680 410 l28 4 l-6 12 l-30 -4 z"/></g>
+<!-- winding road up to the refuge -->
+
+<!-- green inheritance land, right -->
+<path d="M660 545 Q820 470 1000 500 Q1110 515 1200 490 L1200 675 L640 675 Q630 610 660 545 Z" fill="url(#green)"/>
+<g fill="#4f7f3e"><path d="M760 520 l8 -20 l8 20 z"/><path d="M800 512 l9 -22 l9 22 z"/><path d="M860 508 l8 -20 l8 20 z"/></g>
+<g><rect x="932" y="452" width="9" height="46" fill="#7a5a3a"/><circle cx="936" cy="440" r="28" fill="#6e9e55"/><circle cx="954" cy="452" r="18" fill="#7fae62"/></g>
+<g stroke="#6aa04c" stroke-width="3" stroke-linecap="round"><path d="M700 560 v-14"/><path d="M712 562 v-18"/><path d="M724 560 v-12"/><path d="M1040 540 v-14"/><path d="M1052 542 v-18"/></g>
+<!-- dry low ground, left, with toppled idol posts and wind -->
+<path d="M0 500 Q160 470 330 500 Q450 520 540 560 Q560 620 540 675 L0 675 Z" fill="url(#dry)"/>
+<g transform="rotate(-70 210 520)"><rect x="196" y="440" width="26" height="82" rx="4" fill="#a8916d"/><rect x="190" y="432" width="38" height="12" rx="3" fill="#937c5a"/></g>
+<g transform="rotate(55 330 525)"><rect x="320" y="470" width="20" height="58" rx="3" fill="#b49c76"/><circle cx="330" cy="464" r="10" fill="#a08a66"/></g>
+<rect x="110" y="492" width="22" height="40" rx="3" fill="#9c8562" transform="rotate(-20 121 512)"/>
+<g stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.75">
+<path d="M40 420 Q160 400 260 420 T420 410"/><path d="M90 455 Q200 440 300 455"/><path d="M20 380 Q120 365 210 380 T360 372"/></g>
+<g fill="#c9a86a" opacity="0.9">
+<ellipse cx="150" cy="390" rx="9" ry="4" transform="rotate(-20 150 390)"/><ellipse cx="230" cy="365" rx="7" ry="3" transform="rotate(15 230 365)"/>
+<ellipse cx="300" cy="400" rx="8" ry="3" transform="rotate(-35 300 400)"/><ellipse cx="80" cy="350" rx="6" ry="3"/>
+<ellipse cx="380" cy="380" rx="6" ry="3" transform="rotate(25 380 380)"/><ellipse cx="60" cy="430" rx="7" ry="3" transform="rotate(-10 60 430)"/></g>
+<path d="M560 675 Q520 600 600 560 Q690 520 620 470 Q560 430 610 390 Q640 365 604 344 L596 344 Q624 366 594 392 Q544 434 604 474 Q662 516 584 556 Q500 600 520 675 Z" fill="url(#road)"/>
+<g fill="#fff" opacity="0.55"><circle cx="760" cy="620" r="3"/><circle cx="1000" cy="610" r="3"/><circle cx="420" cy="630" r="3"/></g>
+</svg>
