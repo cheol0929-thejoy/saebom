@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-12-23",
+ "generated_for": "2026-12-24",
  "days": [
+  {
+   "id": "d20261224",
+   "iso": "2026-12-24",
+   "short": "12.24",
+   "date": "2026년 12월 24일 목요일",
+   "title": "높고 거룩하신 하나님, 낮은 마음과 함께 계십니다",
+   "ref": "이사야 57장 14~21절 · 중심 구절 15절",
+   "book": "이사야",
+   "topics": [
+    "은혜와 용서"
+   ],
+   "special": false,
+   "hasPastorAudio": true,
+   "hasAiAudio": false
+  },
   {
    "id": "d20261223",
    "iso": "2026-12-23",
