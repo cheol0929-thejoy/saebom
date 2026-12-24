@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-12-24",
+ "generated_for": "2026-12-25",
  "days": [
+  {
+   "id": "d20261225",
+   "iso": "2026-12-25",
+   "short": "12.25",
+   "date": "2026년 12월 25일 금요일",
+   "title": "재 대신 화관을 씌워 주러 오셨습니다",
+   "ref": "이사야 61장 1~11절 · 중심 구절 3절",
+   "book": "이사야",
+   "topics": [
+    "예수 그리스도와 십자가"
+   ],
+   "special": false,
+   "hasPastorAudio": true,
+   "hasAiAudio": false
+  },
   {
    "id": "d20261224",
    "iso": "2026-12-24",
