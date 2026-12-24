@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-12-24",
+ "generated_for": "2026-12-25",
  "days": [
+  {
+   "id": "d20261225",
+   "iso": "2026-12-25",
+   "short": "12.25",
+   "date": "2026년 12월 25일 금요일",
+   "title": "재 대신 화관을 씌워 주러 오셨습니다",
+   "ref": "이사야 61장 1~11절 · 중심 구절 3절",
+   "book": "이사야",
+   "topics": [
+    "예수 그리스도와 십자가"
+   ],
+   "special": false,
+   "hasPastorAudio": true,
+   "hasAiAudio": false
+  },
   {
    "id": "d20261224",
    "iso": "2026-12-24",
@@ -14,8 +29,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261223",
@@ -30,8 +44,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261222",
@@ -46,8 +59,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261221",
@@ -62,8 +74,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261219",
@@ -78,8 +89,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261218",
@@ -94,8 +104,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261217",
@@ -110,8 +119,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261216",
@@ -126,8 +134,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261215",
@@ -142,8 +149,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261214",
@@ -158,8 +164,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261212",
@@ -174,8 +179,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261211",
@@ -190,8 +194,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261210",
@@ -206,8 +209,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261209",
@@ -222,8 +224,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261208",
@@ -238,8 +239,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261207",
@@ -254,8 +254,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261205",
@@ -270,8 +269,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261204",
@@ -286,8 +284,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261203",
@@ -302,8 +299,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261202",
@@ -318,8 +314,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261201",
@@ -334,8 +329,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261130",
@@ -350,8 +344,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261128",
@@ -366,8 +359,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261127",
@@ -382,8 +374,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261126",
@@ -398,8 +389,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261125",
@@ -414,8 +404,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261124",
@@ -430,8 +419,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261123",
@@ -446,8 +434,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261121",
@@ -462,8 +449,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261120",
@@ -478,8 +464,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261119",
@@ -978,155 +963,5 @@
    "hasPastorAudio": false,
    "hasAiAudio": true
   }
- ],
- "full": {
-  "2026-12-24": {
-   "id": "d20261224",
-   "image": {
-    "src": "img/2026-12-24.svg",
-    "alt": "별이 빛나는 새벽 하늘 아래 높은 산꼭대기의 빛이 내려와, 돌을 치운 길 위의 금 간 질그릇 등잔에 다시 불이 타오르고 멀리와 가까이의 집들에 불이 켜진 풍경",
-    "caption": "높은 곳의 빛이 부서진 마음에 내려오다 · 새봄묵상 그림"
-   },
-   "iso": "2026-12-24",
-   "date": "2026년 12월 24일 목요일",
-   "short": "12.24",
-   "title": "높고 거룩하신 하나님, 낮은 마음과 함께 계십니다",
-   "book": "이사야",
-   "topics": [
-    "은혜와 용서"
-   ],
-   "ref": "이사야 57장 14~21절 · 중심 구절 15절",
-   "audio": "audio/2026-12-24.mp3",
-   "dur": "9분 18초",
-   "verses": [
-    [
-     15,
-     "지극히 존귀하며 영원히 거하시며 거룩하다 이름하는 이가 이와 같이 말씀하시되 내가 높고 거룩한 곳에 있으며 또한 통회하고 마음이 겸손한 자와 함께 있나니 이는 겸손한 자의 영을 소생시키며 통회하는 자의 마음을 소생시키려 함이라"
-    ]
-   ],
-   "observe": [
-    "하나님은 돌아오는 백성의 길에서 걸려 넘어지게 하는 것을 치우라고 하시고(57:14), **당신은 높고 거룩한 곳에 계시면서도 통회하고 마음이 겸손한 자와 함께 계신다고** 말씀하십니다(57:15). 하나님이 영원히 다투지 않으시는 것은 당신이 지으신 영혼이 피곤할까 염려하시기 때문입니다(57:16). 백성은 탐심으로 죄를 짓고 매를 맞고도 자기 마음의 길로 걸어갔지만, 하나님은 **그 길을 보시고 고쳐 주고 위로를 다시 얻게 하겠다고** 약속하십니다(57:17~18). 먼 데 있는 자에게든지 가까운 데 있는 자에게든지 평강을 선언하시지만, 악인은 요동하는 바다와 같아 평강이 없다고 하십니다(57:19~21)."
-   ],
-   "interpret": [
-    "15절의 \"통회하는\"은 히브리어로 '닥카'로, **무거운 것에 짓눌려 부서진 상태**, 본래는 빻아서 가루가 된 것을 가리키는 말입니다. 시편 34편 18절의 \"여호와는 마음이 상한 자를 가까이 하시고 충심으로 통회하는 자를 구원하시는도다\"에도 같은 말이 쓰였습니다. 하나님은 부서진 마음을 탓하러 오시는 것이 아니라 \"소생시키려\", **곧 다시 살리려고 오십니다**.",
-    "19절의 평강은 예수 그리스도 안에서 이루어졌습니다. 에베소서 2장 17절은 \"또 오셔서 먼 데 있는 너희에게 평안을 전하시고 가까운 데 있는 자들에게 평안을 전하셨으니\" 하고 말씀합니다. 그러나 끝까지 높은 마음을 내려놓지 않는 사람은 진흙을 솟구쳐 내는 바다처럼 늘 요동하고, \"악인에게는 평강이 없다\"고 하십니다(57:20~21). 내일은 성탄절입니다. **높고 거룩한 곳에 계신 분이 가장 낮은 자리에 아기로 오셨고**, 십자가에서 우리의 탐심과 패역을 대신 지시고 부서진 마음 곁으로 내려오셨습니다."
-   ],
-   "key": "높으신 하나님은 낮아진 내 마음과 함께 계십니다.",
-   "apply": [
-    "오늘 하나님 앞에서 내 마음을 높이 쌓고 있던 **핑계를 하나 내려놓고**, 짧게라도 \"하나님, 제 길을 보셨지요. 저를 고쳐 주십시오\" 하고 기도해 보십시오. 그리고 성탄을 앞둔 오늘, 마음이 멀어진 한 사람에게 먼저 \"평안하시지요?\" 하고 평강의 인사를 건네는 하루가 되시기 바랍니다."
-   ],
-   "practice": "",
-   "prayer": [
-    "사랑하는 하나님 아버지,",
-    "높고 거룩한 곳에 계시면서도 통회하는 마음과 함께 계시겠다고 약속하신 은혜에 감사드립니다.",
-    "탐심과 고집으로 내 마음의 길로만 걸어온 우리를 용서하여 주시고, 부서진 우리의 마음을 다시 살려 주옵소서.",
-    "성탄을 앞둔 오늘, 낮은 자리로 오신 예수 그리스도를 바라보며 먼 데 있는 이웃에게도 평강을 전하게 하옵소서.",
-    "우리 주 예수 그리스도의 이름으로 기도드립니다. 아멘."
-   ],
-   "requests": [
-    "하나, 세계를 위해 기도합니다. 전쟁과 재난으로 삶의 터전을 잃은 이웃들에게 구호와 안전이 닿게 하시고, 흔들리는 국제 정세 속에서도 교회가 깨어 기도하게 하소서. 아멘.",
-    "둘, 우리나라를 위해 기도합니다. 정치와 경제, 문화와 군사, 교육까지 어느 한 곳 온전하지 못한 현실 앞에서, 정치 확증편향성을 가진 자들이 물러나고 하나님을 두려워하며 국민의 안녕을 바라보는 자들이 세워지게 하소서, 정직과 회복의 바람이 불어 이 땅과 다음 세대가 다시 숨 쉬게 하소서. 아멘.",
-    "셋, 새봄교회를 위해 기도합니다. 주일 예배와 가정새벽교회, 목장모임마다 말씀의 부흥이 임하게 하시고, 서로의 마음을 깊이 이해하며 함께 세워 가는 교회가 되게 하소서. 아멘.",
-    "넷, 담임목사님을 위해 기도합니다. 말씀과 기도로 깊은 은혜에 잠기게 하시고, 지혜와 성령 충만하여 하나님의 마음으로 교회를 섬기게 하소서. 아멘.",
-    "다섯, 다음세대를 위해 기도합니다. 다음세대 예배에 기름 부음을 주소서. 예배를 통해 말씀이 전해지게 하시고, 신앙의 기초가 든든히 서게 하소서. 교사들에게 낙타의 무릎, 기도의 무릎을 주옵소서. 아멘."
-   ],
-   "verse": "지극히 존귀하며 영원히 거하시며 거룩하다 이름하는 이가 이와 같이 말씀하시되 내가 높고 거룩한 곳에 있으며 또한 통회하고 마음이 겸손한 자와 함께 있나니 이는 겸손한 자의 영을 소생시키며 통회하는 자의 마음을 소생시키려 함이라",
-   "verseRef": "이사야 57장 15절",
-   "omitLastVerse": true,
-   "audio_base": "https://390c2bfa-a026-419c-8ba4-610297f81a00.frame.claudeusercontent.com/_f/1795058595-16e9/",
-   "listen": "https://claude.ai/artifact/83acT3uNMUC3NGidY5284F#d20261224",
-   "share": "https://cheol0929-thejoy.github.io/saebom/kakao.html?d=1224",
-   "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "v": 2,
-   "voices": [
-    {
-     "key": "p",
-     "label": "신철 목사 음성",
-     "short": "목사",
-     "src": "https://cheol0929-thejoy.github.io/saebom-audio/2026/2026-12-24_pastor.mp3",
-     "fallback": "https://raw.githubusercontent.com/cheol0929-thejoy/saebom-audio/main/2026/2026-12-24_pastor.mp3",
-     "path": "audio/2026-12-24.mp3",
-     "dur": "9분 18초"
-    }
-   ],
-   "pastor_release_url": "https://cheol0929-thejoy.github.io/saebom-audio/2026/2026-12-24_pastor.mp3",
-   "card": "https://cheol0929-thejoy.github.io/saebom/kakao.html?d=1224",
-   "card_page": "https://cheol0929-thejoy.github.io/saebom/1224.html"
-  },
-  "2026-12-23": {
-   "id": "d20261223",
-   "image": {
-    "src": "img/2026-12-23.svg",
-    "alt": "아침 해가 떠오르는 거룩한 산 중턱 바위틈에 따뜻한 빛이 새어 나오는 피난처가 있고, 그곳까지 굽은 길이 이어지며, 왼쪽 마른 땅에서는 쓰러진 기둥들 사이로 바람에 겨와 잎이 날려 가고 오른쪽에는 푸른 땅이 펼쳐진 풍경",
-    "caption": "바람에 날려 갈 것과 피난처 되신 거룩한 산 · 새봄묵상 그림"
-   },
-   "iso": "2026-12-23",
-   "date": "2026년 12월 23일 수요일",
-   "short": "12.23",
-   "title": "바람에 날려 갈 우상, 땅을 차지할 믿음",
-   "book": "이사야",
-   "topics": [
-    "믿음과 순종"
-   ],
-   "ref": "이사야 56장 9절~57장 13절 · 중심 구절 57장 13절",
-   "audio": "audio/2026-12-23.mp3",
-   "dur": "9분 19초",
-   "verses": [
-    [
-     13,
-     "네가 부르짖을 때에 네가 모은 우상들에게 너를 구원하게 하라 그것들은 다 바람에 날려 가겠고 기운에 불려갈 것이로되 나를 의뢰하는 자는 땅을 차지하겠고 나의 거룩한 산을 기업으로 얻으리라"
-    ]
-   ],
-   "observe": [
-    "백성을 지켜야 할 파수꾼들은 보지도 못하고 짖지도 못하는 개처럼 되었고, 목자들은 자기 이익과 술에 빠져 \"내일도 오늘 같이 크게 넘치리라\" 하고 있었습니다(56:10~12). 의인이 죽어도 마음에 두는 사람이 없었고(57:1~2), 백성은 푸른 나무 아래와 높은 산 위에서 다른 신들을 섬기며 몰렉에게까지 나아갔고, 골짜기 바위 틈에서 자녀를 도살하기까지 했습니다(57:3~10). 하나님은 \"네가 누구를 두려워하며\" 하고 물으시고(57:11), **그들이 모은 우상은 바람에 날려 가겠지만 하나님을 의뢰하는 자는 땅을 차지하고 거룩한 산을 기업으로 얻으리라고** 약속하십니다(57:13)."
-   ],
-   "interpret": [
-    "13절의 \"의뢰하는\"은 히브리어로 '하사'로, **피난처로 몸을 피한다는 뜻**입니다. 시편에서 \"여호와께 피하는 자\"라고 할 때 자주 쓰이는 말입니다. 시편 2편 12절은 \"여호와께 피하는 모든 사람은 다 복이 있도다\" 하고 말씀합니다. 땅을 차지하고 거룩한 산을 기업으로 얻는 사람은 **많이 모은 사람이 아니라 하나님께 피한 사람**입니다.",
-    "그런데 백성은 왜 하나님께 피하지 않았을까요? 57장 10절의 \"네가 길이 멀어서 피곤할지라도 헛되다 말하지 아니함은\"은 우상을 좇는 길이 멀고 지쳐도 \"이건 헛된 길이다\" 하고 멈추지 않았다는 말입니다. 11절에서 하나님은 그 뿌리를 짚으십니다. **두려움 때문에 엉뚱한 것을 붙들었다**는 것입니다. 사람은 두려울수록 손에 잡히는 것을 더 많이 모읍니다. 그러나 13절은 분명히 말합니다. 그렇게 모은 것은 부르짖을 때 우리를 구원하지 못하고, 다 바람에 날려 갑니다. 하나님은 **두려울 때 우상을 모으지 말고 하나님께로 피하라**고 부르십니다. 우리가 피할 참된 피난처는 예수 그리스도이십니다. 그분은 우리의 헛된 길과 거짓을 **십자가에서 대신 지시고**, 당신께 피하는 자를 내쫓지 않으십니다."
-   ],
-   "key": "바람에 날려 갈 것을 놓고, 오늘 주님께 피합니다.",
-   "apply": [
-    "오늘 내가 '이것만 있으면 괜찮다' 하고 붙들고 있는 것이 무엇인지 조용히 이름을 붙여 보십시오. 그리고 두려운 일이 생길 때 걱정을 먼저 붙들지 말고, 그 자리에서 짧게라도 **\"주님, 제가 주님께 피합니다\"** 하고 기도하는 하루가 되시기 바랍니다."
-   ],
-   "practice": "",
-   "prayer": [
-    "사랑하는 하나님 아버지,",
-    "지치고 두려울 때마다 주님이 아닌 다른 것을 붙들었던 우리를 용서하여 주옵소서.",
-    "바람에 날려 갈 것들을 의지하던 손을 내려놓고, 십자가에서 우리를 위해 대신 지신 예수 그리스도께 날마다 피하게 하옵소서.",
-    "주님께 피하는 자에게 약속하신 거룩한 산의 기업을 바라보며 오늘도 믿음으로 걸어가게 하옵소서.",
-    "우리 주 예수 그리스도의 이름으로 기도드립니다. 아멘."
-   ],
-   "requests": [
-    "하나, 세계를 위해 기도합니다. 전쟁과 재난으로 삶의 터전을 잃은 이웃들에게 구호와 안전이 닿게 하시고, 흔들리는 국제 정세 속에서도 교회가 깨어 기도하게 하소서. 아멘.",
-    "둘, 우리나라를 위해 기도합니다. 정치와 경제, 문화와 군사, 교육까지 어느 한 곳 온전하지 못한 현실 앞에서, 정치 확증편향성을 가진 자들이 물러나고 하나님을 두려워하며 국민의 안녕을 바라보는 자들이 세워지게 하소서, 정직과 회복의 바람이 불어 이 땅과 다음 세대가 다시 숨 쉬게 하소서. 아멘.",
-    "셋, 새봄교회를 위해 기도합니다. 주일 예배와 가정새벽교회, 목장모임마다 말씀의 부흥이 임하게 하시고, 서로의 마음을 깊이 이해하며 함께 세워 가는 교회가 되게 하소서. 아멘.",
-    "넷, 담임목사님을 위해 기도합니다. 말씀과 기도로 깊은 은혜에 잠기게 하시고, 지혜와 성령 충만하여 하나님의 마음으로 교회를 섬기게 하소서. 아멘.",
-    "다섯, 다음세대를 위해 기도합니다. 다음세대 예배에 기름 부음을 주소서. 예배를 통해 말씀이 전해지게 하시고, 신앙의 기초가 든든히 서게 하소서. 교사들에게 낙타의 무릎, 기도의 무릎을 주옵소서. 아멘."
-   ],
-   "verse": "네가 부르짖을 때에 네가 모은 우상들에게 너를 구원하게 하라 그것들은 다 바람에 날려 가겠고 기운에 불려갈 것이로되 나를 의뢰하는 자는 땅을 차지하겠고 나의 거룩한 산을 기업으로 얻으리라",
-   "verseRef": "이사야 57장 13절",
-   "omitLastVerse": true,
-   "audio_base": "https://390c2bfa-a026-419c-8ba4-610297f81a00.frame.claudeusercontent.com/_f/1795058595-16e9/",
-   "listen": "https://claude.ai/artifact/83acT3uNMUC3NGidY5284F#d20261223",
-   "share": "https://cheol0929-thejoy.github.io/saebom/kakao.html?d=1223",
-   "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "v": 2,
-   "voices": [
-    {
-     "key": "p",
-     "label": "신철 목사 음성",
-     "short": "목사",
-     "src": "https://cheol0929-thejoy.github.io/saebom-audio/2026/2026-12-23_pastor.mp3",
-     "fallback": "https://raw.githubusercontent.com/cheol0929-thejoy/saebom-audio/main/2026/2026-12-23_pastor.mp3",
-     "path": "audio/2026-12-23.mp3",
-     "dur": "9분 19초"
-    }
-   ],
-   "pastor_release_url": "https://cheol0929-thejoy.github.io/saebom-audio/2026/2026-12-23_pastor.mp3",
-   "card": "https://cheol0929-thejoy.github.io/saebom/kakao.html?d=1223",
-   "card_page": "https://cheol0929-thejoy.github.io/saebom/1223.html"
-  }
- }
+ ]
 }
