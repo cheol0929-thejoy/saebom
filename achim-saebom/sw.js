@@ -1,11 +1,11 @@
 /* 아침한권 성도판 서비스워커 1.5.0 (댓글 켜짐) · 1.4.0 (지난 글 찾기·밑줄) — 새봄묵상 sw.js 방식: 껍데기는 캐시 우선(판 이름 = 판), index.json·날짜별 글은 네트워크 우선(안 되면 저장본), 최근 14일 글 보관 */
-var SHELL="achim-saebom-shell-1.5.1",DATA="achim-saebom-data",KEEP=14,NET_MS=4000;
+var SHELL="achim-saebom-shell-1.5.2",DATA="achim-saebom-data-2",KEEP=14,NET_MS=4000;
 /* 네트워크 우선이지만 4초 안에 답이 없으면 저장본(약한 신호에서 멈추지 않게) · 저장본도 없으면 504 응답(오류를 던지지 않음) */
 function net(req){return new Promise(function(ok,no){var t=setTimeout(function(){no(new Error("timeout"));},NET_MS);fetch(req,{cache:"no-cache"}).then(function(r){clearTimeout(t);ok(r);},function(e){clearTimeout(t);no(e);});});}
 function miss(){return new Response("",{status:504,headers:{"X-Achim-Offline":"1"}});}
 var SHELL_FILES=["./","index.html","app.css","app.js","manifest.webmanifest","icons/icon.svg","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","icons/apple-touch-icon.png","icons/favicon-32.png","guide/android.svg","guide/ios.svg","guide/ios1.svg","guide/ios2.svg","guide/ios3.svg"];
 self.addEventListener("install",function(ev){ev.waitUntil(caches.open(SHELL).then(function(c){return c.addAll(SHELL_FILES.map(function(u){return new Request(u,{cache:"reload"});}));}).then(function(){return self.skipWaiting();}));});
-self.addEventListener("activate",function(ev){ev.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k.indexOf("achim-saebom-shell-")===0&&k!==SHELL;}).map(function(k){return caches.delete(k);}));}).then(function(){return self.clients.claim();}).then(prefetch));});
+self.addEventListener("activate",function(ev){ev.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return (k.indexOf("achim-saebom-shell-")===0&&k!==SHELL)||(k.indexOf("achim-saebom-data")===0&&k!==DATA);}).map(function(k){return caches.delete(k);}));}).then(function(){return self.clients.claim();}).then(prefetch));});
 function prefetch(){return fetch("data/index.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;var cl=r.clone();return caches.open(DATA).then(function(c){return c.put("data/index.json",cl).then(function(){return r.json();}).then(function(j){
   var keep=j.days.slice(0,KEEP).map(function(d){return "data/"+d.id+".json";});
   return Promise.all(keep.map(function(u){return c.match(u).then(function(h){return h||fetch(u,{cache:"no-cache"}).then(function(x){if(x.ok)return c.put(u,x);});}).catch(function(){});})).then(function(){
