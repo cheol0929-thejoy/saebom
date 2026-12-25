@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-12-25",
+ "generated_for": "2026-12-26",
  "days": [
+  {
+   "id": "d20261226",
+   "iso": "2026-12-26",
+   "short": "12.26",
+   "date": "2026년 12월 26일 토요일",
+   "title": "내 어둠 속에 빛을 떠오르게 하시는 하나님",
+   "ref": "이사야 58장 1~14절 · 중심 구절 10절",
+   "book": "이사야",
+   "topics": [
+    "고난과 소망"
+   ],
+   "special": false,
+   "hasPastorAudio": true,
+   "hasAiAudio": false
+  },
   {
    "id": "d20261225",
    "iso": "2026-12-25",
