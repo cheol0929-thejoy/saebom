@@ -19,7 +19,7 @@
  "source_note": "원문은 『이반 일리치의 죽음』 1장에서 확인하실 수 있습니다.",
  "next": "이반 일리치의 죽음 (2/4) — 남부러울 것 없이 살던 그에게, 새 집 커튼을 달다 옆구리를 부딪친 작은 사고가 찾아옵니다.",
  "hook": [
-  "장례식장에서 돌아오는 차 안을 떠올려 봅니다. 방금 유가족의 손을 잡고 위로했는데, 신호를 기다리는 사이 머릿속은 벌써 내일 일정으로 넘어갑니다. 슬픔은 조금 전 그 자리에 두고 왔습니다.",
+  "장례식장에서 돌아오는 차 안을 떠올려 보십시오. 방금 유가족의 손을 잡고 위로했는데, 신호를 기다리는 사이 머릿속은 벌써 내일 일정으로 넘어갑니다. 슬픔은 조금 전 그 자리에 두고 왔습니다.",
   "목회자는 누구보다 죽음을 자주 마주하지만, 그래서 오히려 죽음에 무뎌지기도 합니다. 톨스토이는 바로 그 무뎌진 마음을 정면으로 찌릅니다."
  ],
  "insight": [
@@ -42,8 +42,8 @@
    "short": "여성",
    "src": "https://cheol0929-thejoy.github.io/saebom-audio/achim/d0005_f.mp3",
    "fallback": "https://raw.githubusercontent.com/cheol0929-thejoy/saebom-audio/main/achim/d0005_f.mp3",
-   "dur": "5분 28초",
-   "sec": 328.2
+   "dur": "5분 27초",
+   "sec": 327.3
   },
   {
    "key": "m",
@@ -51,8 +51,8 @@
    "short": "남성",
    "src": "https://cheol0929-thejoy.github.io/saebom-audio/achim/d0005_m.mp3",
    "fallback": "https://raw.githubusercontent.com/cheol0929-thejoy/saebom-audio/main/achim/d0005_m.mp3",
-   "dur": "5분 48초",
-   "sec": 348.4
+   "dur": "5분 49초",
+   "sec": 349.3
   }
  ],
  "artifact_audio_ref": {
