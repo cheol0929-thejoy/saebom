@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-12-26",
+ "generated_for": "2026-12-28",
  "days": [
+  {
+   "id": "d20261228",
+   "iso": "2026-12-28",
+   "short": "12.28",
+   "date": "2026년 12월 28일 월요일",
+   "title": "아버지의 손에 나를 다시 맡깁니다",
+   "ref": "이사야 63장 15절~64장 12절 · 중심 구절 64장 8절",
+   "book": "이사야",
+   "topics": [
+    "은혜와 용서"
+   ],
+   "special": false,
+   "hasPastorAudio": true,
+   "hasAiAudio": false
+  },
   {
    "id": "d20261226",
    "iso": "2026-12-26",
