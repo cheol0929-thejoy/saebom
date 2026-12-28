@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-12-28",
+ "generated_for": "2026-12-29",
  "days": [
+  {
+   "id": "d20261229",
+   "iso": "2026-12-29",
+   "short": "12.29",
+   "date": "2026년 12월 29일 화요일",
+   "title": "종일 손 내미시는 하나님",
+   "ref": "이사야 65장 1~16절 · 중심 구절 2절",
+   "book": "이사야",
+   "topics": [
+    "하나님"
+   ],
+   "special": false,
+   "hasPastorAudio": true,
+   "hasAiAudio": false
+  },
   {
    "id": "d20261228",
    "iso": "2026-12-28",
