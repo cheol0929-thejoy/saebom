@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-12-30",
+ "generated_for": "2026-12-31",
  "days": [
+  {
+   "id": "d20261231",
+   "iso": "2026-12-31",
+   "short": "12.31",
+   "date": "2026년 12월 31일 목요일",
+   "title": "어머니처럼 위로하시는 하나님",
+   "ref": "이사야 66장 1~24절 · 중심 구절 13절",
+   "book": "이사야",
+   "topics": [
+    "고난과 소망"
+   ],
+   "special": false,
+   "hasPastorAudio": true,
+   "hasAiAudio": false
+  },
   {
    "id": "d20261230",
    "iso": "2026-12-30",
