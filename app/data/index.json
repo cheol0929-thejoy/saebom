@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-12-30",
+ "generated_for": "2026-12-31",
  "days": [
+  {
+   "id": "d20261231",
+   "iso": "2026-12-31",
+   "short": "12.31",
+   "date": "2026년 12월 31일 목요일",
+   "title": "어머니처럼 위로하시는 하나님",
+   "ref": "이사야 66장 1~24절 · 중심 구절 13절",
+   "book": "이사야",
+   "topics": [
+    "고난과 소망"
+   ],
+   "special": false,
+   "hasPastorAudio": true,
+   "hasAiAudio": false
+  },
   {
    "id": "d20261230",
    "iso": "2026-12-30",
@@ -14,8 +29,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261229",
@@ -30,8 +44,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261228",
@@ -46,8 +59,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261226",
@@ -62,8 +74,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261225",
@@ -78,8 +89,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261224",
@@ -94,8 +104,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261223",
@@ -110,8 +119,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261222",
@@ -126,8 +134,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261221",
@@ -142,8 +149,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261219",
@@ -158,8 +164,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261218",
@@ -174,8 +179,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261217",
@@ -190,8 +194,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261216",
@@ -206,8 +209,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261215",
@@ -222,8 +224,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261214",
@@ -238,8 +239,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261212",
@@ -254,8 +254,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261211",
@@ -270,8 +269,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261210",
@@ -286,8 +284,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261209",
@@ -302,8 +299,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261208",
@@ -318,8 +314,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261207",
@@ -334,8 +329,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261205",
@@ -350,8 +344,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261204",
@@ -366,8 +359,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "font": 1
+   "hasAiAudio": false
   },
   {
    "id": "d20261203",
@@ -382,8 +374,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261202",
@@ -398,8 +389,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261201",
@@ -414,8 +404,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261130",
@@ -430,8 +419,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261128",
@@ -446,8 +434,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261127",
@@ -462,8 +449,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261126",
@@ -478,8 +464,7 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true,
-   "font": 1
+   "hasAiAudio": true
   },
   {
    "id": "d20261125",
@@ -1053,159 +1038,5 @@
    "hasPastorAudio": false,
    "hasAiAudio": true
   }
- ],
- "full": {
-  "2026-12-30": {
-   "id": "d20261230",
-   "image": {
-    "src": "img/2026-12-30.svg",
-    "alt": "눈만 보이는 겨울 마늘밭에 햇살이 비치고, 앞쪽에 잘라 보인 흙 속에서 마늘의 여린 싹이 눈 아래에서 자라는 풍경",
-    "caption": "눈 밑에서 자라는 싹 · 새봄묵상 그림"
-   },
-   "iso": "2026-12-30",
-   "date": "2026년 12월 30일 수요일",
-   "short": "12.30",
-   "title": "헛되지 않는 수고",
-   "book": "이사야",
-   "topics": [
-    "고난과 소망"
-   ],
-   "ref": "이사야 65장 17~25절 · 중심 구절 23절",
-   "audio": "audio/2026-12-30.mp3",
-   "dur": "7분 44초",
-   "verses": [
-    [
-     23,
-     "그들의 수고가 헛되지 않겠고 그들이 생산한 것이 재난을 당하지 아니하리니 그들은 여호와의 복된 자의 자손이요 그들의 후손도 그들과 같을 것임이라"
-    ]
-   ],
-   "observe": [
-    "백성은 힘들여 집을 지어 놓으면 남이 들어와 살고, 땀 흘려 심어 놓으면 남이 와서 먹는 일을 겪은 사람들이었습니다. 그런 백성에게 하나님은 \"보라 내가 새 하늘과 새 땅을 창조하나니\" 하고 말씀하시며, 이전 것은 기억되거나 마음에 생각나지 아니할 것이라고 하십니다(65:17). 거기서는 예루살렘을 즐거운 성으로 창조하시고(65:18), 우는 소리와 부르짖는 소리가 다시는 들리지 않습니다(65:19). 집을 지은 사람이 그 집에 살고 포도나무를 심은 사람이 그 열매를 먹으며(65:21~22), 수고가 헛되지 않겠다고 약속하십니다(65:23). 그들이 부르기 전에 응답하시고, 이리와 어린 양이 함께 먹는 평화까지 말씀하십니다(65:24~25)."
-   ],
-   "interpret": [
-    "'한 해 동안 참 애를 썼는데 왜 손에 남은 것이 없을까? 내가 한 그 일이 무슨 소용이 있었을까?' 올해의 수고가 허무해 보이는 날이 있습니다. 본문의 백성도 그랬는데, 하나님은 그들에게 낡은 것을 손보아 다시 쓰시겠다는 정도가 아니라 **아예 새로 지으시겠다고 하시며**, \"**그들의 수고가 헛되지 않겠고**\" 하고 말씀하십니다. **지금 눈에 보이는 결과가 마지막 계산이 아니라는 뜻입니다**.",
-    "한 주석가는 하나님이 당신의 백성이 흘린 땀방울 하나, 조그만 선행 하나까지도 헛된 것으로 돌리지 않으신다고 풀었습니다. 그러니 아무도 몰라준 일, 열매가 보이지 않던 일도 **하나님 앞에서는 사라지지 않았습니다**.",
-    "다만 이 약속은 새 하늘과 새 땅을 바라보는 말씀입니다. 이 세상에서는 여전히 애쓰고도 거두지 못하는 날이 있지만, 하나님의 새 세상에서는 그렇지 않습니다."
-   ],
-   "key": "하나님의 새 세상에서 내 수고는 헛되지 않습니다.",
-   "apply": [
-    "올해를 돌아보면 '그건 헛수고였어' 하고 접어 둔 일이 떠오르실 것입니다. 오늘은 그 일을 종이에 적고, **그 옆에 '주님이 아십니다'라고 써 두십시오**. 내 눈에는 남은 것이 없어 보여도 하나님은 그 수고를 잊지 않으십니다. 그 하나님을 신뢰함으로, 기도함으로 오늘을 살아내기를 소망합니다."
-   ],
-   "practice": "",
-   "prayer": [
-    "사랑하는 하나님 아버지,",
-    "새 하늘과 새 땅을 허락하시니 감사합니다.",
-    "남은 것이 없어 보이는 한 해에 낙심하지 않게 하옵소서.",
-    "아무도 몰라준 수고까지 주님께 맡겨 드리오니 기억하여 주옵소서.",
-    "주님이 지으실 새 세상을 바라보며 맡은 자리를 끝까지 지키게 하옵소서.",
-    "우리 주 예수 그리스도의 이름으로 기도드립니다. 아멘."
-   ],
-   "requests": [
-    "하나, 세계를 위해 기도합니다. 전쟁과 재난으로 삶의 터전을 잃은 이웃들에게 구호와 안전이 닿게 하시고, 흔들리는 국제 정세 속에서도 교회가 깨어 기도하게 하소서. 아멘.",
-    "둘, 우리나라를 위해 기도합니다. 정치와 경제, 문화와 군사, 교육까지 어느 한 곳 온전하지 못한 현실 앞에서, 정치 확증편향성을 가진 자들이 물러나고 하나님을 두려워하며 국민의 안녕을 바라보는 자들이 세워지게 하소서, 정직과 회복의 바람이 불어 이 땅과 다음 세대가 다시 숨 쉬게 하소서. 아멘.",
-    "셋, 새봄교회를 위해 기도합니다. 주일 예배와 가정새벽교회, 목장모임마다 말씀의 부흥이 임하게 하시고, 서로의 마음을 깊이 이해하며 함께 세워 가는 교회가 되게 하소서. 아멘.",
-    "넷, 담임목사님을 위해 기도합니다. 말씀과 기도로 깊은 은혜에 잠기게 하시고, 지혜와 성령 충만하여 하나님의 마음으로 교회를 섬기게 하소서. 아멘.",
-    "다섯, 다음세대를 위해 기도합니다. 다음세대 예배에 기름 부음을 주옵소서. 예배를 통해 말씀이 전해지게 하시고, 신앙의 기초가 든든히 서게 하소서. 교사들에게 낙타의 무릎, 기도의 무릎을 주옵소서. 아멘."
-   ],
-   "verse": "그들의 수고가 헛되지 않겠고 그들이 생산한 것이 재난을 당하지 아니하리니 그들은 여호와의 복된 자의 자손이요 그들의 후손도 그들과 같을 것임이라",
-   "verseRef": "이사야 65장 23절",
-   "omitLastVerse": true,
-   "audio_base": "https://390c2bfa-a026-419c-8ba4-610297f81a00.frame.claudeusercontent.com/_f/1795058595-16e9/",
-   "listen": "https://claude.ai/artifact/83acT3uNMUC3NGidY5284F#d20261230",
-   "share": "https://cheol0929-thejoy.github.io/saebom/kakao.html?d=1230",
-   "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "v": 2,
-   "voices": [
-    {
-     "key": "p",
-     "label": "신철 목사 음성",
-     "short": "목사",
-     "src": "https://cheol0929-thejoy.github.io/saebom-audio/2026/2026-12-30_pastor.mp3",
-     "fallback": "https://raw.githubusercontent.com/cheol0929-thejoy/saebom-audio/main/2026/2026-12-30_pastor.mp3",
-     "path": "audio/2026-12-30.mp3",
-     "dur": "7분 44초"
-    }
-   ],
-   "pastor_release_url": "https://cheol0929-thejoy.github.io/saebom-audio/2026/2026-12-30_pastor.mp3",
-   "card": "https://cheol0929-thejoy.github.io/saebom/kakao.html?d=1230",
-   "card_page": "https://cheol0929-thejoy.github.io/saebom/1230.html"
-  },
-  "2026-12-29": {
-   "id": "d20261229",
-   "image": {
-    "src": "img/2026-12-29.svg",
-    "alt": "노을 지는 갯벌에 밀물이 들어오고, 조개 바구니 곁의 발자국이 둑 위에 켜 둔 등불 쪽으로 돌아서 이어지는 풍경",
-    "caption": "종일 부르시는 음성 · 새봄묵상 그림"
-   },
-   "iso": "2026-12-29",
-   "date": "2026년 12월 29일 화요일",
-   "short": "12.29",
-   "title": "종일 손 내미시는 하나님",
-   "book": "이사야",
-   "topics": [
-    "하나님"
-   ],
-   "ref": "이사야 65장 1~16절 · 중심 구절 2절",
-   "audio": "audio/2026-12-29.mp3",
-   "dur": "7분 34초",
-   "verses": [
-    [
-     2,
-     "내가 종일 손을 펴서 자기 생각을 따라 옳지 않은 길을 걸어가는 패역한 백성들을 불렀나니"
-    ]
-   ],
-   "observe": [
-    "어제 백성은 주님이 왜 이렇게 잠잠하시냐고 물었는데, 오늘 본문이 바로 거기에 대한 하나님의 대답입니다. 하나님은 찾지도 않던 이들에게까지 \"**내가 여기 있노라 내가 여기 있노라** 하였노라\" 하고 말씀하십니다(65:1). 문제는 백성이었는데, 자기 생각을 따라 걸으며 우상에게 제사하고 분향하면서도 남보다 거룩하다고 뽐내고 있었습니다(65:2~5). 하나님은 그 죄악에 반드시 보응하시겠다고 하시지만(65:6~7), 다 멸하지는 않으시고 당신의 종들을 남겨 두십니다(65:8~10). 그리고 불러도 대답하지 않고 하나님을 버린 사람들에게는 심판을(65:11~12), 종들에게는 기쁨과 노래를 약속하시며, 이전 환난이 잊어지리라고 말씀하십니다(65:13~16)."
-   ],
-   "interpret": [
-    "'하나님 말씀을 한참이나 흘려들으면서 내 뜻대로 살아왔는데, 이제 와서 돌아가면 받아 주실까?' 너무 멀리 와 버린 것 같은 날에는 이런 마음이 듭니다. 그런데 하나님은 \"**내가 종일 손을 펴서**\" 패역한 백성들을 불렀다고 하십니다. 말 잘 듣는 사람에게만 펴신 손이 아니라, **등을 돌리고 제멋대로 가는 백성에게 펴신 손입니다**. 한 번 부르다 그만두신 것이 아니라 종일 부르셨습니다.",
-    "칼빈은 하나님이 우리에게 말씀하실 때마다 늘 손을 내밀고 계신 것이며, 품어 주시려고 아버지의 애타는 마음까지 드러내 보이신다고 풀었습니다. 그러니 오늘 말씀이 내게 들려온다면, **아버지의 손은 아직 나를 향해 있는 것입니다**.",
-    "물론 가볍게 들을 말씀은 아닙니다. 끝까지 대답하지 않는 길에는 심판이 있다고 분명히 말씀하십니다. 그렇지만 다 멸하지는 않으시고 당신의 종들을 남겨 두시는 분이니, 오늘 들리는 이 음성은 돌아오라고 부르시는 은혜의 음성입니다. 예수님은 그 손에 못 자국을 지니시기까지 우리를 부르셨습니다."
-   ],
-   "key": "하나님은 등 돌린 나에게도 종일 손을 내밀고 계십니다.",
-   "apply": [
-    "하나님이 부르시는데 '나중에요' 하고 미루어 둔 대답이 혹시 있지 않으십니까? 더 미루지 마시고 오늘 아버지께 그 대답을 드리시기 바랍니다. \"하나님 **아버지, 제가 여기 있습니다.**\" 이렇게 말씀드리고 그 손을 붙들면 됩니다. 종일 손 내미시는 하나님을 신뢰하며 기도함으로 오늘을 살아내기를 소망합니다."
-   ],
-   "practice": "",
-   "prayer": [
-    "사랑하는 하나님 아버지,",
-    "등 돌리고 걷던 우리를 종일 불러 주셔서 감사합니다.",
-    "내 생각을 고집하던 마음을 용서하여 주옵소서.",
-    "오늘 들려주시는 말씀에 곧바로 대답하게 하옵소서.",
-    "내미신 그 손을 붙들고 아버지께로 돌아가게 하옵소서.",
-    "우리 주 예수 그리스도의 이름으로 기도드립니다. 아멘."
-   ],
-   "requests": [
-    "하나, 세계를 위해 기도합니다. 전쟁과 재난으로 삶의 터전을 잃은 이웃들에게 구호와 안전이 닿게 하시고, 흔들리는 국제 정세 속에서도 교회가 깨어 기도하게 하소서. 아멘.",
-    "둘, 우리나라를 위해 기도합니다. 정치와 경제, 문화와 군사, 교육까지 어느 한 곳 온전하지 못한 현실 앞에서, 정치 확증편향성을 가진 자들이 물러나고 하나님을 두려워하며 국민의 안녕을 바라보는 자들이 세워지게 하소서, 정직과 회복의 바람이 불어 이 땅과 다음 세대가 다시 숨 쉬게 하소서. 아멘.",
-    "셋, 새봄교회를 위해 기도합니다. 주일 예배와 가정새벽교회, 목장모임마다 말씀의 부흥이 임하게 하시고, 서로의 마음을 깊이 이해하며 함께 세워 가는 교회가 되게 하소서. 아멘.",
-    "넷, 담임목사님을 위해 기도합니다. 말씀과 기도로 깊은 은혜에 잠기게 하시고, 지혜와 성령 충만하여 하나님의 마음으로 교회를 섬기게 하소서. 아멘.",
-    "다섯, 다음세대를 위해 기도합니다. 다음세대 예배에 기름 부음을 주소서. 예배를 통해 말씀이 전해지게 하시고, 신앙의 기초가 든든히 서게 하소서. 교사들에게 낙타의 무릎, 기도의 무릎을 주옵소서. 아멘."
-   ],
-   "verse": "내가 종일 손을 펴서 자기 생각을 따라 옳지 않은 길을 걸어가는 패역한 백성들을 불렀나니",
-   "verseRef": "이사야 65장 2절",
-   "omitLastVerse": true,
-   "audio_base": "https://390c2bfa-a026-419c-8ba4-610297f81a00.frame.claudeusercontent.com/_f/1795058595-16e9/",
-   "listen": "https://claude.ai/artifact/83acT3uNMUC3NGidY5284F#d20261229",
-   "share": "https://cheol0929-thejoy.github.io/saebom/kakao.html?d=1229",
-   "hasPastorAudio": true,
-   "hasAiAudio": false,
-   "v": 2,
-   "voices": [
-    {
-     "key": "p",
-     "label": "신철 목사 음성",
-     "short": "목사",
-     "src": "https://cheol0929-thejoy.github.io/saebom-audio/2026/2026-12-29_pastor.mp3",
-     "fallback": "https://raw.githubusercontent.com/cheol0929-thejoy/saebom-audio/main/2026/2026-12-29_pastor.mp3",
-     "path": "audio/2026-12-29.mp3",
-     "dur": "7분 34초"
-    }
-   ],
-   "pastor_release_url": "https://cheol0929-thejoy.github.io/saebom-audio/2026/2026-12-29_pastor.mp3",
-   "card": "https://cheol0929-thejoy.github.io/saebom/kakao.html?d=1229",
-   "card_page": "https://cheol0929-thejoy.github.io/saebom/1229.html"
-  }
- }
+ ]
 }
