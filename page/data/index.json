@@ -1,6 +1,21 @@
 {
- "generated_for": "2026-12-31",
+ "generated_for": "2027-01-01",
  "days": [
+  {
+   "id": "d20270101",
+   "iso": "2027-01-01",
+   "short": "1.01",
+   "date": "2027년 1월 1일 금요일",
+   "title": "약속을 지키시는 하나님",
+   "ref": "마태복음 1장 1~17절 · 중심 구절 16절",
+   "book": "마태복음",
+   "topics": [
+    "하나님"
+   ],
+   "special": false,
+   "hasPastorAudio": true,
+   "hasAiAudio": false
+  },
   {
    "id": "d20261231",
    "iso": "2026-12-31",
