@@ -14,7 +14,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false
+   "hasAiAudio": false,
+   "font": 1
   },
   {
    "id": "d20270101",
@@ -29,7 +30,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false
+   "hasAiAudio": false,
+   "font": 1
   },
   {
    "id": "d20261231",
@@ -44,7 +46,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false
+   "hasAiAudio": false,
+   "font": 1
   },
   {
    "id": "d20261230",
@@ -59,7 +62,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false
+   "hasAiAudio": false,
+   "font": 1
   },
   {
    "id": "d20261229",
@@ -74,7 +78,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false
+   "hasAiAudio": false,
+   "font": 1
   },
   {
    "id": "d20261228",
@@ -89,7 +94,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false
+   "hasAiAudio": false,
+   "font": 1
   },
   {
    "id": "d20261226",
@@ -104,7 +110,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false
+   "hasAiAudio": false,
+   "font": 1
   },
   {
    "id": "d20261225",
@@ -119,7 +126,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false
+   "hasAiAudio": false,
+   "font": 1
   },
   {
    "id": "d20261224",
@@ -134,7 +142,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false
+   "hasAiAudio": false,
+   "font": 1
   },
   {
    "id": "d20261223",
@@ -149,7 +158,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false
+   "hasAiAudio": false,
+   "font": 1
   },
   {
    "id": "d20261222",
@@ -164,7 +174,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false
+   "hasAiAudio": false,
+   "font": 1
   },
   {
    "id": "d20261221",
@@ -179,7 +190,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false
+   "hasAiAudio": false,
+   "font": 1
   },
   {
    "id": "d20261219",
@@ -194,7 +206,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false
+   "hasAiAudio": false,
+   "font": 1
   },
   {
    "id": "d20261218",
@@ -209,7 +222,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false
+   "hasAiAudio": false,
+   "font": 1
   },
   {
    "id": "d20261217",
@@ -224,7 +238,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false
+   "hasAiAudio": false,
+   "font": 1
   },
   {
    "id": "d20261216",
@@ -239,7 +254,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false
+   "hasAiAudio": false,
+   "font": 1
   },
   {
    "id": "d20261215",
@@ -254,7 +270,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false
+   "hasAiAudio": false,
+   "font": 1
   },
   {
    "id": "d20261214",
@@ -269,7 +286,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false
+   "hasAiAudio": false,
+   "font": 1
   },
   {
    "id": "d20261212",
@@ -284,7 +302,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false
+   "hasAiAudio": false,
+   "font": 1
   },
   {
    "id": "d20261211",
@@ -299,7 +318,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false
+   "hasAiAudio": false,
+   "font": 1
   },
   {
    "id": "d20261210",
@@ -314,7 +334,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false
+   "hasAiAudio": false,
+   "font": 1
   },
   {
    "id": "d20261209",
@@ -329,7 +350,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false
+   "hasAiAudio": false,
+   "font": 1
   },
   {
    "id": "d20261208",
@@ -344,7 +366,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false
+   "hasAiAudio": false,
+   "font": 1
   },
   {
    "id": "d20261207",
@@ -359,7 +382,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false
+   "hasAiAudio": false,
+   "font": 1
   },
   {
    "id": "d20261205",
@@ -374,7 +398,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false
+   "hasAiAudio": false,
+   "font": 1
   },
   {
    "id": "d20261204",
@@ -389,7 +414,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": false
+   "hasAiAudio": false,
+   "font": 1
   },
   {
    "id": "d20261203",
@@ -404,7 +430,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true
+   "hasAiAudio": true,
+   "font": 1
   },
   {
    "id": "d20261202",
@@ -419,7 +446,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true
+   "hasAiAudio": true,
+   "font": 1
   },
   {
    "id": "d20261201",
@@ -434,7 +462,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true
+   "hasAiAudio": true,
+   "font": 1
   },
   {
    "id": "d20261130",
@@ -449,7 +478,8 @@
    ],
    "special": false,
    "hasPastorAudio": true,
-   "hasAiAudio": true
+   "hasAiAudio": true,
+   "font": 1
   },
   {
    "id": "d20261128",
@@ -1068,5 +1098,159 @@
    "hasPastorAudio": false,
    "hasAiAudio": true
   }
- ]
+ ],
+ "full": {
+  "2027-01-02": {
+   "id": "d20270102",
+   "image": {
+    "src": "img/2027-01-02.svg",
+    "alt": "해 질 무렵 불 켜진 작은 가게 안, 작은 탁자 곁에 의자 하나가 더 당겨져 놓인 풍경",
+    "caption": "곁에 당겨 앉은 의자 · 새봄묵상 그림"
+   },
+   "iso": "2027-01-02",
+   "date": "2027년 1월 2일 토요일",
+   "short": "1.02",
+   "title": "함께 계시는 하나님",
+   "book": "마태복음",
+   "topics": [
+    "예수 그리스도와 십자가"
+   ],
+   "ref": "마태복음 1장 18~25절 · 중심 구절 23절",
+   "audio": "audio/2027-01-02.mp3",
+   "dur": "7분 51초",
+   "verses": [
+    [
+     23,
+     "보라 처녀가 잉태하여 아들을 낳을 것이요 그의 이름은 임마누엘이라 하리라 하셨으니 이를 번역한즉 하나님이 우리와 함께 계시다 함이라"
+    ]
+   ],
+   "observe": [
+    "약혼한 마리아가 함께 살기도 전에 아기를 가진 것이 드러났을 때(1:18), 의로운 사람 요셉은 \"그를 드러내지 아니하고 가만히 끊고자\" 했습니다(1:19). 그때 주의 사자가 꿈에 나타나 아기는 성령으로 잉태되었다고 알려 주고(1:20), \"이름을 예수라 하라 이는 그가 자기 백성을 그들의 죄에서 구원할 자이심이라\" 하고 말합니다(1:21). 마태는 이것이 선지자로 하신 말씀을 이루는 일이라고 하면서, 임마누엘이라는 이름이 \"**하나님이 우리와 함께 계시다**\"는 뜻임을 밝힙니다(1:22~23). 잠에서 깨어난 요셉은 분부대로 마리아를 데려오고, 아기가 태어나자 이름을 예수라 합니다(1:24~25)."
+   ],
+   "interpret": [
+    "'앞이 이렇게 안 보이는데 올해도 나 혼자 버텨야 하는 건 아닐까?' 낯선 한 해 앞에서 이런 마음이 들 수 있습니다. 요셉도 그런 캄캄한 밤을 지나고 있었는데, 조용히 헤어지는 것이 그가 생각해 낸 가장 나은 길이었습니다. **바로 그 밤에 하나님이 찾아오셨습니다**.",
+    "윌킨스라는 학자는 '예수'라는 이름은 하나님이 무엇을 하시는지를 보여 주고, '임마누엘'이라는 이름은 하나님이 어떤 분이신지를 보여 준다고 풀었습니다. 하나님은 우리를 구원하시는 분이고, 구원만 해 놓고 떠나시는 것이 아니라 곁에 함께 계시는 분입니다. 그러므로 **구원은 멀리서 건네는 도움이 아니라 곁에 오시는 일입니다**.",
+    "형편도 남들의 눈도 그대로였을 텐데, 요셉은 일어나 마리아를 아내로 데려왔습니다. 하나님은 일이 다 풀린 뒤에야 찾아오시는 분이 아니라, **아직 아무것도 풀리지 않은 자리로 먼저 오시는 분입니다**."
+   ],
+   "key": "예수님 안에서 하나님은 새해에도 나와 함께 계십니다.",
+   "apply": [
+    "새해에 시작해야 할 그 일, 걱정부터 앞서지는 않으십니까? 시작하기 전에 잠깐 멈추어 서서 **'주님이 함께 계신다' 이 한마디를 마음에 새기고 첫걸음을 떼십시오**. 함께 계시는 하나님을 신뢰하며 기도함으로 오늘을 살아내시길 바랍니다."
+   ],
+   "practice": "",
+   "prayer": [
+    "사랑하는 하나님 아버지,",
+    "임마누엘의 주님을 보내 주시니 감사합니다.",
+    "앞이 보이지 않는 새해 앞에서 우리 마음을 붙들어 주옵소서.",
+    "혼자라고 느끼는 날에도 주님이 함께 계심을 잊지 않게 하옵소서.",
+    "요셉처럼 일어나 말씀을 따라 살게 하옵소서.",
+    "우리 주 예수 그리스도의 이름으로 기도드립니다. 아멘."
+   ],
+   "requests": [
+    "하나, 세계를 위해 기도합니다. 전쟁과 재난으로 삶의 터전을 잃은 이웃들에게 구호와 안전이 닿게 하시고, 흔들리는 국제 정세 속에서도 교회가 깨어 기도하게 하소서. 아멘.",
+    "둘, 우리나라를 위해 기도합니다. 정치와 경제, 문화와 군사, 교육까지 어느 한 곳 온전하지 못한 현실 앞에서, 정치 확증편향성을 가진 자들이 물러나고 하나님을 두려워하며 국민의 안녕을 바라보는 자들이 세워지게 하소서, 정직과 회복의 바람이 불어 이 땅과 다음 세대가 다시 숨 쉬게 하소서. 아멘.",
+    "셋, 새봄교회를 위해 기도합니다. 주일 예배와 가정새벽기도, 목장모임마다 말씀의 부흥이 임하게 하시고, 서로의 마음을 깊이 이해하며 함께 세워 가는 교회가 되게 하소서. 아멘.",
+    "넷, 담임목사님을 위해 기도합니다. 말씀과 기도로 깊은 은혜에 잠기게 하시고, 지혜와 성령 충만하여 하나님의 마음으로 교회를 섬기게 하소서. 아멘.",
+    "다섯, 다음세대를 위해 기도합니다. 다음세대 예배에 기름 부음을 주소서. 예배를 통해 말씀이 전해지게 하시고, 신앙의 기초가 든든히 서게 하소서. 교사들에게 낙타의 무릎, 기도의 무릎을 주옵소서. 아멘."
+   ],
+   "verse": "보라 처녀가 잉태하여 아들을 낳을 것이요 그의 이름은 임마누엘이라 하리라 하셨으니 이를 번역한즉 하나님이 우리와 함께 계시다 함이라",
+   "verseRef": "마태복음 1장 23절",
+   "omitLastVerse": true,
+   "audio_base": "https://390c2bfa-a026-419c-8ba4-610297f81a00.frame.claudeusercontent.com/_f/1795058595-16e9/",
+   "listen": "https://claude.ai/artifact/83acT3uNMUC3NGidY5284F#d20270102",
+   "share": "https://cheol0929-thejoy.github.io/saebom/kakao.html?d=0102",
+   "hasPastorAudio": true,
+   "hasAiAudio": false,
+   "v": 2,
+   "voices": [
+    {
+     "key": "p",
+     "label": "신철 목사 음성",
+     "short": "목사",
+     "src": "https://cheol0929-thejoy.github.io/saebom-audio/2027/2027-01-02_pastor.mp3",
+     "fallback": "https://raw.githubusercontent.com/cheol0929-thejoy/saebom-audio/main/2027/2027-01-02_pastor.mp3",
+     "path": "audio/2027-01-02.mp3",
+     "dur": "7분 51초"
+    }
+   ],
+   "pastor_release_url": "https://cheol0929-thejoy.github.io/saebom-audio/2027/2027-01-02_pastor.mp3",
+   "card": "https://cheol0929-thejoy.github.io/saebom/kakao.html?d=0102",
+   "card_page": "https://cheol0929-thejoy.github.io/saebom/0102.html"
+  },
+  "2027-01-01": {
+   "id": "d20270101",
+   "image": {
+    "src": "img/2027-01-01.svg",
+    "alt": "새해 첫 햇살 아래 색이 바랜 천 조각들을 한 땀 한 땀 이어 만든 조각보와 바늘, 실타래",
+    "caption": "끊어지지 않은 약속 · 새봄묵상 그림"
+   },
+   "iso": "2027-01-01",
+   "date": "2027년 1월 1일 금요일",
+   "short": "1.01",
+   "title": "약속을 지키시는 하나님",
+   "book": "마태복음",
+   "topics": [
+    "하나님"
+   ],
+   "ref": "마태복음 1장 1~17절 · 중심 구절 16절",
+   "audio": "audio/2027-01-01.mp3",
+   "dur": "7분 45초",
+   "verses": [
+    [
+     16,
+     "야곱은 마리아의 남편 요셉을 낳았으니 마리아에게서 그리스도라 칭하는 예수가 나시니라"
+    ]
+   ],
+   "observe": [
+    "마태복음의 첫 장은 긴 이름들입니다. 첫 줄은 \"아브라함과 다윗의 자손 예수 그리스도의 계보라\"이고(1:1), 그 속에는 라합과 이방 여인 룻의 이름이 있습니다(1:5). 유다가 다말에게 한 잘못이 있고(1:3), \"다윗은 우리야의 아내에게서 솔로몬을 낳고\" 하는 다윗의 부끄러운 잘못도 지워지지 않았습니다(1:6). 나라가 무너져 바벨론으로 사로잡혀 간 일도 있습니다(1:11~12). 그 긴 이야기의 끝에 \"**마리아에게서 그리스도라 칭하는 예수가 나시니라**\" 하고 적혀 있고(1:16), 마태는 이 대 수를 열네 대씩 헤아려 보여 줍니다(1:17)."
+   ],
+   "interpret": [
+    "'하나님이 약속을 잊으신 것은 아닐까? 나 같은 사람의 이야기에도 하나님이 일하실까?' 새해 첫날에도 이런 마음이 들 수 있습니다. 하나님이 아브라함과 다윗에게 약속하신 뒤로 나라는 빼앗기고 왕의 자리는 빈 채로 긴 세월이 흘렀으니, 기다리던 사람들도 그랬을 것입니다. 그런데 마태는 약속을 받은 두 사람의 이름을 맨 앞에 세웁니다.",
+    "도날드 헤그너라는 성경학자는 이 첫 줄에 **약속과 그 성취가 함께 담겨 있다고** 풀었습니다. 땅의 모든 족속이 복을 얻게 하겠다고 아브라함에게 하신 약속이 아브라함의 자손 예수님을 통해 이루어졌다는 것입니다.",
+    "하나님은 감추고 싶은 잘못까지 적힌 그 역사를 지나 마침내 예수님을 보내셨습니다. **끊어진 줄만 알았던 이야기 끝에 예수님이 오신 것입니다**. 그분은 우리의 죄를 지고 십자가로 가셨습니다. 그러니 새해에도 우리가 바라볼 분은 예수님입니다."
+   ],
+   "key": "하나님은 흠 많은 이야기 속에서도 약속을 지키십니다.",
+   "apply": [
+    "새로 시작해 보고 싶은데 지난 일이 자꾸 발목을 잡아 '나 같은 사람이 무슨' 하고 물러서 계시지는 않습니까? **지난 일 때문에 스스로를 하나님의 일에서 빼지 마십시오**. 하나님은 **실패한 사람의 이름도 약속의 길에 두셨습니다**. 새해 첫 아침에 부끄러운 일까지 숨김없이 말씀드리며, 신실하신 하나님을 신뢰하며 기도함으로 오늘을 살아내시길 바랍니다."
+   ],
+   "practice": "",
+   "prayer": [
+    "사랑하는 하나님 아버지,",
+    "죄 많은 역사 속에서도 약속을 지켜 주셔서 감사합니다.",
+    "새해의 첫 아침, 우리의 지난 일을 감추지 않고 내어놓습니다.",
+    "우리를 불쌍히 여기시고 새해를 주님의 약속 안에 두게 하옵소서.",
+    "주님만 바라보며 걸어가게 하옵소서.",
+    "우리 주 예수 그리스도의 이름으로 기도드립니다. 아멘."
+   ],
+   "requests": [
+    "하나, 세계를 위해 기도합니다. 전쟁과 재난으로 삶의 터전을 잃은 이웃들에게 구호와 안전이 닿게 하시고, 흔들리는 국제 정세 속에서도 교회가 깨어 기도하게 하소서. 아멘.",
+    "둘, 우리나라를 위해 기도합니다. 정치와 경제, 문화와 군사, 교육까지 어느 한 곳 온전하지 못한 현실 앞에서, 정치 확증편향성을 가진 자들이 물러나고 하나님을 두려워하며 국민의 안녕을 바라보는 자들이 세워지게 하소서, 정직과 회복의 바람이 불어 이 땅과 다음 세대가 다시 숨 쉬게 하소서. 아멘.",
+    "셋, 새봄교회를 위해 기도합니다. 주일 예배와 가정새벽기도, 목장모임마다 말씀의 부흥이 임하게 하시고, 서로의 마음을 깊이 이해하며 함께 세워 가는 교회가 되게 하소서. 아멘.",
+    "넷, 담임목사님을 위해 기도합니다. 말씀과 기도로 깊은 은혜에 잠기게 하시고, 지혜와 성령 충만하여 하나님의 마음으로 교회를 섬기게 하소서. 아멘.",
+    "다섯, 다음세대를 위해 기도합니다. 다음세대 예배에 기름 부음을 주소서. 예배를 통해 말씀이 전해지게 하시고, 신앙의 기초가 든든히 서게 하소서. 교사들에게 낙타의 무릎, 기도의 무릎을 주옵소서. 아멘."
+   ],
+   "verse": "야곱은 마리아의 남편 요셉을 낳았으니 마리아에게서 그리스도라 칭하는 예수가 나시니라",
+   "verseRef": "마태복음 1장 16절",
+   "omitLastVerse": true,
+   "audio_base": "https://390c2bfa-a026-419c-8ba4-610297f81a00.frame.claudeusercontent.com/_f/1795058595-16e9/",
+   "listen": "https://claude.ai/artifact/83acT3uNMUC3NGidY5284F#d20270101",
+   "share": "https://cheol0929-thejoy.github.io/saebom/kakao.html?d=0101",
+   "hasPastorAudio": true,
+   "hasAiAudio": false,
+   "v": 2,
+   "voices": [
+    {
+     "key": "p",
+     "label": "신철 목사 음성",
+     "short": "목사",
+     "src": "https://cheol0929-thejoy.github.io/saebom-audio/2027/2027-01-01_pastor.mp3",
+     "fallback": "https://raw.githubusercontent.com/cheol0929-thejoy/saebom-audio/main/2027/2027-01-01_pastor.mp3",
+     "path": "audio/2027-01-01.mp3",
+     "dur": "7분 45초"
+    }
+   ],
+   "pastor_release_url": "https://cheol0929-thejoy.github.io/saebom-audio/2027/2027-01-01_pastor.mp3",
+   "card": "https://cheol0929-thejoy.github.io/saebom/kakao.html?d=0101",
+   "card_page": "https://cheol0929-thejoy.github.io/saebom/0101.html"
+  }
+ }
 }

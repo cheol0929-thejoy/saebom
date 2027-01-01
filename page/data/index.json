@@ -1,6 +1,21 @@
 {
- "generated_for": "2027-01-01",
+ "generated_for": "2027-01-02",
  "days": [
+  {
+   "id": "d20270102",
+   "iso": "2027-01-02",
+   "short": "1.02",
+   "date": "2027년 1월 2일 토요일",
+   "title": "함께 계시는 하나님",
+   "ref": "마태복음 1장 18~25절 · 중심 구절 23절",
+   "book": "마태복음",
+   "topics": [
+    "예수 그리스도와 십자가"
+   ],
+   "special": false,
+   "hasPastorAudio": true,
+   "hasAiAudio": false
+  },
   {
    "id": "d20270101",
    "iso": "2027-01-01",
